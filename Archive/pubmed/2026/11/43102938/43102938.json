@@ -1,0 +1,500 @@
+{
+  "identity": {
+    "pmid": "43102938",
+    "doi": "10.1126/sciadv.aee7475",
+    "title": "Melanocortin-responsive arcuate Kiss1 neurons drive BAT thermogenesis through glutamatergic input to the dorsomedial hypothalamus."
+  },
+  "content": {
+    "abstract": "The melanocortin system is critical for energy homeostasis, yet our understanding of the circuits through which melanocortin signaling regulates thermogenesis remains incomplete. Here, we identify arcuate Kiss1 (Kiss1(ARC)) neurons as melanocortin-responsive regulators of brown adipose tissue (BAT) thermogenesis in male mice. Ablation of Kiss1(ARC) neurons induced obesity, while their chemogenetic activation increased BAT thermogenesis without affecting food intake. This increase in BAT thermogenesis is mediated by glutamatergic projections to dorsomedial hypothalamus (DMH) CART/Lepr neurons, which engage the raphe pallidus-BAT pathway. CRISPR-mediated Vglut2 deletion from Kiss1(ARC) neurons replicated the obesogenic effect. Deletion of the melanocortin 4 receptor (MC4R) gene from Kiss1 neurons caused obesity due to increased energy balance. Optogenetic POMC fiber stimulation evoked MC4R-dependent inward currents in Kiss1 neurons. These findings reveal a melanocortin-responsive Kiss1(ARC) --> DMH circuit that contributes to BAT thermogenesis, establishing Kiss1 neurons as components of the melanocortin pathway beyond their reproductive functions.",
+    "keywords": [],
+    "mesh_terms": [
+      "Animals",
+      "*Thermogenesis/genetics",
+      "*Adipose Tissue, Brown/metabolism",
+      "*Neurons/metabolism",
+      "*Kisspeptins/metabolism/genetics",
+      "Mice",
+      "Male",
+      "Receptor, Melanocortin, Type 4/genetics/metabolism",
+      "*Melanocortins/metabolism",
+      "*Arcuate Nucleus of Hypothalamus/metabolism",
+      "Vesicular Glutamate Transport Protein 2/genetics/metabolism",
+      "*Hypothalamus/metabolism",
+      "Obesity/metabolism/genetics",
+      "*Glutamic Acid/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Talbi, Rajae",
+        "Stincic, Todd L",
+        "Lynch, Nicole",
+        "Torres, Encarnacion",
+        "Ferrari, Kaitlin",
+        "Hae, Choi Ji",
+        "Medve, Elizabeth",
+        "Walec, Karol",
+        "Zdon, Samuel T",
+        "Ramirez, Sarah",
+        "Pereira, Sidney A",
+        "Mahoney, Carrie E",
+        "Bosch, Martha A",
+        "Zweifel, Larry",
+        "Ronnekleiv, Oline K",
+        "Carroll, Rona S",
+        "Banks, Alexander S",
+        "Machado, Natalia L S",
+        "Kelly, Martin J",
+        "Navarro, Victor M"
+      ],
+      "short_names": [
+        "Talbi R",
+        "Stincic TL",
+        "Lynch N",
+        "Torres E",
+        "Ferrari K",
+        "Hae CJ",
+        "Medve E",
+        "Walec K",
+        "Zdon ST",
+        "Ramirez S",
+        "Pereira SA",
+        "Mahoney CE",
+        "Bosch MA",
+        "Zweifel L",
+        "Ronnekleiv OK",
+        "Carroll RS",
+        "Banks AS",
+        "Machado NLS",
+        "Kelly MJ",
+        "Navarro VM"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7158-6246",
+        "ORCID: 0000-0001-7504-2422",
+        "ORCID: 0009-0003-8997-6885",
+        "ORCID: 0000-0001-9077-6504",
+        "ORCID: 0000-0001-8783-2106",
+        "ORCID: 0009-0001-1408-3383",
+        "ORCID: 0009-0007-7403-3701",
+        "ORCID: 0000-0002-7937-2952",
+        "ORCID: 0000-0003-0094-2500",
+        "ORCID: 0000-0003-3465-5331",
+        "ORCID: 0000-0003-1787-6925",
+        "ORCID: 0000-0001-8750-2676",
+        "ORCID: 0000-0002-8633-2510",
+        "ORCID: 0000-0002-5799-219X"
+      ],
+      "affiliations": [
+        "Harvard Medical School, Boston, MA, USA.",
+        "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA.",
+        "Department of Chemical Physiology and Biochemistry, Oregon Health and Science University, Portland, OR, USA.",
+        "Harvard Medical School, Boston, MA, USA.",
+        "Department of Neurology, Beth Israel-Deaconess Medical Center, Boston, MA, USA.",
+        "Harvard Medical School, Boston, MA, USA.",
+        "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA.",
+        "Harvard Medical School, Boston, MA, USA.",
+        "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA.",
+        "Harvard Medical School, Boston, MA, USA.",
+        "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA.",
+        "Harvard Medical School, Boston, MA, USA.",
+        "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA.",
+        "Harvard Medical School, Boston, MA, USA.",
+        "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA.",
+        "Harvard Medical School, Boston, MA, USA.",
+        "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA.",
+        "Harvard Medical School, Boston, MA, USA.",
+        "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA.",
+        "Harvard Medical School, Boston, MA, USA.",
+        "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA.",
+        "Harvard Medical School, Boston, MA, USA.",
+        "Department of Neurology, Beth Israel-Deaconess Medical Center, Boston, MA, USA.",
+        "Department of Chemical Physiology and Biochemistry, Oregon Health and Science University, Portland, OR, USA.",
+        "Division of Neuroscience, Oregon National Primate Research Center, Beaverton, OR, USA.",
+        "Department of Psychiatry and Behavioral Sciences, University of Washington, Seattle, WA, USA.",
+        "Department of Pharmacology, University of Washington, Seattle, WA, USA.",
+        "Department of Chemical Physiology and Biochemistry, Oregon Health and Science University, Portland, OR, USA.",
+        "Division of Neuroscience, Oregon National Primate Research Center, Beaverton, OR, USA.",
+        "Harvard Medical School, Boston, MA, USA.",
+        "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA.",
+        "Division of Endocrinology, Diabetes and Metabolism, Beth Israel Deaconess Medical Center, Boston, MA, USA.",
+        "Harvard Medical School, Boston, MA, USA.",
+        "Department of Neurology, Beth Israel-Deaconess Medical Center, Boston, MA, USA.",
+        "Department of Chemical Physiology and Biochemistry, Oregon Health and Science University, Portland, OR, USA.",
+        "Division of Neuroscience, Oregon National Primate Research Center, Beaverton, OR, USA.",
+        "Harvard Medical School, Boston, MA, USA.",
+        "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA.",
+        "Harvard Program in Neuroscience, Boston, MA, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Talbi, Rajae",
+        "short_name": "Talbi R",
+        "identifiers": [
+          "0000-0001-7158-6246"
+        ],
+        "affiliations": [
+          "Harvard Medical School, Boston, MA, USA.",
+          "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Stincic, Todd L",
+        "short_name": "Stincic TL",
+        "identifiers": [
+          "0000-0001-7504-2422"
+        ],
+        "affiliations": [
+          "Department of Chemical Physiology and Biochemistry, Oregon Health and Science University, Portland, OR, USA."
+        ]
+      },
+      {
+        "full_name": "Lynch, Nicole",
+        "short_name": "Lynch N",
+        "identifiers": [
+          "0009-0003-8997-6885"
+        ],
+        "affiliations": [
+          "Harvard Medical School, Boston, MA, USA.",
+          "Department of Neurology, Beth Israel-Deaconess Medical Center, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Torres, Encarnacion",
+        "short_name": "Torres E",
+        "identifiers": [
+          "0000-0001-9077-6504"
+        ],
+        "affiliations": [
+          "Harvard Medical School, Boston, MA, USA.",
+          "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Ferrari, Kaitlin",
+        "short_name": "Ferrari K",
+        "identifiers": [
+          "0000-0001-8783-2106"
+        ],
+        "affiliations": [
+          "Harvard Medical School, Boston, MA, USA.",
+          "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Hae, Choi Ji",
+        "short_name": "Hae CJ",
+        "identifiers": [
+          "0009-0001-1408-3383"
+        ],
+        "affiliations": [
+          "Harvard Medical School, Boston, MA, USA.",
+          "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Medve, Elizabeth",
+        "short_name": "Medve E",
+        "identifiers": [],
+        "affiliations": [
+          "Harvard Medical School, Boston, MA, USA.",
+          "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Walec, Karol",
+        "short_name": "Walec K",
+        "identifiers": [],
+        "affiliations": [
+          "Harvard Medical School, Boston, MA, USA.",
+          "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Zdon, Samuel T",
+        "short_name": "Zdon ST",
+        "identifiers": [
+          "0009-0007-7403-3701"
+        ],
+        "affiliations": [
+          "Harvard Medical School, Boston, MA, USA.",
+          "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Ramírez, Sarah",
+        "short_name": "Ramírez S",
+        "identifiers": [],
+        "affiliations": [
+          "Harvard Medical School, Boston, MA, USA.",
+          "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Pereira, Sidney A",
+        "short_name": "Pereira SA",
+        "identifiers": [
+          "0000-0002-7937-2952"
+        ],
+        "affiliations": [
+          "Harvard Medical School, Boston, MA, USA.",
+          "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Mahoney, Carrie E",
+        "short_name": "Mahoney CE",
+        "identifiers": [
+          "0000-0003-0094-2500"
+        ],
+        "affiliations": [
+          "Harvard Medical School, Boston, MA, USA.",
+          "Department of Neurology, Beth Israel-Deaconess Medical Center, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Bosch, Martha A",
+        "short_name": "Bosch MA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemical Physiology and Biochemistry, Oregon Health and Science University, Portland, OR, USA.",
+          "Division of Neuroscience, Oregon National Primate Research Center, Beaverton, OR, USA."
+        ]
+      },
+      {
+        "full_name": "Zweifel, Larry",
+        "short_name": "Zweifel L",
+        "identifiers": [
+          "0000-0003-3465-5331"
+        ],
+        "affiliations": [
+          "Department of Psychiatry and Behavioral Sciences, University of Washington, Seattle, WA, USA.",
+          "Department of Pharmacology, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Rønnekleiv, Oline K",
+        "short_name": "Rønnekleiv OK",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemical Physiology and Biochemistry, Oregon Health and Science University, Portland, OR, USA.",
+          "Division of Neuroscience, Oregon National Primate Research Center, Beaverton, OR, USA."
+        ]
+      },
+      {
+        "full_name": "Carroll, Rona S",
+        "short_name": "Carroll RS",
+        "identifiers": [],
+        "affiliations": [
+          "Harvard Medical School, Boston, MA, USA.",
+          "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Banks, Alexander S",
+        "short_name": "Banks AS",
+        "identifiers": [
+          "0000-0003-1787-6925"
+        ],
+        "affiliations": [
+          "Division of Endocrinology, Diabetes and Metabolism, Beth Israel Deaconess Medical Center, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Machado, Natalia L S",
+        "short_name": "Machado NLS",
+        "identifiers": [
+          "0000-0001-8750-2676"
+        ],
+        "affiliations": [
+          "Harvard Medical School, Boston, MA, USA.",
+          "Department of Neurology, Beth Israel-Deaconess Medical Center, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Kelly, Martin J",
+        "short_name": "Kelly MJ",
+        "identifiers": [
+          "0000-0002-8633-2510"
+        ],
+        "affiliations": [
+          "Department of Chemical Physiology and Biochemistry, Oregon Health and Science University, Portland, OR, USA.",
+          "Division of Neuroscience, Oregon National Primate Research Center, Beaverton, OR, USA."
+        ]
+      },
+      {
+        "full_name": "Navarro, Víctor M",
+        "short_name": "Navarro VM",
+        "identifiers": [
+          "0000-0002-5799-219X"
+        ],
+        "affiliations": [
+          "Harvard Medical School, Boston, MA, USA.",
+          "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, Brigham and Women's Hospital, Boston, MA, USA.",
+          "Harvard Program in Neuroscience, Boston, MA, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Science advances"
+    ],
+    "journal_abbrev": [
+      "Sci Adv"
+    ],
+    "pub_date": "2026 Nov 27",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 17:35",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43102938",
+      "40666856",
+      "39672257",
+      "27093227",
+      "40602716",
+      "39865886",
+      "33356996",
+      "31014927",
+      "29031712",
+      "39914386",
+      "34281980",
+      "30851142",
+      "31599481",
+      "40244925",
+      "38452767",
+      "34654752",
+      "42680850",
+      "30618146",
+      "27402666",
+      "30079889",
+      "33250721",
+      "20041129",
+      "42269723",
+      "40674128",
+      "28144621",
+      "15175378",
+      "37078546",
+      "40935854",
+      "31918913",
+      "41022303",
+      "28271037",
+      "17194736",
+      "29650350",
+      "32244183",
+      "34183373",
+      "24473434",
+      "23395170",
+      "37216765",
+      "39671233",
+      "17935700",
+      "33060645",
+      "16733059",
+      "33166186",
+      "24315371",
+      "22159128",
+      "41366139",
+      "24981837",
+      "30365209",
+      "33441043",
+      "30812013",
+      "16580142",
+      "21289197",
+      "32244188",
+      "21169216",
+      "35972224",
+      "28196880",
+      "37121307",
+      "32229232",
+      "29040444",
+      "39264819",
+      "30448371",
+      "22049437",
+      "36538864",
+      "31941848",
+      "30957016",
+      "33468645",
+      "34181485",
+      "32311511",
+      "36675212",
+      "33093475",
+      "30917148",
+      "17068101",
+      "30017482",
+      "14559977",
+      "30348767",
+      "16205885",
+      "25016380",
+      "39414384",
+      "42102813",
+      "17023527",
+      "21093546",
+      "29209779",
+      "38448811",
+      "41118223",
+      "41937536",
+      "18536705",
+      "34823066",
+      "23101631",
+      "27524625",
+      "24424047",
+      "24760864",
+      "27663274",
+      "32286880",
+      "41223213",
+      "23640796",
+      "23504956",
+      "30886014",
+      "41206596",
+      "23980536",
+      "22761160"
+    ],
+    "review": [
+      "43102938",
+      "42269723",
+      "30812013"
+    ],
+    "pmc": [
+      "13814099"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https:///www.science.org/doi/10.1126/sciadv.aee7475?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43102938/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-4026",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

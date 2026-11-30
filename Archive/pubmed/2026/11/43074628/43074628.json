@@ -1,0 +1,299 @@
+{
+  "identity": {
+    "pmid": "43074628",
+    "doi": "10.1021/acs.analchem.6c05648",
+    "title": "Guide ssDNA Modulates the Recognition Selectivity of CRISPR-Cas12a for Direct miRNA Detection."
+  },
+  "content": {
+    "abstract": "Owing to its robust trans-cleavage activity, CRISPR-Cas12a is a preferred tool for biosensing, yet its native DNA-only recognition limits RNA detection. Herein, we report a simple strategy requiring neither protein mutagenesis nor exogenous factors that enables wild-type Cas12a to directly detect RNA targets. We repurposed the Cas12a recognition unit from a full-length ssDNA into a cooperative assembly of two short ssDNAs. In this assembly, a 10-11 nucleotide primer segment relieves the inherent DNA restriction, enabling robust dual-DNA/RNA recognition. Notably, this primer ssDNA modulates substrate preference solely by remodeling the ribonucleoprotein complex conformation without directly triggering trans-cleavage, which remains strictly dependent on target-crRNA complementarity. Molecular docking simulations further reveal that the crRNA-target heteroduplex induces a conformational rearrangement in the Cas12a Nuc domain, forming a catalytic channel that supports trans-cleavage. Further, we constructed a primer ssDNA-mediated Cas12a platform that detects miR-122, miR-92a, and miR-192 with high specificity and sensitivity, rendering it suitable for early clinical diagnosis. Collectively, this work establishes a minimalist, low-cost strategy to overcome Cas12a's intrinsic RNA detection limitation, elucidates the underlying conformational mechanism, and provides a practical technological tool for rapid RNA diagnostics and integrated molecular diagnostic platforms.",
+    "keywords": [],
+    "mesh_terms": [
+      "*MicroRNAs/analysis",
+      "*DNA, Single-Stranded/chemistry/metabolism/genetics",
+      "*CRISPR-Cas Systems/genetics",
+      "*CRISPR-Associated Proteins/metabolism/chemistry",
+      "Molecular Docking Simulation",
+      "*Biosensing Techniques/methods",
+      "*Endodeoxyribonucleases/metabolism/chemistry",
+      "*Bacterial Proteins/metabolism/chemistry"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Junda",
+        "Li, Qian",
+        "Wu, Ling",
+        "Liu, Xinru",
+        "Wang, Qian",
+        "Zhang, Mengying",
+        "Xu, Enjun",
+        "Li, Yuanhai",
+        "Zhou, Bo",
+        "Wang, Jie"
+      ],
+      "short_names": [
+        "Liu J",
+        "Li Q",
+        "Wu L",
+        "Liu X",
+        "Wang Q",
+        "Zhang M",
+        "Xu E",
+        "Li Y",
+        "Zhou B",
+        "Wang J"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-9954-4750"
+      ],
+      "affiliations": [
+        "Department of Anesthesiology, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China.",
+        "State Key Laboratory of Macromolecular Drugs and Large-scale Preparation, Hefei Center, School of Pharmacy, Anhui Medical University, Hefei, Anhui230032, China.",
+        "Department of Anesthesiology, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China.",
+        "State Key Laboratory of Macromolecular Drugs and Large-scale Preparation, Hefei Center, School of Pharmacy, Anhui Medical University, Hefei, Anhui230032, China.",
+        "Department of Anesthesiology, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China.",
+        "Department of Anesthesiology, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China.",
+        "Department of Clinical Laboratory, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China.",
+        "Department of Anesthesiology, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China.",
+        "Department of Gastrointestinal Surgery, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China.",
+        "Department of Gastrointestinal Surgery, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China.",
+        "School of Pharmacy, Anhui Medical University, Hefei, Anhui230032, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Junda",
+        "short_name": "Liu J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Anesthesiology, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China."
+        ]
+      },
+      {
+        "full_name": "Li, Qian",
+        "short_name": "Li Q",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Macromolecular Drugs and Large-scale Preparation, Hefei Center, School of Pharmacy, Anhui Medical University, Hefei, Anhui230032, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Ling",
+        "short_name": "Wu L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Anesthesiology, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Xinru",
+        "short_name": "Liu X",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Macromolecular Drugs and Large-scale Preparation, Hefei Center, School of Pharmacy, Anhui Medical University, Hefei, Anhui230032, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Qian",
+        "short_name": "Wang Q",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Anesthesiology, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Mengying",
+        "short_name": "Zhang M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Anesthesiology, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Enjun",
+        "short_name": "Xu E",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Laboratory, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China."
+        ]
+      },
+      {
+        "full_name": "Li, Yuanhai",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Anesthesiology, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China."
+        ]
+      },
+      {
+        "full_name": "Zhou, Bo",
+        "short_name": "Zhou B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastrointestinal Surgery, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Jie",
+        "short_name": "Wang J",
+        "identifiers": [
+          "0000-0001-9954-4750"
+        ],
+        "affiliations": [
+          "Department of Gastrointestinal Surgery, The First Affiliated Hospital of Anhui Medical University, Anhui Medical University, Hefei, Anhui230022, China.",
+          "School of Pharmacy, Anhui Medical University, Hefei, Anhui230032, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Analytical chemistry"
+    ],
+    "journal_abbrev": [
+      "Anal Chem"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 05:34",
+    "fetched_at": "2026-11-30 22:46:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43074628",
+      "39693940",
+      "41261856",
+      "43072947",
+      "41614690",
+      "40261268",
+      "40222509",
+      "42753299",
+      "40886669",
+      "41747377",
+      "42858626",
+      "38772660",
+      "42138212",
+      "41505087",
+      "42485704",
+      "37531567",
+      "42546382",
+      "39516870",
+      "42720009",
+      "42648078",
+      "39831800",
+      "40354613",
+      "38866727",
+      "40745870",
+      "40610153",
+      "39676682",
+      "41718462",
+      "30639240",
+      "40877023",
+      "43046380",
+      "41063348",
+      "42080258",
+      "41330674",
+      "41671823",
+      "40930528",
+      "41913088",
+      "33159392",
+      "40544550",
+      "40199100",
+      "41261109",
+      "39315702",
+      "40160100",
+      "41555514",
+      "42648813",
+      "37650631",
+      "32999292",
+      "39283984",
+      "42441514",
+      "39718242",
+      "42263201",
+      "42143446",
+      "39982896",
+      "38609257",
+      "34928030",
+      "41870471",
+      "42749264",
+      "42669262",
+      "41257956",
+      "42068913",
+      "42659818",
+      "41576437",
+      "40966510",
+      "42600477",
+      "41239088",
+      "38604773",
+      "39740588",
+      "41693124",
+      "41389042",
+      "38849560",
+      "40334424",
+      "29449511",
+      "35451838",
+      "41800529",
+      "42045650",
+      "42915694",
+      "38477377",
+      "42838679",
+      "40557869",
+      "42677878",
+      "39426279",
+      "42641278",
+      "42405454",
+      "36682874",
+      "38896292",
+      "42550282",
+      "32809800",
+      "38442486",
+      "38912896",
+      "40498068",
+      "41689002",
+      "39258555",
+      "43074646",
+      "37252785",
+      "42330666",
+      "40344384",
+      "42065492",
+      "42571623",
+      "42424186",
+      "40889206",
+      "41831412"
+    ],
+    "review": [
+      "43074628",
+      "42045650"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3662",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/ancham/article-lookup/doi/10.1021/acs.analchem.6c05648",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

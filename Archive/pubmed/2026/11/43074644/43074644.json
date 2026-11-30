@@ -1,0 +1,285 @@
+{
+  "identity": {
+    "pmid": "43074644",
+    "doi": "10.1021/acs.analchem.6c04580",
+    "title": "PAM-Deleted Hairpin Gating Enables Low-Background One-Pot DNA Circuit-Cas12a Coupling for SERRS Detection of Genetically Modified Crops."
+  },
+  "content": {
+    "abstract": "CRISPR/Cas-based nucleic acid detection often relies on polymerase-driven preamplification and multistep workflows. One-pot detection is always a desired goal. However, one-pot integration is hindered by background activation and mismatched reaction requirements. Inadvertent protospacer-adjacent motif (PAM) presentation within hairpin intermediates is a key source of premature Cas12a activation, leading to a non-specific background. Here, we develop a preamplification-free assay that addresses this one-pot coupling problem by integrating an enzyme-free catalytic hairpin assembly and hybridization chain reaction (CHA/HCR) circuit with CRISPR/Cas12a under a single isothermal condition. A PAM-deleted hairpin gating strategy is employed to reduce premature Cas12a activation and improve one-pot compatibility between the CHA/HCR circuit and Cas12a, thereby suppressing non-specific background. The CHA/HCR reaction assembles repetitive crRNA-addressable motifs to rapidly activate Cas12a, and then the activated Cas12a cleaves the G-rich ssDNA above the magnetic-plasmonic particle (Fe3O4/AgNPs/ssDNA), preventing G-quadruplex formation and abolishing methylene blue loading, thereby yielding a turn-off surface-enhanced resonance Raman scattering (SERRS) output. The assay is completed within 90 min and has a limit of detection (LOD) of 4.65 fM (2.8 x 103 copies/muL). It further enables the accurate classification of genetically modified maize samples, including seed-derived samples and leaf-extracted RNA, with high concordance with qPCR results. This nucleic acid detection platform streamlines the assay workflow and provides a broadly applicable route for on-site sensing via one-pot isothermal CHA/HCR-CRISPR/Cas12a coupling with SERRS readout.",
+    "keywords": [
+      "CRISPR/Cas12a",
+      "PAM-deleted gating",
+      "SERRS",
+      "enzyme-free amplification",
+      "one-pot detection"
+    ],
+    "mesh_terms": [
+      "*CRISPR-Cas Systems/genetics",
+      "*CRISPR-Associated Proteins/metabolism/genetics",
+      "*Plants, Genetically Modified/genetics",
+      "*Bacterial Proteins/genetics/metabolism",
+      "*DNA/genetics",
+      "Zea mays/genetics",
+      "Spectrum Analysis, Raman/methods",
+      "*Crops, Agricultural/genetics",
+      "Nucleic Acid Amplification Techniques",
+      "Nucleic Acid Hybridization",
+      "Endodeoxyribonucleases"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Bao, Chengxin",
+        "Liu, Lin",
+        "Wang, Huimin",
+        "Li, Feiwu",
+        "He, Yuxuan",
+        "Liu, Xiangguo",
+        "Yin, Yuejia",
+        "Xu, Shuping"
+      ],
+      "short_names": [
+        "Bao C",
+        "Liu L",
+        "Wang H",
+        "Li F",
+        "He Y",
+        "Liu X",
+        "Yin Y",
+        "Xu S"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-6216-6175"
+      ],
+      "affiliations": [
+        "State Key Laboratory of Supramolecular Structure and Materials, College of Chemistry, Jilin University, Changchun130012, P. R. China.",
+        "State Key Laboratory of Supramolecular Structure and Materials, College of Chemistry, Jilin University, Changchun130012, P. R. China.",
+        "State Key Laboratory of Supramolecular Structure and Materials, College of Chemistry, Jilin University, Changchun130012, P. R. China.",
+        "Institute of Agricultural Quality Standard and Testing Technology, Jilin Academy of Agricultural Sciences (Northeast Agricultural Research Center of China), Changchun130033, P. R. China.",
+        "Institute of Agricultural Quality Standard and Testing Technology, Jilin Academy of Agricultural Sciences (Northeast Agricultural Research Center of China), Changchun130033, P. R. China.",
+        "Maize Research Institute, Jilin Academy of Agricultural Sciences (Northeast Agricultural Research Center of China), Changchun130118, P. R. China.",
+        "Institute of Agricultural Quality Standard and Testing Technology, Jilin Academy of Agricultural Sciences (Northeast Agricultural Research Center of China), Changchun130033, P. R. China.",
+        "State Key Laboratory of Supramolecular Structure and Materials, College of Chemistry, Jilin University, Changchun130012, P. R. China.",
+        "Center for Supramolecular Chemical Biology, College of Chemistry, Jilin University, Changchun130012, P. R. China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Bao, Chengxin",
+        "short_name": "Bao C",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Supramolecular Structure and Materials, College of Chemistry, Jilin University, Changchun130012, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Liu, Lin",
+        "short_name": "Liu L",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Supramolecular Structure and Materials, College of Chemistry, Jilin University, Changchun130012, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Wang, Huimin",
+        "short_name": "Wang H",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Supramolecular Structure and Materials, College of Chemistry, Jilin University, Changchun130012, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Li, Feiwu",
+        "short_name": "Li F",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Agricultural Quality Standard and Testing Technology, Jilin Academy of Agricultural Sciences (Northeast Agricultural Research Center of China), Changchun130033, P. R. China."
+        ]
+      },
+      {
+        "full_name": "He, Yuxuan",
+        "short_name": "He Y",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Agricultural Quality Standard and Testing Technology, Jilin Academy of Agricultural Sciences (Northeast Agricultural Research Center of China), Changchun130033, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Liu, Xiangguo",
+        "short_name": "Liu X",
+        "identifiers": [],
+        "affiliations": [
+          "Maize Research Institute, Jilin Academy of Agricultural Sciences (Northeast Agricultural Research Center of China), Changchun130118, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Yin, Yuejia",
+        "short_name": "Yin Y",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Agricultural Quality Standard and Testing Technology, Jilin Academy of Agricultural Sciences (Northeast Agricultural Research Center of China), Changchun130033, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Xu, Shuping",
+        "short_name": "Xu S",
+        "identifiers": [
+          "0000-0002-6216-6175"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Supramolecular Structure and Materials, College of Chemistry, Jilin University, Changchun130012, P. R. China.",
+          "Center for Supramolecular Chemical Biology, College of Chemistry, Jilin University, Changchun130012, P. R. China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Analytical chemistry"
+    ],
+    "journal_abbrev": [
+      "Anal Chem"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 05:34",
+    "fetched_at": "2026-11-30 22:46:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43074644",
+      "40354126",
+      "40834846",
+      "42696818",
+      "41747377",
+      "41892062",
+      "38772660",
+      "42399613",
+      "41292075",
+      "42571623",
+      "40499384",
+      "40157150",
+      "42567578",
+      "38867016",
+      "42330669",
+      "42155939",
+      "42753299",
+      "43010390",
+      "41505087",
+      "39084403",
+      "41990423",
+      "42648078",
+      "40745870",
+      "36214815",
+      "42715083",
+      "39982896",
+      "41800529",
+      "42674033",
+      "42921428",
+      "39643309",
+      "40544649",
+      "33047952",
+      "38573977",
+      "42330823",
+      "40277382",
+      "34928030",
+      "42669262",
+      "43046380",
+      "38717230",
+      "42217400",
+      "41648912",
+      "38740457",
+      "42543449",
+      "39784310",
+      "41217936",
+      "38521316",
+      "40924964",
+      "40102313",
+      "38864271",
+      "42065492",
+      "42391661",
+      "35719360",
+      "40607956",
+      "41913088",
+      "41104129",
+      "38521024",
+      "38651662",
+      "38655256",
+      "38319081",
+      "42659818",
+      "41661055",
+      "39740588",
+      "41885207",
+      "32711280",
+      "40751732",
+      "39889213",
+      "40599263",
+      "40557869",
+      "40187291",
+      "42390428",
+      "40701722",
+      "41951661",
+      "37683439",
+      "41545355",
+      "39998241",
+      "40498068",
+      "40704803",
+      "39358950",
+      "42152766",
+      "42417866",
+      "34542728",
+      "34011151",
+      "32809800",
+      "42685993",
+      "39491486",
+      "40825745",
+      "39406093",
+      "41239088",
+      "42549575",
+      "42148800",
+      "38876521",
+      "41012691",
+      "40711424",
+      "41533584",
+      "40277547",
+      "41966922",
+      "39516870",
+      "30730047",
+      "39515055",
+      "39704707"
+    ],
+    "review": [
+      "43074644"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3445",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/ancham/article-lookup/doi/10.1021/acs.analchem.6c04580",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

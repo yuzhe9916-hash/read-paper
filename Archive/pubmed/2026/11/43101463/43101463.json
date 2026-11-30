@@ -1,0 +1,337 @@
+{
+  "identity": {
+    "pmid": "43101463",
+    "doi": "10.3389/fcell.2026.1925369",
+    "title": "Premeiotic endoreplication as a meiotic rescue mechanism in hybrid teleosts: candidate molecular switches, polyploid engineering, and aquaculture applications."
+  },
+  "content": {
+    "abstract": "Endoreplication is a conserved cell-cycle modification in which cells undergo repeated rounds of DNA replication without mitosis or cytokinesis, generating cellular polyploidy. This process contributes to cell growth, metabolic expansion, and developmental specialization across plants, invertebrates, and mammals. In teleost fish, whose genomes have been shaped by ancestral whole-genome duplications, endoreplication may have particular evolutionary significance. In hybrid fish systems characterized by genomic incompatibility, premeiotic endoreplication may serve as a meiotic rescue mechanism in some hybrid lineages that enables homologous chromosome pairing and circumvents hybrid sterility, as suggested by cytological evidence in female hybrid Clarias catfish (Clarias macrocephalus x Clarias gariepinus), where endoreplicated oocytes were observed in 12 of 372 pachytene cells (3.2%) and 45 of 142 diplotene cells (31.7%) from different females. This review synthesizes current knowledge on the molecular regulation of the endo-switch, for which suppression of Cyclin B/CDK1 and oscillatory Cyclin E/CDK2 activity are discussed as candidate regulatory features rather than an established Clarias mechanism, and discusses regulatory differences between pure endocycles and abortive endomitosis. We further evaluate approaches used to manipulate polyploidy in aquaculture, including physical shocks and chemical treatments used to induce polyploidy, while considering CRISPR/Cas9-based manipulation of CDK1 as an experimental functional approach rather than an established production method. Finally, we outline emerging multi-omics and artificial intelligence-based frameworks for predicting hybrid endoreplication potential and mitigating genomic instability, thereby bridging cell cycle regulation with precision aquaculture strategies. Collectively, these findings provide a mechanistic and applied framework that connects fundamental cell cycle mechanisms with the next-generation of polyploid-based aquaculture innovation.",
+    "keywords": [
+      "CRISPR polyploidy",
+      "cyclin B/Cdk1",
+      "endo-switch",
+      "hybrid sterility",
+      "premeiotic endoreplication",
+      "teleost whole-genome duplication",
+      "triploid aquaculture"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Sornchai, Karnjanapond",
+        "Saensong, Danurut",
+        "Panthum, Thitipong",
+        "Muangmai, Narongrit",
+        "Duengkae, Prateep",
+        "Cao, Xiaojuan",
+        "Gao, Jian",
+        "Singchat, Worapong",
+        "Srikulnath, Kornsorn"
+      ],
+      "short_names": [
+        "Sornchai K",
+        "Saensong D",
+        "Panthum T",
+        "Muangmai N",
+        "Duengkae P",
+        "Cao X",
+        "Gao J",
+        "Singchat W",
+        "Srikulnath K"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Animal Genomics and Bioresource Research Unit (AGB Research Unit), Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+        "Interdisciplinary Graduate Program in Bioscience, Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+        "Animal Genomics and Bioresource Research Unit (AGB Research Unit), Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+        "Interdisciplinary Graduate Program in Bioscience, Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+        "Animal Genomics and Bioresource Research Unit (AGB Research Unit), Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+        "Interdisciplinary Graduate Program in Bioscience, Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+        "Animal Genomics and Bioresource Research Unit (AGB Research Unit), Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+        "Department of Fishery Biology, Faculty of Fisheries, Kasetsart University, Bangkok, Thailand.",
+        "Animal Genomics and Bioresource Research Unit (AGB Research Unit), Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+        "Special Research Unit for Wildlife Genomics (SRUWG), Department of Forest Biology, Faculty of Forestry, Bangkok, Thailand.",
+        "College of Fisheries, Engineering Research Center of Green Development for Conventional Aquatic Biological Industry in the Yangtze River Economic Belt, Ministry of Education, Huazhong Agricultural University, Wuhan, China.",
+        "College of Fisheries, Engineering Research Center of Green Development for Conventional Aquatic Biological Industry in the Yangtze River Economic Belt, Ministry of Education, Huazhong Agricultural University, Wuhan, China.",
+        "Animal Genomics and Bioresource Research Unit (AGB Research Unit), Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+        "Interdisciplinary Graduate Program in Bioscience, Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+        "Biodiversity Center Kasetsart University (BDCKU), Bangkok, Thailand.",
+        "Animal Genomics and Bioresource Research Unit (AGB Research Unit), Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+        "Interdisciplinary Graduate Program in Bioscience, Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+        "Biodiversity Center Kasetsart University (BDCKU), Bangkok, Thailand."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Sornchai, Karnjanapond",
+        "short_name": "Sornchai K",
+        "identifiers": [],
+        "affiliations": [
+          "Animal Genomics and Bioresource Research Unit (AGB Research Unit), Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+          "Interdisciplinary Graduate Program in Bioscience, Faculty of Science, Kasetsart University, Bangkok, Thailand."
+        ]
+      },
+      {
+        "full_name": "Saensong, Danurut",
+        "short_name": "Saensong D",
+        "identifiers": [],
+        "affiliations": [
+          "Animal Genomics and Bioresource Research Unit (AGB Research Unit), Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+          "Interdisciplinary Graduate Program in Bioscience, Faculty of Science, Kasetsart University, Bangkok, Thailand."
+        ]
+      },
+      {
+        "full_name": "Panthum, Thitipong",
+        "short_name": "Panthum T",
+        "identifiers": [],
+        "affiliations": [
+          "Animal Genomics and Bioresource Research Unit (AGB Research Unit), Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+          "Interdisciplinary Graduate Program in Bioscience, Faculty of Science, Kasetsart University, Bangkok, Thailand."
+        ]
+      },
+      {
+        "full_name": "Muangmai, Narongrit",
+        "short_name": "Muangmai N",
+        "identifiers": [],
+        "affiliations": [
+          "Animal Genomics and Bioresource Research Unit (AGB Research Unit), Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+          "Department of Fishery Biology, Faculty of Fisheries, Kasetsart University, Bangkok, Thailand."
+        ]
+      },
+      {
+        "full_name": "Duengkae, Prateep",
+        "short_name": "Duengkae P",
+        "identifiers": [],
+        "affiliations": [
+          "Animal Genomics and Bioresource Research Unit (AGB Research Unit), Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+          "Special Research Unit for Wildlife Genomics (SRUWG), Department of Forest Biology, Faculty of Forestry, Bangkok, Thailand."
+        ]
+      },
+      {
+        "full_name": "Cao, Xiaojuan",
+        "short_name": "Cao X",
+        "identifiers": [],
+        "affiliations": [
+          "College of Fisheries, Engineering Research Center of Green Development for Conventional Aquatic Biological Industry in the Yangtze River Economic Belt, Ministry of Education, Huazhong Agricultural University, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Gao, Jian",
+        "short_name": "Gao J",
+        "identifiers": [],
+        "affiliations": [
+          "College of Fisheries, Engineering Research Center of Green Development for Conventional Aquatic Biological Industry in the Yangtze River Economic Belt, Ministry of Education, Huazhong Agricultural University, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Singchat, Worapong",
+        "short_name": "Singchat W",
+        "identifiers": [],
+        "affiliations": [
+          "Animal Genomics and Bioresource Research Unit (AGB Research Unit), Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+          "Interdisciplinary Graduate Program in Bioscience, Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+          "Biodiversity Center Kasetsart University (BDCKU), Bangkok, Thailand."
+        ]
+      },
+      {
+        "full_name": "Srikulnath, Kornsorn",
+        "short_name": "Srikulnath K",
+        "identifiers": [],
+        "affiliations": [
+          "Animal Genomics and Bioresource Research Unit (AGB Research Unit), Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+          "Interdisciplinary Graduate Program in Bioscience, Faculty of Science, Kasetsart University, Bangkok, Thailand.",
+          "Biodiversity Center Kasetsart University (BDCKU), Bangkok, Thailand."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in cell and developmental biology"
+    ],
+    "journal_abbrev": [
+      "Front Cell Dev Biol"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 11:30",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43101463",
+      "42776751",
+      "39247622",
+      "42475469",
+      "23899809",
+      "31291240",
+      "34830012",
+      "38589507",
+      "32518062",
+      "41648389",
+      "24154524",
+      "38795738",
+      "20062077",
+      "26493402",
+      "39288813",
+      "41405655",
+      "35961774",
+      "37511616",
+      "6400221",
+      "37863127",
+      "35388415",
+      "21889902",
+      "19211840",
+      "29567370",
+      "41496179",
+      "27489338",
+      "29672665",
+      "42763345",
+      "23284048",
+      "23763374",
+      "31708395",
+      "19884253",
+      "42520502",
+      "23222436",
+      "25625205",
+      "42675177",
+      "41465770",
+      "24556841",
+      "39243300",
+      "30021843",
+      "8688553",
+      "23421646",
+      "33872754",
+      "25894314",
+      "35817827",
+      "12015119",
+      "40987554",
+      "25520504",
+      "42121026",
+      "30304685",
+      "24284207",
+      "24140012",
+      "23613587",
+      "41817770",
+      "42658278",
+      "23796598",
+      "23055977",
+      "42455437",
+      "18843372",
+      "42251751",
+      "41874414",
+      "35793279",
+      "35408902",
+      "12429841",
+      "27368375",
+      "20696906",
+      "11439342",
+      "20952538",
+      "36282971",
+      "18766201",
+      "21734012",
+      "41676893",
+      "40790730",
+      "42940916",
+      "42239216",
+      "39229824",
+      "34037700",
+      "32783941",
+      "25946375",
+      "37331841",
+      "23796636",
+      "21082043",
+      "33960537",
+      "39779678",
+      "32182338",
+      "23758806",
+      "12972560",
+      "38421617",
+      "29093088",
+      "40886823",
+      "11473355",
+      "38332313",
+      "8626773",
+      "27324917",
+      "10087627",
+      "39909233",
+      "42870252",
+      "16293",
+      "36835147",
+      "37263320"
+    ],
+    "review": [
+      "43101463",
+      "23899809",
+      "41405655",
+      "37511616",
+      "6400221",
+      "21889902",
+      "29567370",
+      "41496179",
+      "23284048",
+      "19884253",
+      "23222436",
+      "41465770",
+      "24556841",
+      "30021843",
+      "23421646",
+      "40987554",
+      "24140012",
+      "41817770",
+      "42658278",
+      "23796598",
+      "42455437",
+      "35408902",
+      "18766201",
+      "41676893",
+      "34037700",
+      "37331841",
+      "23796636",
+      "39909233",
+      "16293"
+    ],
+    "pmc": [
+      "13809955"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43101463/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-797",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.3389/fcell.2026.1925369",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

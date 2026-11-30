@@ -1,0 +1,491 @@
+{
+  "identity": {
+    "pmid": "43073272",
+    "doi": "10.1038/s41467-026-79380-1",
+    "title": "ALK(R1275Q) expands Schwann cell precursor-like cells during sympathoadrenal commitment, creating a permissive state for neuroblastoma initiation."
+  },
+  "content": {
+    "abstract": "Neuroblastoma (NB) arises from neural crest-derived cells of the sympathoadrenal lineage, yet how predisposing genetic lesions influence early human development remains poorly understood. Here, we use patient-derived induced pluripotent stem cell (iPSC) models carrying the familial ALK R1275Q mutation to investigate its role during sympathoadrenal differentiation. We show that ALK R1275Q delays lineage maturation and sustains a proliferative progenitor state characterized by elevated ALK signaling and expansion of a Schwann cell precursor (SCP)-like population. This SCP-like state persists during differentiation and is reduced by ALK inhibition or CRISPR-based mutation correction. Although ALK R1275Q alone is insufficient to drive tumor formation in vivo, it enhances susceptibility to oncogenic transformation in cooperation with MYCN. Together, these findings support a model in which ALK R1275Q reshapes developmental trajectories by maintaining a proliferative SCP-like progenitor state, thereby creating a permissive cellular context for NB initiation.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Anaplastic Lymphoma Kinase/genetics/metabolism",
+      "Humans",
+      "*Schwann Cells/metabolism/pathology/cytology",
+      "*Neuroblastoma/genetics/pathology/metabolism",
+      "Animals",
+      "Cell Differentiation/genetics",
+      "Induced Pluripotent Stem Cells/metabolism/pathology",
+      "N-Myc Proto-Oncogene Protein/metabolism/genetics",
+      "Mice",
+      "Cell Proliferation",
+      "Mutation",
+      "Signal Transduction",
+      "Neural Crest/cytology",
+      "Cell Transformation, Neoplastic/genetics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Mingzhi",
+        "Polychronopoulos, Panagiotis Alkinoos",
+        "Xia, Yiming",
+        "Oppelt, Ann-Sophie",
+        "Navarro, Ana Marin",
+        "Chuang, Tzu-Po",
+        "Zubillaga, Veronica",
+        "Cheng, Huaitao",
+        "Lin, Qirong",
+        "Boutin, Lola",
+        "Baulenas-Farres, Merce",
+        "Ryu, Jinhye",
+        "Zhou, Leilei",
+        "Metzger, Hugo",
+        "Enge, Martin",
+        "Bexell, Daniel",
+        "Johnsen, John Inge",
+        "Bedoya-Reina, Oscar C",
+        "Palmer, Ruth",
+        "Kogner, Per",
+        "Falk, Anna",
+        "Wilhelm, Margareta"
+      ],
+      "short_names": [
+        "Liu M",
+        "Polychronopoulos PA",
+        "Xia Y",
+        "Oppelt AS",
+        "Navarro AM",
+        "Chuang TP",
+        "Zubillaga V",
+        "Cheng H",
+        "Lin Q",
+        "Boutin L",
+        "Baulenas-Farres M",
+        "Ryu J",
+        "Zhou L",
+        "Metzger H",
+        "Enge M",
+        "Bexell D",
+        "Johnsen JI",
+        "Bedoya-Reina OC",
+        "Palmer R",
+        "Kogner P",
+        "Falk A",
+        "Wilhelm M"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-5842-8307",
+        "ORCID: 0009-0002-5051-2509",
+        "ORCID: 0000-0001-7948-2417",
+        "ORCID: 0000-0001-7928-6731",
+        "ORCID: 0000-0002-3851-4723",
+        "ORCID: 0009-0000-1837-0753",
+        "ORCID: 0000-0001-8748-8931",
+        "ORCID: 0000-0001-9426-9550",
+        "ORCID: 0000-0003-1277-812X",
+        "ORCID: 0000-0002-2735-8470",
+        "ORCID: 0000-0002-2202-9694",
+        "ORCID: 0000-0003-1634-8610",
+        "ORCID: 0000-0002-0516-9724"
+      ],
+      "affiliations": [
+        "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Women's and Children's Health (KBH), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Medical Biochemistry and Cell Biology, Institute of Biomedicine, Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden.",
+        "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Oncology-Pathology, Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Cell and Molecular Biology (CMB), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Oncology-Pathology, Karolinska Institutet, Stockholm, Sweden.",
+        "Division of Translational Cancer Research, Department of Laboratory Medicine, Lund University, Lund, Sweden.",
+        "Department of Women's and Children's Health (KBH), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Women's and Children's Health (KBH), Karolinska Institutet, Stockholm, Sweden.",
+        "School of Medical Sciences, Orebro University, Orebro, Sweden.",
+        "Department of Medical Biochemistry and Cell Biology, Institute of Biomedicine, Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden.",
+        "Department of Women's and Children's Health (KBH), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Neuroscience, Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Experimental Medical Science, Lund Stem Cell Center, Science for Life Laboratory, Lund University, Lund, Sweden.",
+        "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden. margareta.wilhelm@ki.se."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Mingzhi",
+        "short_name": "Liu M",
+        "identifiers": [
+          "0000-0001-5842-8307"
+        ],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Polychronopoulos, Panagiotis Alkinoos",
+        "short_name": "Polychronopoulos PA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Women's and Children's Health (KBH), Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Xia, Yiming",
+        "short_name": "Xia Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Oppelt, Ann-Sophie",
+        "short_name": "Oppelt AS",
+        "identifiers": [
+          "0009-0002-5051-2509"
+        ],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Navarro, Ana Marin",
+        "short_name": "Navarro AM",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Chuang, Tzu-Po",
+        "short_name": "Chuang TP",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medical Biochemistry and Cell Biology, Institute of Biomedicine, Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden."
+        ]
+      },
+      {
+        "full_name": "Zubillaga, Veronica",
+        "short_name": "Zubillaga V",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Cheng, Huaitao",
+        "short_name": "Cheng H",
+        "identifiers": [
+          "0000-0001-7948-2417"
+        ],
+        "affiliations": [
+          "Department of Oncology-Pathology, Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Lin, Qirong",
+        "short_name": "Lin Q",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cell and Molecular Biology (CMB), Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Boutin, Lola",
+        "short_name": "Boutin L",
+        "identifiers": [
+          "0000-0001-7928-6731"
+        ],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Baulenas-Farrés, Mercè",
+        "short_name": "Baulenas-Farrés M",
+        "identifiers": [
+          "0000-0002-3851-4723"
+        ],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Ryu, Jinhye",
+        "short_name": "Ryu J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Zhou, Leilei",
+        "short_name": "Zhou L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Metzger, Hugo",
+        "short_name": "Metzger H",
+        "identifiers": [
+          "0009-0000-1837-0753"
+        ],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Enge, Martin",
+        "short_name": "Enge M",
+        "identifiers": [
+          "0000-0001-8748-8931"
+        ],
+        "affiliations": [
+          "Department of Oncology-Pathology, Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Bexell, Daniel",
+        "short_name": "Bexell D",
+        "identifiers": [
+          "0000-0001-9426-9550"
+        ],
+        "affiliations": [
+          "Division of Translational Cancer Research, Department of Laboratory Medicine, Lund University, Lund, Sweden."
+        ]
+      },
+      {
+        "full_name": "Johnsen, John Inge",
+        "short_name": "Johnsen JI",
+        "identifiers": [
+          "0000-0003-1277-812X"
+        ],
+        "affiliations": [
+          "Department of Women's and Children's Health (KBH), Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Bedoya-Reina, Oscar C",
+        "short_name": "Bedoya-Reina OC",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Women's and Children's Health (KBH), Karolinska Institutet, Stockholm, Sweden.",
+          "School of Medical Sciences, Örebro University, Örebro, Sweden."
+        ]
+      },
+      {
+        "full_name": "Palmer, Ruth",
+        "short_name": "Palmer R",
+        "identifiers": [
+          "0000-0002-2735-8470"
+        ],
+        "affiliations": [
+          "Department of Medical Biochemistry and Cell Biology, Institute of Biomedicine, Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden."
+        ]
+      },
+      {
+        "full_name": "Kogner, Per",
+        "short_name": "Kogner P",
+        "identifiers": [
+          "0000-0002-2202-9694"
+        ],
+        "affiliations": [
+          "Department of Women's and Children's Health (KBH), Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Falk, Anna",
+        "short_name": "Falk A",
+        "identifiers": [
+          "0000-0003-1634-8610"
+        ],
+        "affiliations": [
+          "Department of Neuroscience, Karolinska Institutet, Stockholm, Sweden.",
+          "Department of Experimental Medical Science, Lund Stem Cell Center, Science for Life Laboratory, Lund University, Lund, Sweden."
+        ]
+      },
+      {
+        "full_name": "Wilhelm, Margareta",
+        "short_name": "Wilhelm M",
+        "identifiers": [
+          "0000-0002-0516-9724"
+        ],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology (MTC), Karolinska Institutet, Stockholm, Sweden. margareta.wilhelm@ki.se."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature communications"
+    ],
+    "journal_abbrev": [
+      "Nat Commun"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 05:33",
+    "fetched_at": "2026-11-30 22:46:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43073272",
+      "41560679",
+      "27707976",
+      "24947326",
+      "26829053",
+      "22484425",
+      "30605844",
+      "33637566",
+      "29238067",
+      "22286764",
+      "33411331",
+      "34769149",
+      "26222553",
+      "39292691",
+      "28455243",
+      "24811913",
+      "38451815",
+      "29515255",
+      "34020009",
+      "31262882",
+      "32966799",
+      "33657257",
+      "22789543",
+      "29321660",
+      "24293393",
+      "30848386",
+      "28459463",
+      "25652313",
+      "39217332",
+      "20719933",
+      "22439933",
+      "24356251",
+      "42691625",
+      "39367051",
+      "29638111",
+      "22085494",
+      "39528654",
+      "31780656",
+      "22192458",
+      "22751132",
+      "39900433",
+      "34655293",
+      "25228590",
+      "38858548",
+      "42648464",
+      "41644599",
+      "39907037",
+      "27165366",
+      "38864832",
+      "20080637",
+      "38154064",
+      "21501576",
+      "38702304",
+      "26687816",
+      "29505958",
+      "21989914",
+      "31218818",
+      "38653778",
+      "33932101",
+      "23889739",
+      "21625996",
+      "21829174",
+      "21945349",
+      "30538293",
+      "38927035",
+      "22932897",
+      "22249260",
+      "19834598",
+      "27483357",
+      "36661413",
+      "38670553",
+      "30021854",
+      "38222111",
+      "24830726",
+      "21838707",
+      "26299615",
+      "31637848",
+      "18923524",
+      "25805801",
+      "29374092",
+      "31685444",
+      "36812383",
+      "34416224",
+      "26616860",
+      "31937834",
+      "40015087",
+      "34591871",
+      "25797249",
+      "29445162",
+      "29374774",
+      "23104988",
+      "18923525",
+      "37958555",
+      "25345447",
+      "30612140",
+      "36520365",
+      "33141118",
+      "22266870",
+      "33500353",
+      "40353332"
+    ],
+    "review": [
+      "43073272",
+      "34769149",
+      "33657257",
+      "30848386",
+      "20719933",
+      "27165366",
+      "21501576",
+      "21945349",
+      "29374774"
+    ],
+    "pmc": [
+      "13793629"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/neuroblastoma.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Neuroblastoma"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-026-79380-1",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43073272/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

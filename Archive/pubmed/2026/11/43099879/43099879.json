@@ -1,0 +1,331 @@
+{
+  "identity": {
+    "pmid": "43099879",
+    "doi": "10.1021/acssensors.6c00071",
+    "title": "An Amplified Luminescent Proximity Homogeneous Assay-Implemented CRISPR/Cas13a System for Noncoding RNA Detection."
+  },
+  "content": {
+    "abstract": "The CRISPR-Cas13a detection system is an RNA detection method developed in recent years, which precisely identifies the target RNA sequence to be detected by base complementary pairing. In this study, the homogeneous light‑initiated chemiluminescence system and CRISPR-Cas13a are integrated to develop a novel RNA detection system with higher sensitivity, the amplified luminescent proximity homogeneous assay (Alpha)-CRISPR RNA detection system. The RNA probe is functionalized with Alpha beads to form an innovative reporter. The Alpha RNA reporter exhibits enhanced luminescence efficiency compared to conventional RNA fluorescent probes, yielding superior sensitivity for the detection system. The results demonstrate that this method achieves precise RNA target detection within 1 h, halving the detection time compared to PCR. With a detection limit of 100 fM without requiring amplification steps, it exhibits 100-fold higher sensitivity than systems using conventional fluorescent probes. The platform successfully detects diverse RNA biomarkers, including long noncoding RNAs, microRNAs, and circular RNAs. Validation using clinical serum samples from healthy volunteers and patients with kidney disease confirms that the assay reliably quantifies lncRNA H19 across a range of concentrations, with results showing concordance with those obtained by RT-qPCR. The Alpha-CRISPR RNA detection system developed in this study integrates AlphaLISA technology with the CRISPR-Cas13a system, achieving significantly enhanced detection sensitivity. This synergistic integration expands the repertoire of CRISPR-Cas13a-based RNA detection methodologies, demonstrating substantial application potential in fundamental medical research and clinical diagnostics.",
+    "keywords": [
+      "Alpha-CRISPR RNA detection system",
+      "AlphaLISA",
+      "CRISPR-Cas13a",
+      "RNA detection",
+      "fluorescent probes"
+    ],
+    "mesh_terms": [
+      "*CRISPR-Cas Systems/genetics",
+      "Humans",
+      "*Luminescent Measurements/methods",
+      "Fluorescent Dyes/chemistry",
+      "*RNA, Untranslated/genetics/blood/analysis",
+      "Limit of Detection",
+      "MicroRNAs/blood",
+      "*RNA, Long Noncoding/blood/genetics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Lu, Yaofan",
+        "Cheng, Zhenya",
+        "Wang, Zheng",
+        "Ma, Fuyuan",
+        "Han, Jingxia",
+        "Ma, Jingyuan",
+        "Xu, Jingxuan",
+        "Gu, Bing",
+        "Zhou, Xiumei",
+        "Zhao, Xueqin",
+        "Huang, Biao",
+        "Qin, Yuan"
+      ],
+      "short_names": [
+        "Lu Y",
+        "Cheng Z",
+        "Wang Z",
+        "Ma F",
+        "Han J",
+        "Ma J",
+        "Xu J",
+        "Gu B",
+        "Zhou X",
+        "Zhao X",
+        "Huang B",
+        "Qin Y"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7764-3213",
+        "ORCID: 0000-0003-1883-0670",
+        "ORCID: 0000-0002-5651-8293"
+      ],
+      "affiliations": [
+        "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China.",
+        "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China.",
+        "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China.",
+        "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China.",
+        "State Key Laboratory of Medicinal Chemical Biology, Nankai University, Tianjin300350, China.",
+        "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China.",
+        "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China.",
+        "Department of Clinical Laboratory Medicine, Guangdong Provincial People's Hospital (Guangdong Academy of Medical Sciences), Southern Medical University, Guangzhou510080, China.",
+        "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China.",
+        "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China.",
+        "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China.",
+        "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China.",
+        "State Key Laboratory of Medicinal Chemical Biology, Nankai University, Tianjin300350, China.",
+        "Affiliated Xiaoshan Hospital, Hangzhou Normal University , Hangzhou310014, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Lu, Yaofan",
+        "short_name": "Lu Y",
+        "identifiers": [],
+        "affiliations": [
+          "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China."
+        ]
+      },
+      {
+        "full_name": "Cheng, Zhenya",
+        "short_name": "Cheng Z",
+        "identifiers": [],
+        "affiliations": [
+          "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Zheng",
+        "short_name": "Wang Z",
+        "identifiers": [],
+        "affiliations": [
+          "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Fuyuan",
+        "short_name": "Ma F",
+        "identifiers": [],
+        "affiliations": [
+          "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China."
+        ]
+      },
+      {
+        "full_name": "Han, Jingxia",
+        "short_name": "Han J",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Medicinal Chemical Biology, Nankai University, Tianjin300350, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Jingyuan",
+        "short_name": "Ma J",
+        "identifiers": [],
+        "affiliations": [
+          "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Jingxuan",
+        "short_name": "Xu J",
+        "identifiers": [],
+        "affiliations": [
+          "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China."
+        ]
+      },
+      {
+        "full_name": "Gu, Bing",
+        "short_name": "Gu B",
+        "identifiers": [
+          "0000-0001-7764-3213"
+        ],
+        "affiliations": [
+          "Department of Clinical Laboratory Medicine, Guangdong Provincial People's Hospital (Guangdong Academy of Medical Sciences), Southern Medical University, Guangzhou510080, China."
+        ]
+      },
+      {
+        "full_name": "Zhou, Xiumei",
+        "short_name": "Zhou X",
+        "identifiers": [],
+        "affiliations": [
+          "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Xueqin",
+        "short_name": "Zhao X",
+        "identifiers": [],
+        "affiliations": [
+          "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Biao",
+        "short_name": "Huang B",
+        "identifiers": [
+          "0000-0003-1883-0670"
+        ],
+        "affiliations": [
+          "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China."
+        ]
+      },
+      {
+        "full_name": "Qin, Yuan",
+        "short_name": "Qin Y",
+        "identifiers": [
+          "0000-0002-5651-8293"
+        ],
+        "affiliations": [
+          "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou310018, China.",
+          "State Key Laboratory of Medicinal Chemical Biology, Nankai University, Tianjin300350, China.",
+          "Affiliated Xiaoshan Hospital, Hangzhou Normal University , Hangzhou310014, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ACS sensors"
+    ],
+    "journal_abbrev": [
+      "ACS Sens"
+    ],
+    "pub_date": "2026 Nov 27",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 05:38",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43099879",
+      "42212930",
+      "40719649",
+      "40054218",
+      "40750193",
+      "41663226",
+      "38636316",
+      "35586918",
+      "37116358",
+      "41421070",
+      "39704190",
+      "40602043",
+      "39167939",
+      "40676485",
+      "39884612",
+      "41955489",
+      "41423170",
+      "40555854",
+      "40675426",
+      "42184674",
+      "40300474",
+      "38153113",
+      "41746436",
+      "41834687",
+      "41026506",
+      "42763165",
+      "42132561",
+      "41510755",
+      "35533568",
+      "40480571",
+      "41636073",
+      "42971085",
+      "39740568",
+      "40398759",
+      "40368251",
+      "39834214",
+      "42600441",
+      "40959136",
+      "41871065",
+      "41656593",
+      "42249743",
+      "38969407",
+      "40286513",
+      "35690427",
+      "38719418",
+      "42009554",
+      "41093525",
+      "41686171",
+      "41991300",
+      "40780174",
+      "39263843",
+      "36569102",
+      "42105578",
+      "41954204",
+      "43009987",
+      "42118102",
+      "39838754",
+      "42662332",
+      "42142632",
+      "33498106",
+      "39017814",
+      "40728278",
+      "37717422",
+      "40194350",
+      "30873832",
+      "34369102",
+      "36965355",
+      "39397178",
+      "42670258",
+      "38554484",
+      "41914763",
+      "37824705",
+      "38770656",
+      "41640077",
+      "40551276",
+      "41713039",
+      "40019770",
+      "39535619",
+      "40886435",
+      "39369515",
+      "38399687",
+      "40885054",
+      "41177337",
+      "39950596",
+      "39542328",
+      "42520632",
+      "41093884",
+      "37432138",
+      "40763823",
+      "41352906",
+      "42233593",
+      "33306075",
+      "42521788",
+      "41093508",
+      "33379087",
+      "41416796",
+      "39129860",
+      "38652440",
+      "40277382",
+      "36686235"
+    ],
+    "review": [
+      "43099879",
+      "40555854",
+      "40300474",
+      "41991300",
+      "36569102"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/ascefj/article-lookup/doi/10.1021/acssensors.6c00071",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

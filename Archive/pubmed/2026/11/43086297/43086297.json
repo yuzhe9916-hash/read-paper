@@ -1,0 +1,292 @@
+{
+  "identity": {
+    "pmid": "43086297",
+    "doi": "10.1038/s41531-026-01516-3",
+    "title": "Machine-learning-assisted CRISPR/Cas12a biosensing for biomarker identification of neurodegenerative movement disorders."
+  },
+  "content": {
+    "abstract": "Neurodegenerative movement disorders (NMDs) such as Parkinson's disease (PD), progressive supranuclear palsy (PSP) and multiple system atrophy (MSA) share overlapping clinical features yet distinct pathology, complicating early diagnosis. We present a machine-learning-assisted, glass-fiber-based CRISPR-Cas12a immunosensing platform (GUSCI) for multiplexed quantification of five extracellular-vesicle (EV) biomarkers in paired serum and serum-derived CD81(+) EVs. Across 340 clinical samples, integrated EV biomarker profiles supported exploratory classification analyses and generally showed stronger discriminatory signals than matched serum markers. EV-derived 4R Tau enabled discrimination of PSP (AUC = 0.848 (95% CI 0.7379-0.9362)), whereas combined EV signatures of IL-6, TNF-alpha and alpha-synuclein distinguished PD (AUC = 0.823 (95% CI 0.7185-0.8988)). These findings support serum-derived EV biomarker profiling by GUSCI as a promising exploratory framework for biomarker discovery and differential diagnosis in NMDs.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ou, Yourong",
+        "Guo, Zijun",
+        "Zou, Siyi",
+        "Li, Jingze",
+        "Li, Danyu",
+        "Zhang, Zhiheng",
+        "Jiang, Shujing",
+        "Sun, Congcong",
+        "Liu, Guozhen"
+      ],
+      "short_names": [
+        "Ou Y",
+        "Guo Z",
+        "Zou S",
+        "Li J",
+        "Li D",
+        "Zhang Z",
+        "Jiang S",
+        "Sun C",
+        "Liu G"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Integrated Devices and Intelligent Diagnosis (ID2) Laboratory, CUHK(SZ)- Boyalife Joint Laboratory of Regenerative Medicine Engineering, School of Medicine, The Chinese University of Hong Kong, Shenzhen, China.",
+        "Integrated Devices and Intelligent Diagnosis (ID2) Laboratory, CUHK(SZ)- Boyalife Joint Laboratory of Regenerative Medicine Engineering, School of Medicine, The Chinese University of Hong Kong, Shenzhen, China.",
+        "Integrated Devices and Intelligent Diagnosis (ID2) Laboratory, CUHK(SZ)- Boyalife Joint Laboratory of Regenerative Medicine Engineering, School of Medicine, The Chinese University of Hong Kong, Shenzhen, China.",
+        "Integrated Devices and Intelligent Diagnosis (ID2) Laboratory, CUHK(SZ)- Boyalife Joint Laboratory of Regenerative Medicine Engineering, School of Medicine, The Chinese University of Hong Kong, Shenzhen, China.",
+        "Integrated Devices and Intelligent Diagnosis (ID2) Laboratory, CUHK(SZ)- Boyalife Joint Laboratory of Regenerative Medicine Engineering, School of Medicine, The Chinese University of Hong Kong, Shenzhen, China.",
+        "Integrated Devices and Intelligent Diagnosis (ID2) Laboratory, CUHK(SZ)- Boyalife Joint Laboratory of Regenerative Medicine Engineering, School of Medicine, The Chinese University of Hong Kong, Shenzhen, China.",
+        "Department of Pathology, Jinan Central Clinical College of Shandong first medical University, Jinan, Shandong Province, China.",
+        "Department of Neurology, Qilu Hospital of Shandong University, Jinan, Shandong Province, China.",
+        "Integrated Devices and Intelligent Diagnosis (ID2) Laboratory, CUHK(SZ)- Boyalife Joint Laboratory of Regenerative Medicine Engineering, School of Medicine, The Chinese University of Hong Kong, Shenzhen, China. liuguozhen@cuhk.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ou, Yourong",
+        "short_name": "Ou Y",
+        "identifiers": [],
+        "affiliations": [
+          "Integrated Devices and Intelligent Diagnosis (ID2) Laboratory, CUHK(SZ)- Boyalife Joint Laboratory of Regenerative Medicine Engineering, School of Medicine, The Chinese University of Hong Kong, Shenzhen, China."
+        ]
+      },
+      {
+        "full_name": "Guo, Zijun",
+        "short_name": "Guo Z",
+        "identifiers": [],
+        "affiliations": [
+          "Integrated Devices and Intelligent Diagnosis (ID2) Laboratory, CUHK(SZ)- Boyalife Joint Laboratory of Regenerative Medicine Engineering, School of Medicine, The Chinese University of Hong Kong, Shenzhen, China."
+        ]
+      },
+      {
+        "full_name": "Zou, Siyi",
+        "short_name": "Zou S",
+        "identifiers": [],
+        "affiliations": [
+          "Integrated Devices and Intelligent Diagnosis (ID2) Laboratory, CUHK(SZ)- Boyalife Joint Laboratory of Regenerative Medicine Engineering, School of Medicine, The Chinese University of Hong Kong, Shenzhen, China."
+        ]
+      },
+      {
+        "full_name": "Li, Jingze",
+        "short_name": "Li J",
+        "identifiers": [],
+        "affiliations": [
+          "Integrated Devices and Intelligent Diagnosis (ID2) Laboratory, CUHK(SZ)- Boyalife Joint Laboratory of Regenerative Medicine Engineering, School of Medicine, The Chinese University of Hong Kong, Shenzhen, China."
+        ]
+      },
+      {
+        "full_name": "Li, Danyu",
+        "short_name": "Li D",
+        "identifiers": [],
+        "affiliations": [
+          "Integrated Devices and Intelligent Diagnosis (ID2) Laboratory, CUHK(SZ)- Boyalife Joint Laboratory of Regenerative Medicine Engineering, School of Medicine, The Chinese University of Hong Kong, Shenzhen, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Zhiheng",
+        "short_name": "Zhang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Integrated Devices and Intelligent Diagnosis (ID2) Laboratory, CUHK(SZ)- Boyalife Joint Laboratory of Regenerative Medicine Engineering, School of Medicine, The Chinese University of Hong Kong, Shenzhen, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Shujing",
+        "short_name": "Jiang S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, Jinan Central Clinical College of Shandong first medical University, Jinan, Shandong Province, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Congcong",
+        "short_name": "Sun C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurology, Qilu Hospital of Shandong University, Jinan, Shandong Province, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Guozhen",
+        "short_name": "Liu G",
+        "identifiers": [],
+        "affiliations": [
+          "Integrated Devices and Intelligent Diagnosis (ID2) Laboratory, CUHK(SZ)- Boyalife Joint Laboratory of Regenerative Medicine Engineering, School of Medicine, The Chinese University of Hong Kong, Shenzhen, China. liuguozhen@cuhk.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "NPJ Parkinson's disease"
+    ],
+    "journal_abbrev": [
+      "NPJ Parkinsons Dis"
+    ],
+    "pub_date": "2026 Aug 13",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-30 22:45:26"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43086297",
+      "42475080",
+      "36481435",
+      "41793057",
+      "34022266",
+      "42561739",
+      "34363416",
+      "40972491",
+      "37803478",
+      "31860007",
+      "38995454",
+      "42381593",
+      "42157002",
+      "42872588",
+      "31406572",
+      "41489552",
+      "38678852",
+      "24507721",
+      "39519214",
+      "39164482",
+      "38103086",
+      "32273329",
+      "24286700",
+      "41775795",
+      "42308681",
+      "29948175",
+      "38048087",
+      "30390673",
+      "43098668",
+      "37416941",
+      "42939016",
+      "42068059",
+      "42810100",
+      "41712854",
+      "34002893",
+      "42995735",
+      "30178175",
+      "41324773",
+      "42498788",
+      "39342078",
+      "33826157",
+      "33137232",
+      "33669043",
+      "42259077",
+      "38359614",
+      "32817412",
+      "21317042",
+      "42984461",
+      "41977449",
+      "41892837",
+      "40541208",
+      "42783223",
+      "36781585",
+      "42814674",
+      "38939363",
+      "27489771",
+      "32622301",
+      "42393224",
+      "42768739",
+      "41813344",
+      "42035898",
+      "37680022",
+      "42554870",
+      "38999992",
+      "41923523",
+      "41197617",
+      "42641282",
+      "35253777",
+      "41995607",
+      "23406296",
+      "35501501",
+      "41546974",
+      "31572166",
+      "38148738",
+      "40282991",
+      "41962171",
+      "34067663",
+      "30796010",
+      "36741351",
+      "40317792",
+      "39595076",
+      "39688304",
+      "22192419",
+      "26102022",
+      "27509057",
+      "25589779",
+      "41405696",
+      "32078894",
+      "39837648",
+      "35447488",
+      "42399458",
+      "39662313",
+      "38529496",
+      "30185816",
+      "18386627",
+      "36156206",
+      "30218110",
+      "39726015",
+      "36756345",
+      "28268209"
+    ],
+    "review": [
+      "43086297",
+      "38103086",
+      "37416941",
+      "42995735",
+      "41324773",
+      "38939363",
+      "42035898",
+      "23406296",
+      "40282991",
+      "41405696",
+      "42399458",
+      "18386627"
+    ],
+    "pmc": [
+      "13809168"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41531-026-01516-3",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43086297/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-387",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

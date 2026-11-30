@@ -1,0 +1,358 @@
+{
+  "identity": {
+    "pmid": "43082522",
+    "doi": "10.3390/bios16110627",
+    "title": "Biosensing Strategies for Bacterial Detection and Antimicrobial Susceptibility Testing: A Narrative Review."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Growing research interest has focused on biosensing platforms as rapid, sensitive and economically advantageous tools for bacterial identification and antimicrobial resistance or susceptibility assessment in microbiological diagnostics. Conventional microbiological workflows remain essential reference methods but may require extended incubation and processing times. A wide range of biosensing strategies has therefore been investigated to accelerate bacterial detection and the assessment of antimicrobial response. METHODS: This narrative review examines biosensing approaches relevant to bacterial detection and AST, including living-cell and whole-cell biosensors, electrochemical and impedimetric platforms, optical biosensors, bacteriophage-based systems, immunosensors, aptamer-based technologies, microfluidic approaches, and CRISPR-associated molecular detection. Particular attention is given to the distinction between platforms in which living cells function as sensing elements and systems in which bacterial cells or bacterial components represent the analytical target. RESULTS: Reported analytical performance varied considerably according to bacterial species, recognition element, transduction strategy, sample matrix, sample-preparation requirements, and validation design. Selected experimental platforms achieved rapid detection or antimicrobial-response measurements; however, many studies were performed using buffer systems, artificially spiked samples, or relatively limited collections of bacterial isolates. Phenotypic AST platforms, molecular resistance-detection systems, and bacterial-identification technologies provide different types of information and should therefore not be considered interchangeable. Translation into routine microbiology remains limited by challenges related to sample preparation, reproducibility, sensor stability, standardization, validation against reference methods, and integration into clinical workflows. CONCLUSIONS: Cell-based and related biosensing approaches show potential to complement conventional microbiological methods, but further standardisation, validation and integration into routine workflows are required before widespread clinical implementation.",
+    "keywords": [
+      "antimicrobial susceptibility testing",
+      "bacterial detection",
+      "biosensors",
+      "cell-based",
+      "microbiological diagnostics",
+      "microbiology",
+      "phenotypic AST",
+      "whole-cell biosensors"
+    ],
+    "mesh_terms": [
+      "*Biosensing Techniques",
+      "*Bacteria/isolation & purification/drug effects",
+      "Microbial Sensitivity Tests",
+      "Humans",
+      "Anti-Bacterial Agents/pharmacology"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Corolea, Alessandra",
+        "Dima, Lorena",
+        "Neculoiu, Carmen-Daniela",
+        "Idomir, Mihaela Elena",
+        "Ripszky, Alexandra",
+        "Pituru, Silviu Mirel",
+        "Badea, Mihaela"
+      ],
+      "short_names": [
+        "Corolea A",
+        "Dima L",
+        "Neculoiu CD",
+        "Idomir ME",
+        "Ripszky A",
+        "Pituru SM",
+        "Badea M"
+      ],
+      "auids": [
+        "ORCID: 0009-0000-3930-8174",
+        "ORCID: 0000-0002-4406-9304",
+        "ORCID: 0000-0003-2947-1458",
+        "ORCID: 0000-0002-4345-282X",
+        "ORCID: 0000-0003-4824-2175"
+      ],
+      "affiliations": [
+        "Faculty of Medicine, Transilvania University of Brasov, No. 56, Nicolae Balcescu Street, 500019 Brasov, Romania.",
+        "Emergency County Clinical Hospital of Brasov, Calea Bucuresti 25, 500326 Brasov, Romania.",
+        "Faculty of Medicine, Transilvania University of Brasov, No. 56, Nicolae Balcescu Street, 500019 Brasov, Romania.",
+        "Faculty of Medicine, Transilvania University of Brasov, No. 56, Nicolae Balcescu Street, 500019 Brasov, Romania.",
+        "Emergency County Clinical Hospital of Brasov, Calea Bucuresti 25, 500326 Brasov, Romania.",
+        "Faculty of Medicine, Transilvania University of Brasov, No. 56, Nicolae Balcescu Street, 500019 Brasov, Romania.",
+        "Emergency County Clinical Hospital of Brasov, Calea Bucuresti 25, 500326 Brasov, Romania.",
+        "The Interdisciplinary Center for Dental Research and Development, \"Carol Davila\" University of Medicine and Pharmacy, 19-21 Jean Louis Calderon, 020032 Bucharest, Romania.",
+        "Department of Biochemistry, Faculty of Dental Medicine, \"Carol Davila\" University of Medicine and Pharmacy, 37 Dionisie Lupu Street, 020021 Bucharest, Romania.",
+        "Department of Professional Organization and Medical Legislation-Malpractice, \"Carol Davila\" University of Medicine and Pharmacy, 37 Dionisie Lupu Street, 020021 Bucharest, Romania.",
+        "Faculty of Medicine, Transilvania University of Brasov, No. 56, Nicolae Balcescu Street, 500019 Brasov, Romania."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Corolea, Alessandra",
+        "short_name": "Corolea A",
+        "identifiers": [
+          "0009-0000-3930-8174"
+        ],
+        "affiliations": [
+          "Faculty of Medicine, Transilvania University of Brasov, No. 56, Nicolae Bălcescu Street, 500019 Brașov, Romania.",
+          "Emergency County Clinical Hospital of Brasov, Calea București 25, 500326 Brasov, Romania."
+        ]
+      },
+      {
+        "full_name": "Dima, Lorena",
+        "short_name": "Dima L",
+        "identifiers": [
+          "0000-0002-4406-9304"
+        ],
+        "affiliations": [
+          "Faculty of Medicine, Transilvania University of Brasov, No. 56, Nicolae Bălcescu Street, 500019 Brașov, Romania."
+        ]
+      },
+      {
+        "full_name": "Neculoiu, Carmen-Daniela",
+        "short_name": "Neculoiu CD",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Medicine, Transilvania University of Brasov, No. 56, Nicolae Bălcescu Street, 500019 Brașov, Romania.",
+          "Emergency County Clinical Hospital of Brasov, Calea București 25, 500326 Brasov, Romania."
+        ]
+      },
+      {
+        "full_name": "Idomir, Mihaela Elena",
+        "short_name": "Idomir ME",
+        "identifiers": [
+          "0000-0003-2947-1458"
+        ],
+        "affiliations": [
+          "Faculty of Medicine, Transilvania University of Brasov, No. 56, Nicolae Bălcescu Street, 500019 Brașov, Romania.",
+          "Emergency County Clinical Hospital of Brasov, Calea București 25, 500326 Brasov, Romania."
+        ]
+      },
+      {
+        "full_name": "Ripszky, Alexandra",
+        "short_name": "Ripszky A",
+        "identifiers": [
+          "0000-0002-4345-282X"
+        ],
+        "affiliations": [
+          "The Interdisciplinary Center for Dental Research and Development, \"Carol Davila\" University of Medicine and Pharmacy, 19-21 Jean Louis Calderon, 020032 Bucharest, Romania.",
+          "Department of Biochemistry, Faculty of Dental Medicine, \"Carol Davila\" University of Medicine and Pharmacy, 37 Dionisie Lupu Street, 020021 Bucharest, Romania."
+        ]
+      },
+      {
+        "full_name": "Pituru, Silviu Mirel",
+        "short_name": "Pituru SM",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Professional Organization and Medical Legislation-Malpractice, \"Carol Davila\" University of Medicine and Pharmacy, 37 Dionisie Lupu Street, 020021 Bucharest, Romania."
+        ]
+      },
+      {
+        "full_name": "Badea, Mihaela",
+        "short_name": "Badea M",
+        "identifiers": [
+          "0000-0003-4824-2175"
+        ],
+        "affiliations": [
+          "Faculty of Medicine, Transilvania University of Brasov, No. 56, Nicolae Bălcescu Street, 500019 Brașov, Romania."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biosensors"
+    ],
+    "journal_abbrev": [
+      "Biosensors (Basel)"
+    ],
+    "pub_date": "2026 Nov 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 11:32",
+    "fetched_at": "2026-11-30 22:45:26"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43082522",
+      "42199442",
+      "42975711",
+      "41313020",
+      "42177967",
+      "42304723",
+      "42783141",
+      "41233678",
+      "42676354",
+      "42072864",
+      "42966235",
+      "42801164",
+      "42660359",
+      "21935774",
+      "43018141",
+      "43088954",
+      "32111591",
+      "41478043",
+      "36321557",
+      "42223605",
+      "35569858",
+      "42300619",
+      "42684932",
+      "23818283",
+      "42187450",
+      "37851522",
+      "42250677",
+      "43091414",
+      "42475469",
+      "37744478",
+      "41641524",
+      "42714132",
+      "42731626",
+      "42924527",
+      "41761131",
+      "34904892",
+      "28753748",
+      "41606937",
+      "41791433",
+      "39793371",
+      "42142806",
+      "42775889",
+      "43004800",
+      "36883560",
+      "42715723",
+      "42671221",
+      "39827743",
+      "41902172",
+      "41586305",
+      "43036101",
+      "34330036",
+      "42294714",
+      "24889716",
+      "30172527",
+      "40981441",
+      "42923460",
+      "32792573",
+      "31421358",
+      "43090123",
+      "42985328",
+      "42280889",
+      "40184880",
+      "41441922",
+      "41259748",
+      "34937177",
+      "42007994",
+      "28609716",
+      "38663322",
+      "42165978",
+      "40768945",
+      "36670352",
+      "42379827",
+      "41748974",
+      "42661832",
+      "42892549",
+      "41867145",
+      "42980816",
+      "41803510",
+      "40710110",
+      "42446189",
+      "40586583",
+      "42044246",
+      "42462648",
+      "35234503",
+      "41564360",
+      "40544537",
+      "30087140",
+      "29996565",
+      "42715733",
+      "42772154",
+      "41011877",
+      "26269925",
+      "43067052",
+      "34549971",
+      "38822742",
+      "42217635",
+      "39385605",
+      "27890457",
+      "42421787",
+      "32048983"
+    ],
+    "review": [
+      "43082522",
+      "42199442",
+      "42975711",
+      "42177967",
+      "42304723",
+      "42783141",
+      "41233678",
+      "42676354",
+      "42072864",
+      "42966235",
+      "42801164",
+      "42660359",
+      "43088954",
+      "41478043",
+      "36321557",
+      "42223605",
+      "35569858",
+      "42300619",
+      "23818283",
+      "42187450",
+      "42250677",
+      "43091414",
+      "37744478",
+      "41641524",
+      "42731626",
+      "42924527",
+      "41606937",
+      "41791433",
+      "39793371",
+      "42142806",
+      "43004800",
+      "42715723",
+      "42671221",
+      "39827743",
+      "41902172",
+      "41586305",
+      "43036101",
+      "30172527",
+      "42923460",
+      "31421358",
+      "43090123",
+      "42985328",
+      "42280889",
+      "40184880",
+      "41441922",
+      "42007994",
+      "42165978",
+      "40768945",
+      "41748974",
+      "42661832",
+      "42892549",
+      "42980816",
+      "41803510",
+      "40710110",
+      "40544537",
+      "29996565",
+      "42715733",
+      "42772154",
+      "41011877",
+      "26269925",
+      "43067052",
+      "38822742",
+      "42217635",
+      "39385605",
+      "27890457",
+      "42421787"
+    ],
+    "pmc": [
+      "13800779"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=bios16110627",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43082522/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

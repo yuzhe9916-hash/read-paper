@@ -1,0 +1,322 @@
+{
+  "identity": {
+    "pmid": "43100713",
+    "doi": "10.64898/2026.11.19.767930",
+    "title": "Antibody-Fcgamma receptor-driven NOX2 activation during phagocytosis of tumor cells is suppressed by CD47, preventing CD8 T cell engagement and immunotherapeutic responses."
+  },
+  "content": {
+    "abstract": "Antibody-dependent cellular phagocytosis (ADCP) contributes to the elimination of antibody-opsonized tumor cells and engagement of adaptive immunity. This process is inhibited by tumor-cell overexpression of CD47. Here, genome-wide CRISPR screens in macrophages identified the NADPH oxidase (NOX2 complex) and the CD47 receptor, SIRPalpha, as regulators of phagosome acidification. Target-cell CD47 suppressed NOX2 generation of reactive oxygen species at antibody densities that support ADCP, revealing distinct CD47-dependent thresholds for ADCP and oxidant generation. CD47 removal from the target cell delayed phagosome acidification in wild-type macrophages, but not in NOX2-deficient macrophages. Consistent with a role for this pathway in antitumor immunity, tumor-opsonizing anti-Tyrp1 therapy allowed clearance of CD47-deficient B16F10 melanoma tumors in approximately 36% of wild-type mice but failed in NOX2-deficient mice. Tumor clearance required CD8 T cells and IFNgamma, but perforin was dispensable. CD4 T cell depletion markedly improved tumor clearance. These findings suggest a noncanonical role for CD8 T cells in supporting ADCP-mediated tumor control. Combining anti-Tyrp1 with a mouse-serum-albumin-IL-2 fusion (MSA-IL-2) or PD-1 blockade enabled superior clearance of CD47-deficient tumors in NOX2-deficient mice, but not wild-type mice. Rechallenge experiments distinguished primary tumor clearance from durable immunity, whereby NOX2-deficient mice treated with anti-Tyrp1 and PD-1 blockade lacked rechallenge protection despite high initial cure rates. Conversely, the addition of MSA-IL-2 supported durable protection in both wild-type and NOX2-deficient mice. These results indicate that tumor CD47 functions beyond a \"don't-eat-me\" signal by controlling NOX2 activity to positively and negatively regulate CD 8 T cell function. SIGNIFICANCE: CD47-SIRPalpha suppresses NOX2 activation, regulating a critical feedback loop between ADCP and CD8 T cell activation during tumor-opsonizing antibody therapy, suggesting new strategies for cancer immunotherapy targeting tumor surface antigens.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Sharma, Pratibha",
+        "Olson, Lauren J",
+        "Akter, Seuly",
+        "Leek, Jadyn F",
+        "Kerkvliet, Jason G",
+        "Kueter, Hallie M",
+        "Fowkes, Esme",
+        "Thiex, Natalie W",
+        "Thirdborough, Stephen M",
+        "Beers, Stephen A",
+        "Cragg, Mark S",
+        "Hoppe, Adam D"
+      ],
+      "short_names": [
+        "Sharma P",
+        "Olson LJ",
+        "Akter S",
+        "Leek JF",
+        "Kerkvliet JG",
+        "Kueter HM",
+        "Fowkes E",
+        "Thiex NW",
+        "Thirdborough SM",
+        "Beers SA",
+        "Cragg MS",
+        "Hoppe AD"
+      ],
+      "auids": [
+        "ORCID: 0009-0007-8645-9654",
+        "ORCID: 0009-0008-1586-8095",
+        "ORCID: 0009-0001-8346-2934",
+        "ORCID: 0009-0002-8755-4059",
+        "ORCID: 0009-0003-4913-1167",
+        "ORCID: 0000-0001-7028-094X",
+        "ORCID: 0000-0002-6061-0527",
+        "ORCID: 0000-0002-3765-3342",
+        "ORCID: 0000-0003-2077-089X",
+        "ORCID: 0000-0003-4180-0840"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Sharma, Pratibha",
+        "short_name": "Sharma P",
+        "identifiers": [
+          "0009-0007-8645-9654"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Olson, Lauren J",
+        "short_name": "Olson LJ",
+        "identifiers": [
+          "0009-0008-1586-8095"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Akter, Seuly",
+        "short_name": "Akter S",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Leek, Jadyn F",
+        "short_name": "Leek JF",
+        "identifiers": [
+          "0009-0001-8346-2934"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Kerkvliet, Jason G",
+        "short_name": "Kerkvliet JG",
+        "identifiers": [
+          "0009-0002-8755-4059"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Kueter, Hallie M",
+        "short_name": "Kueter HM",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Fowkes, Esme",
+        "short_name": "Fowkes E",
+        "identifiers": [
+          "0009-0003-4913-1167"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Thiex, Natalie W",
+        "short_name": "Thiex NW",
+        "identifiers": [
+          "0000-0001-7028-094X"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Thirdborough, Stephen M",
+        "short_name": "Thirdborough SM",
+        "identifiers": [
+          "0000-0002-6061-0527"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Beers, Stephen A",
+        "short_name": "Beers SA",
+        "identifiers": [
+          "0000-0002-3765-3342"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Cragg, Mark S",
+        "short_name": "Cragg MS",
+        "identifiers": [
+          "0000-0003-2077-089X"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Hoppe, Adam D",
+        "short_name": "Hoppe AD",
+        "identifiers": [
+          "0000-0003-4180-0840"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 20",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 11:30",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43100713",
+      "33256806",
+      "36384978",
+      "29182441",
+      "31852716",
+      "40402266",
+      "36418073",
+      "34257155",
+      "38398223",
+      "42805911",
+      "37738407",
+      "41319963",
+      "25837251",
+      "42242864",
+      "38462636",
+      "27091975",
+      "38414061",
+      "38934068",
+      "38843278",
+      "41381218",
+      "35287686",
+      "42826900",
+      "42165513",
+      "31879362",
+      "31689243",
+      "40660085",
+      "42051529",
+      "36389667",
+      "35831032",
+      "38773982",
+      "37133900",
+      "28208074",
+      "41856472",
+      "35720386",
+      "34579739",
+      "41322194",
+      "30133535",
+      "34165607",
+      "38720892",
+      "42128212",
+      "42833217",
+      "37115491",
+      "34599020",
+      "35454837",
+      "28097229",
+      "35110357",
+      "35795660",
+      "36593962",
+      "39584189",
+      "38959336",
+      "30938231",
+      "40207734",
+      "40379682",
+      "35687697",
+      "34247273",
+      "40946725",
+      "31801627",
+      "33753567",
+      "35256517",
+      "31205227",
+      "41723989",
+      "33299654",
+      "33020240",
+      "37153563",
+      "34425695",
+      "28874561",
+      "42832640",
+      "32761423",
+      "41350707",
+      "30898840",
+      "34275112",
+      "29473266",
+      "34645647",
+      "38046893",
+      "37068796",
+      "29158380",
+      "28086180",
+      "38266806",
+      "41722564",
+      "38106070",
+      "34497417",
+      "42580138",
+      "36342520",
+      "38750365",
+      "32335154",
+      "38983860",
+      "35884427",
+      "31257988",
+      "27126995",
+      "39257438",
+      "42207151",
+      "41054394",
+      "41131565",
+      "40169285",
+      "35436123",
+      "37211345",
+      "25474113",
+      "22451913",
+      "31771616",
+      "40332470"
+    ],
+    "review": [
+      "43100713",
+      "42826900",
+      "35831032",
+      "34275112",
+      "36342520",
+      "35884427"
+    ],
+    "pmc": [
+      "13803578"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43100713/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CD4-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1181",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.11.19.767930",
+        "provider": "Cold Spring Harbor Laboratory",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

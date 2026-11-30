@@ -1,0 +1,272 @@
+{
+  "identity": {
+    "pmid": "43090443",
+    "doi": "10.3390/metabo16110904",
+    "title": "Integrated Metabolic Profiling of Gallbladder Cancer Reveals Targetable Vulnerabilities and an Uncoupled Glycerol-3-Phosphate Shuttle Linked to Metastasis."
+  },
+  "content": {
+    "abstract": "Background: Gallbladder cancer (GBC) is an aggressive biliary tract malignancy with few targeted therapies. Though efforts have been made to identify actionable alterations and potential targeted strategies for GBC, its metabolic landscape and dependencies remain incompletely defined. Methods: We performed untargeted metabolomic profiling of 27 paired GBC tissues and adjacent nontumor tissues and integrated these data with public transcriptomic cohorts and DepMap CRISPR dependency data to characterize metabolic alterations and vulnerabilities in GBC. Additionally, we analyzed a single-cell RNA-sequencing (scRNA-seq) dataset to elucidate the potential biological role of glycerol-3-phosphate dehydrogenase 2 (GPD2). Results: The multi-omic integration revealed obvious metabolic remodeling in GBC, including enhanced lipid biosynthesis and hexosamine biosynthetic pathway activity within the carbon metabolic network, together with polyamine accumulation. The DepMap-based dependency analysis prioritized solute carrier family 7 member 5 (SLC7A5) and succinate dehydrogenase complex iron sulfur subunit B (SDHB) as clinically relevant metabolic vulnerabilities. Among all the metabolites, glycerol 3-phosphate (Gro3P) was the most depleted, in parallel with the accumulation of dihydroxyacetone phosphate (DHAP) and the reciprocal expression of glycerol-3-phosphate shuttle (G3PS) enzyme genes, which was correlated with poor overall survival. The functional experiments showed that GPD2 knockdown unexpectedly enhanced primary tumor growth in a subcutaneous xenograft model. However, the scRNA-seq analysis and the cell migration assays linked GPD2 to a metastasis-associated epithelial state and tumor-cell motility. Conclusions: This study characterizes the metabolic landscape of GBC and reveals an uncoupled G3PS marked by Gro3P depletion. GPD2 expression is associated with a metastasis-related malignant epithelial state and poor prognosis, while GPD2 knockdown reduces cell migration in vitro. These findings warrant the further investigation of GPD2 in GBC progression, but its role in metastatic dissemination and its therapeutic implications remain to be established.",
+    "keywords": [
+      "GPD2",
+      "gallbladder cancer",
+      "glycerol-3-phosphate shuttle",
+      "metabolic reprogramming",
+      "metabolomics"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Pan, Yuren",
+        "Chan, Chak Lam",
+        "Liu, Kaili",
+        "Guo, Zhenyun",
+        "Zhu, Ying",
+        "Wang, Nan",
+        "Xu, Da",
+        "Yin, Baobing"
+      ],
+      "short_names": [
+        "Pan Y",
+        "Chan CL",
+        "Liu K",
+        "Guo Z",
+        "Zhu Y",
+        "Wang N",
+        "Xu D",
+        "Yin B"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Hepatobiliary Surgery, Department of General Surgery, Huashan Hospital & Cancer Metastasis Institute, Fudan University, Shanghai 200040, China.",
+        "Hepatobiliary Surgery, Department of General Surgery, Huashan Hospital & Cancer Metastasis Institute, Fudan University, Shanghai 200040, China.",
+        "Hepatobiliary Surgery, Department of General Surgery, Huashan Hospital & Cancer Metastasis Institute, Fudan University, Shanghai 200040, China.",
+        "Department of Hepatopancreatobiliary Surgery, National Medical Center, Binhai Campus of the First Affiliated Hospital, Fujian Medical University, Fuzhou 350212, China.",
+        "Hepatobiliary Surgery, Department of General Surgery, Huashan Hospital & Cancer Metastasis Institute, Fudan University, Shanghai 200040, China.",
+        "Department of Laboratory Medicine, Huashan Hospital, Fudan University, Shanghai 200040, China.",
+        "Hepatobiliary Surgery, Department of General Surgery, Huashan Hospital & Cancer Metastasis Institute, Fudan University, Shanghai 200040, China.",
+        "Hepatobiliary Surgery, Department of General Surgery, Huashan Hospital & Cancer Metastasis Institute, Fudan University, Shanghai 200040, China.",
+        "Department of Hepatopancreatobiliary Surgery, National Medical Center, Binhai Campus of the First Affiliated Hospital, Fujian Medical University, Fuzhou 350212, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Pan, Yuren",
+        "short_name": "Pan Y",
+        "identifiers": [],
+        "affiliations": [
+          "Hepatobiliary Surgery, Department of General Surgery, Huashan Hospital & Cancer Metastasis Institute, Fudan University, Shanghai 200040, China."
+        ]
+      },
+      {
+        "full_name": "Chan, Chak Lam",
+        "short_name": "Chan CL",
+        "identifiers": [],
+        "affiliations": [
+          "Hepatobiliary Surgery, Department of General Surgery, Huashan Hospital & Cancer Metastasis Institute, Fudan University, Shanghai 200040, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Kaili",
+        "short_name": "Liu K",
+        "identifiers": [],
+        "affiliations": [
+          "Hepatobiliary Surgery, Department of General Surgery, Huashan Hospital & Cancer Metastasis Institute, Fudan University, Shanghai 200040, China."
+        ]
+      },
+      {
+        "full_name": "Guo, Zhenyun",
+        "short_name": "Guo Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Hepatopancreatobiliary Surgery, National Medical Center, Binhai Campus of the First Affiliated Hospital, Fujian Medical University, Fuzhou 350212, China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Ying",
+        "short_name": "Zhu Y",
+        "identifiers": [],
+        "affiliations": [
+          "Hepatobiliary Surgery, Department of General Surgery, Huashan Hospital & Cancer Metastasis Institute, Fudan University, Shanghai 200040, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Nan",
+        "short_name": "Wang N",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Laboratory Medicine, Huashan Hospital, Fudan University, Shanghai 200040, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Da",
+        "short_name": "Xu D",
+        "identifiers": [],
+        "affiliations": [
+          "Hepatobiliary Surgery, Department of General Surgery, Huashan Hospital & Cancer Metastasis Institute, Fudan University, Shanghai 200040, China."
+        ]
+      },
+      {
+        "full_name": "Yin, Baobing",
+        "short_name": "Yin B",
+        "identifiers": [],
+        "affiliations": [
+          "Hepatobiliary Surgery, Department of General Surgery, Huashan Hospital & Cancer Metastasis Institute, Fudan University, Shanghai 200040, China.",
+          "Department of Hepatopancreatobiliary Surgery, National Medical Center, Binhai Campus of the First Affiliated Hospital, Fujian Medical University, Fuzhou 350212, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Metabolites"
+    ],
+    "journal_abbrev": [
+      "Metabolites"
+    ],
+    "pub_date": "2026 Nov 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-30 22:44:47"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43090443",
+      "42870859",
+      "41934482",
+      "37084714",
+      "40764361",
+      "39468006",
+      "42063161",
+      "40344414",
+      "42002036",
+      "41716413",
+      "43076194",
+      "40074769",
+      "25623055",
+      "42837804",
+      "32925281",
+      "34164523",
+      "35920182",
+      "28611292",
+      "36632231",
+      "31623628",
+      "41351424",
+      "41917876",
+      "38519939",
+      "43045991",
+      "41233804",
+      "40546672",
+      "42837794",
+      "37166302",
+      "33716448",
+      "30086773",
+      "40377484",
+      "31182136",
+      "34733926",
+      "29569755",
+      "41804759",
+      "41068957",
+      "41664698",
+      "41398964",
+      "42111497",
+      "42143313",
+      "42304476",
+      "41836446",
+      "40220284",
+      "42193406",
+      "42475469",
+      "42331884",
+      "41570280",
+      "27084680",
+      "40496864",
+      "34171432",
+      "41392239",
+      "30825877",
+      "40681742",
+      "37421434",
+      "41485251",
+      "34789260",
+      "32374916",
+      "41576659",
+      "41566241",
+      "42948351",
+      "42139279",
+      "39635521",
+      "41198558",
+      "33727860",
+      "42183963",
+      "43041060",
+      "30814911",
+      "43063789",
+      "37665156",
+      "31174563",
+      "41756290",
+      "42212130",
+      "43104528",
+      "38822440",
+      "33153467",
+      "42811984",
+      "41230160",
+      "19299076",
+      "38947396",
+      "42361409",
+      "40501877",
+      "42222391",
+      "42385356",
+      "42292364",
+      "41927557",
+      "41743703",
+      "41068982",
+      "28273364",
+      "41493804",
+      "43065034",
+      "40830485",
+      "41208987",
+      "42881441",
+      "42928163",
+      "40356747",
+      "42098434",
+      "30610554",
+      "40639090",
+      "33879096",
+      "42486346"
+    ],
+    "review": [
+      "43090443",
+      "42837804"
+    ],
+    "pmc": [
+      "13806022"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=metabo16110904",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43090443/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

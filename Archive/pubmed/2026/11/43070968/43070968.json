@@ -1,0 +1,271 @@
+{
+  "identity": {
+    "pmid": "43070968",
+    "doi": "10.1021/acs.jcim.6c03063",
+    "title": "Thermodynamically Guided CRISPR Spacer Optimization: Strategy-Dependent Off-Target Trade-Offs."
+  },
+  "content": {
+    "abstract": "Most CRISPR-Cas9 design tools select guide RNAs (gRNAs) by ranking predefined candidates rather than actively optimizing them. Here we instead formulate SpCas9 spacer refinement as a constrained search problem, in which a limited number of nucleotide substitutions may be introduced outside the PAM-proximal seed region. The search is driven by a thermodynamically grounded objective that combines CRISPRspec-based specificity with penalties for suboptimal GC content and long homopolymer runs. Within this single setting we compare five search strategies: three reinforcement-learning (RL) policies, which are Proximal Policy Optimization (PPO), Quantile-Regression Deep Q-Network (QR-DQN), and Rainbow Deep Q-Network (Rainbow DQN), together with a nonlearning score-guided search and a prompt-guided large language model (LLM). All five share the same objective, mutable positions, substitution budget, and evaluation protocol, so that only the search strategy differs. On 100 held-out IGF2R guides from a gene and chromosome excluded from training, every strategy significantly reduced the predicted off-target burden (38.6-78.3%) and improved independent specificity metrics without degrading on-target scores. The strategies nevertheless differed sharply in per-guide safety: the LLM achieved the largest aggregate reduction but introduced new off-target sites into 38% of guides that were initially free of them, whereas PPO, an on-policy RL algorithm, retained a strong gain with the lowest regression rate of 15%. These results show that the thermodynamic objective supplies a robust common optimization signal, while the choice of search strategy governs the trade-off between aggregate improvement and regression of already-favorable guides.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Thermodynamics",
+      "*RNA, Guide, CRISPR-Cas Systems/genetics",
+      "*CRISPR-Cas Systems/genetics",
+      "Large Language Models",
+      "Reinforcement Machine Learning"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kechin, Arsenii",
+        "Vepreva, Anastasia",
+        "Dubrovsky, Ivan",
+        "Reshetnyak, Polina",
+        "Dmitrenko, Andrei",
+        "Nikitin, Nikolay",
+        "Serov, Nikita"
+      ],
+      "short_names": [
+        "Kechin A",
+        "Vepreva A",
+        "Dubrovsky I",
+        "Reshetnyak P",
+        "Dmitrenko A",
+        "Nikitin N",
+        "Serov N"
+      ],
+      "auids": [
+        "ORCID: 0009-0005-9851-7554"
+      ],
+      "affiliations": [
+        "Center for AI in Chemistry, ITMO University, Saint Petersburg191002, Russia.",
+        "Center for AI in Chemistry, ITMO University, Saint Petersburg191002, Russia.",
+        "Natural Systems Simulation Lab, ITMO University, Saint Petersburg197101, Russia.",
+        "Center for AI in Chemistry, ITMO University, Saint Petersburg191002, Russia.",
+        "Center for AI in Chemistry, ITMO University, Saint Petersburg191002, Russia.",
+        "D ONE AG, Zurich8003, Switzerland.",
+        "Natural Systems Simulation Lab, ITMO University, Saint Petersburg197101, Russia.",
+        "Center for AI in Chemistry, ITMO University, Saint Petersburg191002, Russia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kechin, Arsenii",
+        "short_name": "Kechin A",
+        "identifiers": [
+          "0009-0005-9851-7554"
+        ],
+        "affiliations": [
+          "Center for AI in Chemistry, ITMO University, Saint Petersburg191002, Russia."
+        ]
+      },
+      {
+        "full_name": "Vepreva, Anastasia",
+        "short_name": "Vepreva A",
+        "identifiers": [],
+        "affiliations": [
+          "Center for AI in Chemistry, ITMO University, Saint Petersburg191002, Russia."
+        ]
+      },
+      {
+        "full_name": "Dubrovsky, Ivan",
+        "short_name": "Dubrovsky I",
+        "identifiers": [],
+        "affiliations": [
+          "Natural Systems Simulation Lab, ITMO University, Saint Petersburg197101, Russia."
+        ]
+      },
+      {
+        "full_name": "Reshetnyak, Polina",
+        "short_name": "Reshetnyak P",
+        "identifiers": [],
+        "affiliations": [
+          "Center for AI in Chemistry, ITMO University, Saint Petersburg191002, Russia."
+        ]
+      },
+      {
+        "full_name": "Dmitrenko, Andrei",
+        "short_name": "Dmitrenko A",
+        "identifiers": [],
+        "affiliations": [
+          "Center for AI in Chemistry, ITMO University, Saint Petersburg191002, Russia.",
+          "D ONE AG, Zurich8003, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Nikitin, Nikolay",
+        "short_name": "Nikitin N",
+        "identifiers": [],
+        "affiliations": [
+          "Natural Systems Simulation Lab, ITMO University, Saint Petersburg197101, Russia."
+        ]
+      },
+      {
+        "full_name": "Serov, Nikita",
+        "short_name": "Serov N",
+        "identifiers": [],
+        "affiliations": [
+          "Center for AI in Chemistry, ITMO University, Saint Petersburg191002, Russia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 11:31",
+    "fetched_at": "2026-11-30 22:46:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43070968",
+      "42705098",
+      "30367669",
+      "25247697",
+      "42475469",
+      "39380278",
+      "29476306",
+      "31694550",
+      "42366734",
+      "42525385",
+      "29219081",
+      "32163387",
+      "27210042",
+      "31658261",
+      "42261595",
+      "31198958",
+      "39510079",
+      "27380939",
+      "25630343",
+      "28814300",
+      "43056001",
+      "31195957",
+      "35595297",
+      "38199209",
+      "35666156",
+      "32807781",
+      "32687187",
+      "33973451",
+      "30988204",
+      "27166368",
+      "34946828",
+      "33346713",
+      "41644849",
+      "28643248",
+      "34102625",
+      "34694606",
+      "28474669",
+      "33452424",
+      "42503868",
+      "31040331",
+      "25398334",
+      "33346710",
+      "40501348",
+      "39409191",
+      "37047235",
+      "38358884",
+      "35637227",
+      "40273916",
+      "42653378",
+      "34127203",
+      "38388680",
+      "33261648",
+      "42581041",
+      "34478654",
+      "42336926",
+      "38545983",
+      "40481308",
+      "32643177",
+      "31821359",
+      "38483980",
+      "40004545",
+      "29972722",
+      "40282347",
+      "36453982",
+      "33876962",
+      "30088313",
+      "42029722",
+      "41258015",
+      "42309993",
+      "29431739",
+      "40558035",
+      "34549979",
+      "30091644",
+      "39332185",
+      "30988504",
+      "36549468",
+      "28303677",
+      "32051236",
+      "43048855",
+      "30423065",
+      "30078724",
+      "29229813",
+      "37279759",
+      "35234398",
+      "37775147",
+      "27866656",
+      "24463574",
+      "42067284",
+      "31533522",
+      "42996584",
+      "30423072",
+      "37816601",
+      "36306733",
+      "31494246",
+      "34753924",
+      "32887261",
+      "35078987",
+      "38647045",
+      "42310064",
+      "37980345"
+    ],
+    "review": [
+      "43070968",
+      "32163387",
+      "27210042",
+      "42261595",
+      "41258015",
+      "39332185",
+      "28303677",
+      "37775147",
+      "42067284",
+      "31533522"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/CPTAC-2601",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c03063",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

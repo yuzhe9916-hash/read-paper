@@ -1,0 +1,424 @@
+{
+  "identity": {
+    "pmid": "43078922",
+    "doi": "10.1038/s44321-026-00549-8",
+    "title": "CDK12/13 inhibition by CTX-439 creates a targetable BCL-2/BCL-xL dependency."
+  },
+  "content": {
+    "abstract": "CDK12/13 regulate transcription through phosphorylation of Serine 2 (S2) in the C-terminal domain of RNA polymerase II and have emerged as potential therapeutic targets in cancer. Here, we report the development of CTX-439, an orally bioavailable, ATP-competitive small-molecule inhibitor of CDK12/13. CTX-439 inhibits S2 phosphorylation and downregulates genes involved in DNA damage repair, resulting in antitumor activity in vitro and in vivo, including in breast cancer patient-derived xenograft models. A CRISPR activation screen identified the anti-apoptotic BCL-2 family members BCL-2 and BCL-xL as mediators of resistance to CTX-439. Accordingly, combined inhibition of CDK12/13 and BCL-2/BCL-xL induced apoptosis and enhanced tumor growth suppression in xenograft models. Mechanistically, CTX-439 reduces MCL1 protein levels through transcriptional readthrough, shifting cell survival dependency toward BCL-2 and BCL-xL. Together, these findings identify a vulnerability induced by CDK12/13 inhibition and provide a rationale for combining CTX-439 with BCL-2/BCL-xL inhibitors.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Yamakawa, Hiroko",
+        "Khatab, Raghda",
+        "Mizutani, Akio",
+        "Ebara, Shunsuke",
+        "Hirayama, Takaharu",
+        "Tanaka, Sunao",
+        "Tarumoto, Yusuke",
+        "Sugiyama, Midori",
+        "Sugino, Seiichi",
+        "Takano, Mariko",
+        "Tokuhara, Hidekazu",
+        "Tanaka, Toshio",
+        "Banno, Hiroshi",
+        "Arikawa, Yasuyoshi",
+        "Fukui, Yukiko",
+        "Fujimoto, Yuri",
+        "Islam, Shafiqul",
+        "Toi, Masakazu",
+        "Kawaguchi, Kosuke",
+        "Morishita, Daisuke",
+        "Yusa, Kosuke"
+      ],
+      "short_names": [
+        "Yamakawa H",
+        "Khatab R",
+        "Mizutani A",
+        "Ebara S",
+        "Hirayama T",
+        "Tanaka S",
+        "Tarumoto Y",
+        "Sugiyama M",
+        "Sugino S",
+        "Takano M",
+        "Tokuhara H",
+        "Tanaka T",
+        "Banno H",
+        "Arikawa Y",
+        "Fukui Y",
+        "Fujimoto Y",
+        "Islam S",
+        "Toi M",
+        "Kawaguchi K",
+        "Morishita D",
+        "Yusa K"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-5456-7643",
+        "ORCID: 0009-0005-7831-0142",
+        "ORCID: 0000-0003-4269-6467",
+        "ORCID: 0000-0002-8200-0391",
+        "ORCID: 0000-0002-3442-021X"
+      ],
+      "affiliations": [
+        "Chordia Therapeutics Inc., Fujisawa, Japan.",
+        "Stem Cell Genetics, Institute for Life and Medical Sciences, Kyoto University, Kyoto, Japan.",
+        "Chordia Therapeutics Inc., Fujisawa, Japan.",
+        "Chordia Therapeutics Inc., Fujisawa, Japan.",
+        "Axcelead Drug Discovery Partners, Inc., Fujisawa, Japan.",
+        "Department of Breast Surgery, Graduate School of Medicine, Kyoto University, Kyoto, Japan.",
+        "Stem Cell Genetics, Institute for Life and Medical Sciences, Kyoto University, Kyoto, Japan.",
+        "Chordia Therapeutics Inc., Fujisawa, Japan.",
+        "Stem Cell Genetics, Institute for Life and Medical Sciences, Kyoto University, Kyoto, Japan.",
+        "Stem Cell Genetics, Institute for Life and Medical Sciences, Kyoto University, Kyoto, Japan.",
+        "Axcelead Drug Discovery Partners, Inc., Fujisawa, Japan.",
+        "Axcelead Drug Discovery Partners, Inc., Fujisawa, Japan.",
+        "Axcelead Drug Discovery Partners, Inc., Fujisawa, Japan.",
+        "Chordia Therapeutics Inc., Fujisawa, Japan.",
+        "Department of Breast Surgery, Graduate School of Medicine, Kyoto University, Kyoto, Japan.",
+        "Department of Breast Surgery, Graduate School of Medicine, Kyoto University, Kyoto, Japan.",
+        "Stem Cell Genetics, Institute for Life and Medical Sciences, Kyoto University, Kyoto, Japan.",
+        "Tokyo Metropolitan Cancer and Infectious Disease Center, Komagome Hospital, Tokyo, Japan.",
+        "Center for Cancer Immunotherapy and Immunobiology, Kyoto University, Kyoto, Japan.",
+        "Department of Breast Surgery, Graduate School of Medicine, Kyoto University, Kyoto, Japan.",
+        "Department of Breast Surgery, Graduate School of Medicine, Mie University, Tsu, Japan.",
+        "Chordia Therapeutics Inc., Fujisawa, Japan. daisuke.morishita@chordiatherapeutics.com.",
+        "Stem Cell Genetics, Institute for Life and Medical Sciences, Kyoto University, Kyoto, Japan. k.yusa@infront.kyoto-u.ac.jp."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Yamakawa, Hiroko",
+        "short_name": "Yamakawa H",
+        "identifiers": [
+          "0009-0003-5456-7643"
+        ],
+        "affiliations": [
+          "Chordia Therapeutics Inc., Fujisawa, Japan."
+        ]
+      },
+      {
+        "full_name": "Khatab, Raghda",
+        "short_name": "Khatab R",
+        "identifiers": [],
+        "affiliations": [
+          "Stem Cell Genetics, Institute for Life and Medical Sciences, Kyoto University, Kyoto, Japan."
+        ]
+      },
+      {
+        "full_name": "Mizutani, Akio",
+        "short_name": "Mizutani A",
+        "identifiers": [],
+        "affiliations": [
+          "Chordia Therapeutics Inc., Fujisawa, Japan."
+        ]
+      },
+      {
+        "full_name": "Ebara, Shunsuke",
+        "short_name": "Ebara S",
+        "identifiers": [],
+        "affiliations": [
+          "Chordia Therapeutics Inc., Fujisawa, Japan."
+        ]
+      },
+      {
+        "full_name": "Hirayama, Takaharu",
+        "short_name": "Hirayama T",
+        "identifiers": [],
+        "affiliations": [
+          "Axcelead Drug Discovery Partners, Inc., Fujisawa, Japan."
+        ]
+      },
+      {
+        "full_name": "Tanaka, Sunao",
+        "short_name": "Tanaka S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, Graduate School of Medicine, Kyoto University, Kyoto, Japan."
+        ]
+      },
+      {
+        "full_name": "Tarumoto, Yusuke",
+        "short_name": "Tarumoto Y",
+        "identifiers": [],
+        "affiliations": [
+          "Stem Cell Genetics, Institute for Life and Medical Sciences, Kyoto University, Kyoto, Japan."
+        ]
+      },
+      {
+        "full_name": "Sugiyama, Midori",
+        "short_name": "Sugiyama M",
+        "identifiers": [],
+        "affiliations": [
+          "Chordia Therapeutics Inc., Fujisawa, Japan."
+        ]
+      },
+      {
+        "full_name": "Sugino, Seiichi",
+        "short_name": "Sugino S",
+        "identifiers": [],
+        "affiliations": [
+          "Stem Cell Genetics, Institute for Life and Medical Sciences, Kyoto University, Kyoto, Japan."
+        ]
+      },
+      {
+        "full_name": "Takano, Mariko",
+        "short_name": "Takano M",
+        "identifiers": [],
+        "affiliations": [
+          "Stem Cell Genetics, Institute for Life and Medical Sciences, Kyoto University, Kyoto, Japan."
+        ]
+      },
+      {
+        "full_name": "Tokuhara, Hidekazu",
+        "short_name": "Tokuhara H",
+        "identifiers": [],
+        "affiliations": [
+          "Axcelead Drug Discovery Partners, Inc., Fujisawa, Japan."
+        ]
+      },
+      {
+        "full_name": "Tanaka, Toshio",
+        "short_name": "Tanaka T",
+        "identifiers": [],
+        "affiliations": [
+          "Axcelead Drug Discovery Partners, Inc., Fujisawa, Japan."
+        ]
+      },
+      {
+        "full_name": "Banno, Hiroshi",
+        "short_name": "Banno H",
+        "identifiers": [],
+        "affiliations": [
+          "Axcelead Drug Discovery Partners, Inc., Fujisawa, Japan."
+        ]
+      },
+      {
+        "full_name": "Arikawa, Yasuyoshi",
+        "short_name": "Arikawa Y",
+        "identifiers": [],
+        "affiliations": [
+          "Chordia Therapeutics Inc., Fujisawa, Japan."
+        ]
+      },
+      {
+        "full_name": "Fukui, Yukiko",
+        "short_name": "Fukui Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, Graduate School of Medicine, Kyoto University, Kyoto, Japan."
+        ]
+      },
+      {
+        "full_name": "Fujimoto, Yuri",
+        "short_name": "Fujimoto Y",
+        "identifiers": [
+          "0009-0005-7831-0142"
+        ],
+        "affiliations": [
+          "Department of Breast Surgery, Graduate School of Medicine, Kyoto University, Kyoto, Japan."
+        ]
+      },
+      {
+        "full_name": "Islam, Shafiqul",
+        "short_name": "Islam S",
+        "identifiers": [
+          "0000-0003-4269-6467"
+        ],
+        "affiliations": [
+          "Stem Cell Genetics, Institute for Life and Medical Sciences, Kyoto University, Kyoto, Japan."
+        ]
+      },
+      {
+        "full_name": "Toi, Masakazu",
+        "short_name": "Toi M",
+        "identifiers": [],
+        "affiliations": [
+          "Tokyo Metropolitan Cancer and Infectious Disease Center, Komagome Hospital, Tokyo, Japan.",
+          "Center for Cancer Immunotherapy and Immunobiology, Kyoto University, Kyoto, Japan."
+        ]
+      },
+      {
+        "full_name": "Kawaguchi, Kosuke",
+        "short_name": "Kawaguchi K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, Graduate School of Medicine, Kyoto University, Kyoto, Japan.",
+          "Department of Breast Surgery, Graduate School of Medicine, Mie University, Tsu, Japan."
+        ]
+      },
+      {
+        "full_name": "Morishita, Daisuke",
+        "short_name": "Morishita D",
+        "identifiers": [
+          "0000-0002-8200-0391"
+        ],
+        "affiliations": [
+          "Chordia Therapeutics Inc., Fujisawa, Japan. daisuke.morishita@chordiatherapeutics.com."
+        ]
+      },
+      {
+        "full_name": "Yusa, Kosuke",
+        "short_name": "Yusa K",
+        "identifiers": [
+          "0000-0002-3442-021X"
+        ],
+        "affiliations": [
+          "Stem Cell Genetics, Institute for Life and Medical Sciences, Kyoto University, Kyoto, Japan. k.yusa@infront.kyoto-u.ac.jp."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "EMBO molecular medicine"
+    ],
+    "journal_abbrev": [
+      "EMBO Mol Med"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 05:33",
+    "fetched_at": "2026-11-30 22:46:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43078922",
+      "42204137",
+      "31462500",
+      "42270604",
+      "40442785",
+      "31399555",
+      "42060867",
+      "34646365",
+      "29391599",
+      "32152266",
+      "37271936",
+      "33429148",
+      "41090785",
+      "32988967",
+      "33846570",
+      "41807550",
+      "28039357",
+      "22456335",
+      "18775810",
+      "23243017",
+      "18645028",
+      "41995262",
+      "42527520",
+      "18953692",
+      "20799354",
+      "22703841",
+      "20060890",
+      "23983126",
+      "34171479",
+      "12576461",
+      "42133431",
+      "27805285",
+      "39082894",
+      "15292226",
+      "11259472",
+      "42552331",
+      "30348635",
+      "35776130",
+      "16686729",
+      "29743557",
+      "36621626",
+      "40804773",
+      "15713891",
+      "35216449",
+      "40672076",
+      "41063222",
+      "39709037",
+      "41814851",
+      "36622698",
+      "30254092",
+      "12907654",
+      "15611130",
+      "10946304",
+      "40666988",
+      "22516262",
+      "25289887",
+      "38898061",
+      "40075071",
+      "32677976",
+      "35042842",
+      "30679390",
+      "42867993",
+      "34667112",
+      "30482844",
+      "37730636",
+      "39894195",
+      "16275990",
+      "37971712",
+      "29357840",
+      "26188358",
+      "42445040",
+      "31595181",
+      "40996961",
+      "26452980",
+      "32223928",
+      "36508699",
+      "27974663",
+      "10085098",
+      "23169477",
+      "20051518",
+      "24922075",
+      "25590803",
+      "31727888",
+      "20927590",
+      "30668360",
+      "28611196",
+      "39898973",
+      "12226754",
+      "35031695",
+      "30962322",
+      "29496539",
+      "16080463",
+      "26467384",
+      "37824434",
+      "27880910",
+      "18451170",
+      "35790256",
+      "25756510",
+      "29743589",
+      "24675460"
+    ],
+    "review": [
+      "43078922"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s44321-026-00549-8",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-BCL2L1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

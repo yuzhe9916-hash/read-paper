@@ -1,0 +1,479 @@
+{
+  "identity": {
+    "pmid": "43078578",
+    "doi": "10.1136/jitc-2026-015386",
+    "title": "Chronic stress-induced CD73 transfer by small extracellular vesicles fosters an immunosuppressive premetastatic niche for breast cancer lung metastasis."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Chronic stress is a prevalent clinical challenge that significantly accelerates breast cancer lung metastasis. However, the precise mechanisms by which stress-induced signals are remotely communicated to the lung to facilitate premetastatic niche (PMN) formation remain poorly defined. Small extracellular vesicles (sEVs) play key roles in PMN establishment. CD73, an ectoenzyme enriched in sEVs, catalyzes the conversion of AMP to adenosine (ADO) and contributes to the establishment of an immunosuppressive microenvironment, emerging as an important immune checkpoint. However, whether chronic stress influences CD73(+) sEVs and its role in breast cancer lung metastasis remains unclear. METHODS: A chronic restraint stress model was established in orthotopic 4T1 tumor-bearing BALB/c mice. Tumor-derived sEVs were isolated by differential ultracentrifugation and systemically administered to evaluate lung PMN formation. Flow cytometry, confocal microscopy, and ultra-performance liquid chromatography-tandem mass spectrometry were used to assess immune changes and ADO production. Genetic deletion of Nt5e (encoding CD73) via CRISPR/Cas9 and pharmacologic inhibition with alpha, beta-methyleneadenosine 5'-diphosphate were applied to validate the CD73/ADO axis. The upstream regulatory mechanism was investigated using isoproterenol (ISO) stimulation, bulk RNA-seq, cholesterol-chelating agent methyl-beta-cyclodextrin (MbetaCD), and PI3K inhibitor LY294002. RESULTS: Circulating CD73, predominantly in sEVs-associated form, was significantly elevated in chronic stressed mice, 4T1 tumor-bearing mice with higher metastatic burden, and patients with de novo lung metastatic breast cancer, underscoring its potential as a liquid biomarker. Mechanistically, chronic stress triggered Nt5e mRNA upregulation via the BAR-PI3K-AKT-HIF-1alpha axis while paradoxically reducing intracellular CD73 protein levels, indicating active protein mobilization into sEVs via a lipid raft-associated pathway. These circulating CD73(+) sEVs were efficiently internalized by lung epithelial cells, amplifying local ADO production and establishing an immunosuppressive PMN characterized by impaired CD8(+) T and NK cell activity. Genetic deletion or pharmacologic inhibition of CD73 attenuated chronic stress-induced immune suppression and markedly reduced breast cancer lung metastasis. CONCLUSIONS: Chronic stress promotes lung metastasis by transferring functional CD73 to lung epithelial cells via tumor-derived and lipid raft-associated sEVs, thereby establishing an ADO-driven immunosuppressive PMN. Targeting sEV-associated CD73 may represent a promising strategy to intercept stress-induced metastatic progression. These findings provide a mechanistic rationale for targeting CD73(+) sEVs in combination with immune checkpoint blockade.",
+    "keywords": [
+      "Adenosine",
+      "Breast Cancer",
+      "Nanoparticle",
+      "Secondary malignancy"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Meijun",
+        "Zhang, Leyi",
+        "Ren, Guohong",
+        "Luo, Ke",
+        "Ke, Shouyu",
+        "Ying, Qinggang",
+        "Xu, Qimin",
+        "Hu, Xiaoxiao",
+        "Zhang, Yi",
+        "Chen, Zhanrui",
+        "Zhu, Sangsang",
+        "Deng, Wanyu",
+        "Zhang, Ronghao",
+        "Ni, Jiahao",
+        "Xu, Ningning",
+        "Liu, Rui",
+        "Xie, Siqi",
+        "Wang, Zhen",
+        "Qiu, Fuming",
+        "Huang, Jian"
+      ],
+      "short_names": [
+        "Wang M",
+        "Zhang L",
+        "Ren G",
+        "Luo K",
+        "Ke S",
+        "Ying Q",
+        "Xu Q",
+        "Hu X",
+        "Zhang Y",
+        "Chen Z",
+        "Zhu S",
+        "Deng W",
+        "Zhang R",
+        "Ni J",
+        "Xu N",
+        "Liu R",
+        "Xie S",
+        "Wang Z",
+        "Qiu F",
+        "Huang J"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-2951-2878",
+        "ORCID: 0000-0003-3340-5007"
+      ],
+      "affiliations": [
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Radiology, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Gynecology, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Medical Oncology, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+        "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China drhuangjian@zju.edu.cn.",
+        "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Meijun",
+        "short_name": "Wang M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Leyi",
+        "short_name": "Zhang L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Ren, Guohong",
+        "short_name": "Ren G",
+        "identifiers": [
+          "0009-0003-2951-2878"
+        ],
+        "affiliations": [
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+          "Department of Radiology, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Luo, Ke",
+        "short_name": "Luo K",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Ke, Shouyu",
+        "short_name": "Ke S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Ying, Qinggang",
+        "short_name": "Ying Q",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Qimin",
+        "short_name": "Xu Q",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Hu, Xiaoxiao",
+        "short_name": "Hu X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Yi",
+        "short_name": "Zhang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Zhanrui",
+        "short_name": "Chen Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Sangsang",
+        "short_name": "Zhu S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Deng, Wanyu",
+        "short_name": "Deng W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Ronghao",
+        "short_name": "Zhang R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Ni, Jiahao",
+        "short_name": "Ni J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Ningning",
+        "short_name": "Xu N",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Rui",
+        "short_name": "Liu R",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+          "Department of Gynecology, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Xie, Siqi",
+        "short_name": "Xie S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Zhen",
+        "short_name": "Wang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Qiu, Fuming",
+        "short_name": "Qiu F",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China.",
+          "Department of Medical Oncology, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Jian",
+        "short_name": "Huang J",
+        "identifiers": [
+          "0000-0003-3340-5007"
+        ],
+        "affiliations": [
+          "Department of Breast Surgery, The Second Affiliated Hospital Zhejiang University School of Medicine, Hangzhou, Zhejiang, China drhuangjian@zju.edu.cn.",
+          "Key Laboratory of Tumor Microenvironment and Immune Therapy of Zhejiang Province, Zhejiang University School of Medicine Second Affiliated Hospital, Hangzhou, Zhejiang, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal for immunotherapy of cancer"
+    ],
+    "journal_abbrev": [
+      "J Immunother Cancer"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 02:24",
+    "fetched_at": "2026-11-30 22:46:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43078578",
+      "35149589",
+      "32880442",
+      "33115808",
+      "35496059",
+      "37040163",
+      "41311249",
+      "35879596",
+      "39740041",
+      "37548552",
+      "37511559",
+      "31105883",
+      "40390761",
+      "36438499",
+      "41383620",
+      "25621950",
+      "38215051",
+      "27193093",
+      "37903851",
+      "27838868",
+      "34165313",
+      "34646366",
+      "31936750",
+      "20080644",
+      "36705298",
+      "38926151",
+      "42005275",
+      "34716206",
+      "37773152",
+      "31796058",
+      "38233863",
+      "41307630",
+      "41388289",
+      "31024543",
+      "35277951",
+      "35817390",
+      "37503343",
+      "28060732",
+      "32898522",
+      "33219849",
+      "31026397",
+      "40991232",
+      "36878919",
+      "37194998",
+      "35398531",
+      "29351902",
+      "26152457",
+      "32700789",
+      "27993599",
+      "42558552",
+      "41890117",
+      "36096820",
+      "33123122",
+      "31848193",
+      "41271007",
+      "41923477",
+      "40082761",
+      "34753903",
+      "36714534",
+      "38341855",
+      "39423241",
+      "42666453",
+      "38783393",
+      "35780158",
+      "38825680",
+      "42770697",
+      "32443642",
+      "32970317",
+      "34847079",
+      "37563136",
+      "37207158",
+      "41566573",
+      "40620009",
+      "39373859",
+      "29498146",
+      "31309120",
+      "36568212",
+      "39277750",
+      "36499561",
+      "32213179",
+      "38402610",
+      "32847938",
+      "34464670",
+      "31553086",
+      "33377655",
+      "38031171",
+      "39938515",
+      "40057730",
+      "33435297",
+      "39630109",
+      "40466877",
+      "40191104",
+      "32446697",
+      "36859386",
+      "42625444",
+      "29789421",
+      "41105672",
+      "40470380",
+      "38067409",
+      "36497431"
+    ],
+    "review": [
+      "43078578",
+      "37511559",
+      "41383620",
+      "27838868",
+      "42005275",
+      "31024543",
+      "42558552",
+      "36096820",
+      "41923477",
+      "35780158",
+      "32443642",
+      "37207158",
+      "31309120",
+      "39277750",
+      "36499561",
+      "33377655",
+      "40466877",
+      "40191104",
+      "36859386",
+      "29789421",
+      "40470380"
+    ],
+    "pmc": [
+      "13810066"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://jitc.bmj.com/lookup/pmidlookup?view=long&pmid=43078578",
+        "provider": "HighWire",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43078578/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-NT5E-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-552",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

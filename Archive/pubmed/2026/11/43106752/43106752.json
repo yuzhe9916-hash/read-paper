@@ -1,0 +1,402 @@
+{
+  "identity": {
+    "pmid": "43106752",
+    "doi": "10.7150/thno.134588",
+    "title": "AMPK activation by aldometanib alleviates inflammation and autoimmune disease via suppressing inflammatory T cell generation."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Aberrant T-cell activation and differentiation are central drivers of chronic inflammatory and autoimmune diseases. However, current therapies targeting T-cell function to ameliorate these pathological conditions frequently carry risks of immunotoxicity. AMPK activators have been shown to exert therapeutic effects in metabolic disorders and preventive effects against tumour progression; however, it is not clear whether they can modulate T-cell responses to suppress inflammatory and autoimmune pathologies. METHODS: We utilized an in vitro OVA-triggered OT-II CD4(+) T cell model to examine the functional changes in T cells induced by diverse AMPK agonists. Aldometanib, a selective lysosomal AMPK activator that mimics glucose starvation, was further characterized for its effects on T-cell function. Mechanistic studies were performed via RNA-sequencing, immunoblotting, and rescue experiments using a CRISPR-Cas9 system and mixed bone marrow chimeras. The therapeutic efficacy of aldometanib was assessed in murine models of acute lung injury, allergic inflammation and chronic colitis, as well as in spontaneous lupus-prone mice. We further investigated whether aldometanib suppresses cytokine production in peripheral blood mononuclear cells (PBMCs) isolated from patients with systemic lupus erythematosus (SLE) under ex vivo conditions, providing preliminary proof-of- concept evidence. Finally, we compared the effects on immune homeostasis, safety profile, and tissue toxicity of aldometanib, rapamycin, and MK2206. RESULTS: We analyzed the effects of AMPK activators on T cells and reported that aldometanib significantly inhibited IFN-gamma secretion by CD4(+) T cells while preserving cell survival. Aldometanib suppressed T-cell activation, proliferation, and differentiation via AMPK activation and PTEN-associated programs. Moreover, compared with that of rapamycin, aldometanib had a more favourable preliminary safety profile in terms of thymocyte development and immune homeostasis. Additionally, aldometanib alleviated tissue inflammation and reduced inflammatory T-cell generation in lung injury and chronic colon inflammation. Furthermore, aldometanib ameliorated lymphadenopathy, lupus nephritis, and aberrant inflammatory T-cell generation and autoantibody production in lupus-prone mice. Notably, proinflammatory cytokine production by T cells was markedly reduced in PBMCs from patients with SLE ex vivo. CONCLUSION: The findings of this study demonstrate that aldometanib alleviates inflammatory disorders by suppressing T-cell activation and the generation of inflammatory T cells via AMPK-dependent and PTEN-associated programs, providing preliminary proof-of-concept evidence for further investigation of aldometanib as a potential therapeutic strategy for inflammatory and autoimmune diseases.",
+    "keywords": [
+      "AMPK",
+      "T cell differentiation",
+      "aldometanib",
+      "autoimmune disease",
+      "inflammation",
+      "systemic lupus erythematosus"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "Mice",
+      "*Inflammation/drug therapy/immunology",
+      "Humans",
+      "*AMP-Activated Protein Kinases/metabolism",
+      "Lymphocyte Activation/drug effects",
+      "Female",
+      "Disease Models, Animal",
+      "*T-Lymphocytes/drug effects/immunology",
+      "*Autoimmune Diseases/drug therapy/immunology",
+      "Lupus Erythematosus, Systemic/drug therapy/immunology",
+      "Mice, Inbred C57BL",
+      "Cytokines/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhou, Yu",
+        "Wang, Fengli",
+        "Wang, Tao",
+        "He, Yan",
+        "He, Rongrong",
+        "Zhou, Mengsha",
+        "Wang, Xin",
+        "Zhang, Ke",
+        "Fan, Lihua",
+        "He, Xinyue",
+        "Dong, Cuiling",
+        "Hong, Yazhen",
+        "Zhang, Chensong",
+        "Wang, Yuxuan",
+        "Fan, Zhiqing",
+        "Liu, Wen-Hsien",
+        "Liu, Chenfeng"
+      ],
+      "short_names": [
+        "Zhou Y",
+        "Wang F",
+        "Wang T",
+        "He Y",
+        "He R",
+        "Zhou M",
+        "Wang X",
+        "Zhang K",
+        "Fan L",
+        "He X",
+        "Dong C",
+        "Hong Y",
+        "Zhang C",
+        "Wang Y",
+        "Fan Z",
+        "Liu WH",
+        "Liu C"
+      ],
+      "auids": [],
+      "affiliations": [
+        "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+        "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+        "School of Life Sciences, Anhui Medical University, Hefei, 230032, China.",
+        "The Key Laboratory of Urinary Tract Tumors and Calculi, Department of Urology, The First Affiliated Hospital of Xiamen University, School of Medicine, Xiamen University, Xiamen, 361003, China.",
+        "Department of Rheumatology and Clinical Immunology, the First Affiliated Hospital of Xiamen University, School of Medicine, Xiamen University, Xiamen, 361000, China.",
+        "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+        "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+        "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+        "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+        "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+        "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+        "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+        "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+        "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+        "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+        "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+        "Zhongke Cell (Xiamen) Precision Medicine Technology Co., Ltd. Xiamen, 361000, China.",
+        "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+        "Zhongke Cell (Xiamen) Precision Medicine Technology Co., Ltd. Xiamen, 361000, China.",
+        "State Key Laboratory of Vaccines for Infectious Diseases, Xiang An Biomedicine Laboratory, Xiamen University, Xiamen, 361102, China.",
+        "School of Life Sciences, Anhui Medical University, Hefei, 230032, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhou, Yu",
+        "short_name": "Zhou Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Fengli",
+        "short_name": "Wang F",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+          "School of Life Sciences, Anhui Medical University, Hefei, 230032, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Tao",
+        "short_name": "Wang T",
+        "identifiers": [],
+        "affiliations": [
+          "The Key Laboratory of Urinary Tract Tumors and Calculi, Department of Urology, The First Affiliated Hospital of Xiamen University, School of Medicine, Xiamen University, Xiamen, 361003, China."
+        ]
+      },
+      {
+        "full_name": "He, Yan",
+        "short_name": "He Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Rheumatology and Clinical Immunology, the First Affiliated Hospital of Xiamen University, School of Medicine, Xiamen University, Xiamen, 361000, China."
+        ]
+      },
+      {
+        "full_name": "He, Rongrong",
+        "short_name": "He R",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China."
+        ]
+      },
+      {
+        "full_name": "Zhou, Mengsha",
+        "short_name": "Zhou M",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Xin",
+        "short_name": "Wang X",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Ke",
+        "short_name": "Zhang K",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China."
+        ]
+      },
+      {
+        "full_name": "Fan, Lihua",
+        "short_name": "Fan L",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China."
+        ]
+      },
+      {
+        "full_name": "He, Xinyue",
+        "short_name": "He X",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China."
+        ]
+      },
+      {
+        "full_name": "Dong, Cuiling",
+        "short_name": "Dong C",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China."
+        ]
+      },
+      {
+        "full_name": "Hong, Yazhen",
+        "short_name": "Hong Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Chensong",
+        "short_name": "Zhang C",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Yuxuan",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China."
+        ]
+      },
+      {
+        "full_name": "Fan, Zhiqing",
+        "short_name": "Fan Z",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+          "Zhongke Cell (Xiamen) Precision Medicine Technology Co., Ltd. Xiamen, 361000, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Wen-Hsien",
+        "short_name": "Liu WH",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cellular Stress Biology, School of Life Sciences, Faculty of Medicine and Life Sciences, Xiamen University, Xiamen, 361102, China.",
+          "Zhongke Cell (Xiamen) Precision Medicine Technology Co., Ltd. Xiamen, 361000, China.",
+          "State Key Laboratory of Vaccines for Infectious Diseases, Xiang An Biomedicine Laboratory, Xiamen University, Xiamen, 361102, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Chenfeng",
+        "short_name": "Liu C",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences, Anhui Medical University, Hefei, 230032, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Theranostics"
+    ],
+    "journal_abbrev": [
+      "Theranostics"
+    ],
+    "pub_date": "2027",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/29 08:18",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43106752",
+      "35064693",
+      "42221357",
+      "38799420",
+      "37804401",
+      "40043826",
+      "33732257",
+      "40946659",
+      "41098721",
+      "31129432",
+      "39656824",
+      "37736101",
+      "32625200",
+      "32793221",
+      "33402096",
+      "42800381",
+      "26911849",
+      "40081513",
+      "42718826",
+      "42620622",
+      "33516930",
+      "38906550",
+      "35121374",
+      "39279585",
+      "40194603",
+      "42763295",
+      "40716308",
+      "42440430",
+      "42298912",
+      "31555283",
+      "34839165",
+      "24300027",
+      "39270571",
+      "40763474",
+      "29069649",
+      "40691951",
+      "41564475",
+      "41414870",
+      "30467093",
+      "42730893",
+      "34497607",
+      "30174233",
+      "39365106",
+      "39150724",
+      "41310622",
+      "37006245",
+      "31177018",
+      "31200339",
+      "39537116",
+      "26545567",
+      "43002903",
+      "25942599",
+      "42551228",
+      "38850753",
+      "17067309",
+      "32646370",
+      "42105262",
+      "28300427",
+      "30359968",
+      "11056663",
+      "26612340",
+      "21437870",
+      "41442838",
+      "36979928",
+      "42656532",
+      "34549818",
+      "42288163",
+      "17366741",
+      "29481735",
+      "38939646",
+      "27159270",
+      "33632240",
+      "38428341",
+      "29403497",
+      "40137319",
+      "42778309",
+      "37013484",
+      "25151985",
+      "43005606",
+      "39362327",
+      "41312596",
+      "22372596",
+      "39482663",
+      "25557335",
+      "39164311",
+      "43053929",
+      "31487268",
+      "23553627",
+      "39880074",
+      "36815949",
+      "30770790",
+      "40589760",
+      "36217034",
+      "33507312",
+      "33737712",
+      "29268850",
+      "27557500",
+      "31841595",
+      "36867923",
+      "42132411"
+    ],
+    "review": [
+      "43106752",
+      "39279585",
+      "39150724",
+      "42105262",
+      "41442838",
+      "43005606",
+      "25557335"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/autoimmunediseases.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Autoimmune Diseases"
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CD4-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://www.thno.org/v17p0037.htm",
+        "provider": "Ivyspring International Publisher",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

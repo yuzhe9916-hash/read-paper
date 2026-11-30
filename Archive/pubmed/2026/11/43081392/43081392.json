@@ -1,0 +1,362 @@
+{
+  "identity": {
+    "pmid": "43081392",
+    "doi": "10.3390/ncrna12060046",
+    "title": "A Multimodal Arrayed CRISPRi Framework for Functional Characterization of lncRNAs Across Cellular Contexts."
+  },
+  "content": {
+    "abstract": "Background: Long non-coding RNAs (lncRNAs) are numerous, often lowly expressed, and highly context-dependent, making their functional characterization challenging using single-readout approaches. Integrating target repression assessment with complementary molecular and cellular phenotyping is therefore important for systematic lncRNA functional characterization across cellular contexts. Methods: To address this, we developed an arrayed CRISPR interference (CRISPRi)-based multimodal framework for functional lncRNA characterization across cellular contexts, pairing targeted knockdown with target repression assessment, shallow 3'-end RNA-seq, live-cell growth analysis, and Cell Painting-based morphological profiling. As a proof of concept, we applied this strategy to HEK293T and KELLY cells, targeting 68 expressed lncRNAs. Results: Targeted 3'-end RNA capture-seq stratified targets by baseline coverage and confirmed measurable repression for 18 lncRNAs in HEK293T cells and 21 lncRNAs in KELLY cells. Transcriptomic profiling captured the broadest layer of downstream response to lncRNA repression, whereas growth and morphology phenotypes were less frequent and restricted to a small subset of targets. Matched comparisons between HEK293T and KELLY showed that both molecular and cellular responses to the same lncRNA perturbation were often cell-line-dependent. As a representative multimodal hit, EPB41L4A-AS1 repression in KELLY cells was associated with reduced translation- and biosynthesis-related pathway activity, reduced cell growth, and morphological feature changes involving Golgi, actin and mitochondria. Conclusions: Together, these results demonstrate that arrayed CRISPRi coupled with multimodal profiling provides a structured framework for systematically characterizing lncRNA perturbation effects across complementary molecular and cellular readouts and prioritizing candidate functional lncRNAs for downstream mechanistic studies.",
+    "keywords": [
+      "CRISPR interference",
+      "arrayed screening",
+      "cell painting",
+      "functional genomics",
+      "long non-coding RNAs",
+      "multimodal profiling",
+      "transcriptomic profiling"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Xin",
+        "Trypsteen, Wim",
+        "Looverbosch, Tim Van De",
+        "Anckaert, Jasper",
+        "Martinez, Ramiro",
+        "Gysens, Fien",
+        "Verniers, Kimberly",
+        "De Vos, Winnok H",
+        "de Bony, Eric",
+        "Mestdagh, Pieter"
+      ],
+      "short_names": [
+        "Wang X",
+        "Trypsteen W",
+        "Looverbosch TV",
+        "Anckaert J",
+        "Martinez R",
+        "Gysens F",
+        "Verniers K",
+        "De Vos WH",
+        "de Bony E",
+        "Mestdagh P"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-0534-8057",
+        "ORCID: 0000-0001-9066-4932",
+        "ORCID: 0000-0002-3065-1395",
+        "ORCID: 0000-0001-8144-4639",
+        "ORCID: 0000-0002-1515-311X",
+        "ORCID: 0000-0002-7693-5908",
+        "ORCID: 0000-0003-0960-6781",
+        "ORCID: 0000-0002-1289-7199"
+      ],
+      "affiliations": [
+        "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+        "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+        "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium.",
+        "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+        "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+        "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium.",
+        "Laboratory of Cell Biology and Histology, Department of Veterinary Sciences, University of Antwerp, 2610 Antwerp, Belgium.",
+        "Antwerp Centre for Advanced Microscopy, University of Antwerp, 2610 Antwerp, Belgium.",
+        "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+        "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+        "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium.",
+        "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+        "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+        "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium.",
+        "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+        "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+        "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium.",
+        "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+        "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+        "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium.",
+        "Laboratory of Cell Biology and Histology, Department of Veterinary Sciences, University of Antwerp, 2610 Antwerp, Belgium.",
+        "Antwerp Centre for Advanced Microscopy, University of Antwerp, 2610 Antwerp, Belgium.",
+        "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+        "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+        "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium.",
+        "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+        "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+        "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Xin",
+        "short_name": "Wang X",
+        "identifiers": [
+          "0009-0003-0534-8057"
+        ],
+        "affiliations": [
+          "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+          "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+          "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium."
+        ]
+      },
+      {
+        "full_name": "Trypsteen, Wim",
+        "short_name": "Trypsteen W",
+        "identifiers": [
+          "0000-0001-9066-4932"
+        ],
+        "affiliations": [
+          "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+          "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+          "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium."
+        ]
+      },
+      {
+        "full_name": "Looverbosch, Tim Van De",
+        "short_name": "Looverbosch TV",
+        "identifiers": [
+          "0000-0002-3065-1395"
+        ],
+        "affiliations": [
+          "Laboratory of Cell Biology and Histology, Department of Veterinary Sciences, University of Antwerp, 2610 Antwerp, Belgium.",
+          "Antwerp Centre for Advanced Microscopy, University of Antwerp, 2610 Antwerp, Belgium."
+        ]
+      },
+      {
+        "full_name": "Anckaert, Jasper",
+        "short_name": "Anckaert J",
+        "identifiers": [
+          "0000-0001-8144-4639"
+        ],
+        "affiliations": [
+          "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+          "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+          "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium."
+        ]
+      },
+      {
+        "full_name": "Martinez, Ramiro",
+        "short_name": "Martinez R",
+        "identifiers": [],
+        "affiliations": [
+          "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+          "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+          "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium."
+        ]
+      },
+      {
+        "full_name": "Gysens, Fien",
+        "short_name": "Gysens F",
+        "identifiers": [
+          "0000-0002-1515-311X"
+        ],
+        "affiliations": [
+          "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+          "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+          "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium."
+        ]
+      },
+      {
+        "full_name": "Verniers, Kimberly",
+        "short_name": "Verniers K",
+        "identifiers": [
+          "0000-0002-7693-5908"
+        ],
+        "affiliations": [
+          "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+          "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+          "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium."
+        ]
+      },
+      {
+        "full_name": "De Vos, Winnok H",
+        "short_name": "De Vos WH",
+        "identifiers": [
+          "0000-0003-0960-6781"
+        ],
+        "affiliations": [
+          "Laboratory of Cell Biology and Histology, Department of Veterinary Sciences, University of Antwerp, 2610 Antwerp, Belgium.",
+          "Antwerp Centre for Advanced Microscopy, University of Antwerp, 2610 Antwerp, Belgium."
+        ]
+      },
+      {
+        "full_name": "de Bony, Eric",
+        "short_name": "de Bony E",
+        "identifiers": [
+          "0000-0002-1289-7199"
+        ],
+        "affiliations": [
+          "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+          "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+          "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium."
+        ]
+      },
+      {
+        "full_name": "Mestdagh, Pieter",
+        "short_name": "Mestdagh P",
+        "identifiers": [],
+        "affiliations": [
+          "OncoRNALab, Center for Medical Genetics (CMGG), Ghent University, 9000 Ghent, Belgium.",
+          "Cancer Research Institute Ghent (CRIG), Ghent University, 9000 Ghent, Belgium.",
+          "Department of Biomolecular Medicine, Ghent University, 9000 Ghent, Belgium."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Non-coding RNA"
+    ],
+    "journal_abbrev": [
+      "Noncoding RNA"
+    ],
+    "pub_date": "2026 Oct 31",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 11:32",
+    "fetched_at": "2026-11-30 22:45:26"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43081392",
+      "42475469",
+      "38419051",
+      "43065616",
+      "42565562",
+      "35944892",
+      "42409165",
+      "33326085",
+      "42557881",
+      "34681087",
+      "42185506",
+      "41826830",
+      "41872415",
+      "33092630",
+      "38857306",
+      "38501112",
+      "42798652",
+      "27081004",
+      "42893750",
+      "34940760",
+      "41256376",
+      "42642598",
+      "41491960",
+      "41779351",
+      "40457178",
+      "40952596",
+      "42652104",
+      "40913903",
+      "28003470",
+      "42399759",
+      "40152495",
+      "24555823",
+      "25556502",
+      "42653292",
+      "29227193",
+      "42246097",
+      "32234056",
+      "37584517",
+      "30669933",
+      "27392411",
+      "33643816",
+      "35435703",
+      "40855856",
+      "32681501",
+      "43027714",
+      "42938348",
+      "30767760",
+      "32180678",
+      "36577377",
+      "38253780",
+      "42151054",
+      "31390792",
+      "30670911",
+      "42461346",
+      "33193600",
+      "33835127",
+      "42357090",
+      "30444862",
+      "39707859",
+      "26521025",
+      "31683503",
+      "41446089",
+      "43047595",
+      "33569692",
+      "35672672",
+      "30445010",
+      "42515887",
+      "30504232",
+      "26683846",
+      "34016118",
+      "31148949",
+      "40552742",
+      "34464437",
+      "37588167",
+      "43080735",
+      "42079608",
+      "29565464",
+      "36907881",
+      "31159744",
+      "28291811",
+      "43076194",
+      "42374180",
+      "40979441",
+      "28160600",
+      "37468058",
+      "34898376",
+      "38862913",
+      "33969526",
+      "42983229",
+      "40522908",
+      "29053596",
+      "40628267",
+      "29757368",
+      "39476220",
+      "40902080",
+      "40962464",
+      "30314449",
+      "35860577",
+      "33126901",
+      "40944360"
+    ],
+    "review": [
+      "43081392",
+      "34940760",
+      "42652104",
+      "33643816",
+      "43027714",
+      "33835127",
+      "29053596",
+      "33126901",
+      "40944360"
+    ],
+    "pmc": [
+      "13797435"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ncrna12060046",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43081392/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "identity": {
+    "pmid": "43104152",
+    "doi": "10.1007/s00210-026-06145-4",
+    "title": "Age-stratified integrative multi-omics analysis identifies ACOT7 as an mtFAO-associated candidate in bladder cancer progression."
+  },
+  "content": {
+    "abstract": "Mitochondrial fatty acid beta-oxidation (mtFAO) is increasingly recognized as a metabolic adaptation implicated in cancer progression and therapeutic resistance. However, clinically relevant mtFAO-associated candidates in bladder cancer (BLCA), particularly in the context of age-related tumor heterogeneity, remain incompletely characterized. We performed an integrative multi-cohort analysis incorporating pan-cancer transcriptomic, clinical, genomic, spatial transcriptomic, single-cell RNA sequencing, immunostaining, and CRISPR-based dependency datasets. An mtFAO-related transcriptional score was inferred using a curated gene signature, and multidimensional analyses were used to prioritize candidate genes. Higher mtFAO-related transcriptional scores were associated with unfavorable survival and enrichment of mitochondrial metabolic programs across multiple cancers, while spatial transcriptomics showed preferential enrichment of the mtFAO-related transcriptional program in malignant tumor compartments. Multi-omic prioritization identified ACOT7 as a leading mtFAO-associated candidate. ACOT7 was broadly upregulated across cancers and, in BLCA, was associated with advanced clinicopathological features, adverse survival, and transcriptional programs related to proliferation, invasion, metastasis, epithelial-mesenchymal transition, and cell cycle progression. ACOT7 expression was also reproducibly correlated with MYC expression and MYC target signatures. Across ten independent cancer cohorts, older patients consistently showed higher combined ACOT7/MYC expression scores, including in BLCA. Single-cell analyses demonstrated preferential ACOT7 expression in malignant cells, whereas CRISPR dependency data indicated heterogeneous, context-dependent fitness effects following ACOT7 loss. These findings identify ACOT7 as a clinically relevant mtFAO-associated candidate linked to malignant progression, MYC-related transcriptional programs, and age-associated tumor heterogeneity, supporting further investigation of its prognostic and biological relevance in BLCA.",
+    "keywords": [
+      "Aging",
+      "Cancer progression",
+      "Lipid metabolism",
+      "Mitochondrial fatty acid beta-oxidation",
+      "Mitochondrial metabolism",
+      "Multi-omic"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Xu, Da-Ming",
+        "Zhuang, Xiao-Yu",
+        "Zhan, Ze-Zhou",
+        "Wu, Fu-Gui",
+        "Chen, Xu-Wei",
+        "Chen, Jun-Quan",
+        "Li, Ming",
+        "Yin, Jun"
+      ],
+      "short_names": [
+        "Xu DM",
+        "Zhuang XY",
+        "Zhan ZZ",
+        "Wu FG",
+        "Chen XW",
+        "Chen JQ",
+        "Li M",
+        "Yin J"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Urology, Second Affiliated Hospital of Shantou University Medical College, Shantou, 515041, P. R. China.",
+        "Department of Anesthesiology, Second Affiliated Hospital of Shantou University Medical College, Shantou, 515041, P. R. China.",
+        "Department of Urology, Second Affiliated Hospital of Shantou University Medical College, Shantou, 515041, P. R. China.",
+        "Department of Urology, Second Affiliated Hospital of Shantou University Medical College, Shantou, 515041, P. R. China.",
+        "Department of Thyroid and Breast Surgery, The Third Affiliated Hospital of Sun Yat-Sen University, Guangzhou, 510700, P.R. China.",
+        "State Key Laboratory of Oncology in South China, Guangdong Provincial Clinical Research Center for Cancer, Sun Yat-sen University Cancer Center, Guangzhou, 510060, P.R. China.",
+        "Department of Anesthesiology, Sun Yat-sen University Cancer Center, Guangzhou, 510060, P.R. China.",
+        "Department of Urology, Second Affiliated Hospital of Shantou University Medical College, Shantou, 515041, P. R. China. lmdoctor@21cn.com.",
+        "Department of Clinical Laboratory Medicine, Second Affiliated Hospital of Shantou University Medical College, Shantou, 515041, P. R. China. jyin@stu.edu.cn.",
+        "Division of Hematology, Second Affiliated Hospital of Shantou University Medical College, Shantou, 515041, P. R. China. jyin@stu.edu.cn.",
+        "Department of Medical Laboratory Technology, Shantou University Medical College, Shantou, 515041, P. R. China. jyin@stu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Xu, Da-Ming",
+        "short_name": "Xu DM",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, Second Affiliated Hospital of Shantou University Medical College, Shantou, 515041, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Zhuang, Xiao-Yu",
+        "short_name": "Zhuang XY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Anesthesiology, Second Affiliated Hospital of Shantou University Medical College, Shantou, 515041, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Zhan, Ze-Zhou",
+        "short_name": "Zhan ZZ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, Second Affiliated Hospital of Shantou University Medical College, Shantou, 515041, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Wu, Fu-Gui",
+        "short_name": "Wu FG",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, Second Affiliated Hospital of Shantou University Medical College, Shantou, 515041, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Chen, Xu-Wei",
+        "short_name": "Chen XW",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thyroid and Breast Surgery, The Third Affiliated Hospital of Sun Yat-Sen University, Guangzhou, 510700, P.R. China."
+        ]
+      },
+      {
+        "full_name": "Chen, Jun-Quan",
+        "short_name": "Chen JQ",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Oncology in South China, Guangdong Provincial Clinical Research Center for Cancer, Sun Yat-sen University Cancer Center, Guangzhou, 510060, P.R. China.",
+          "Department of Anesthesiology, Sun Yat-sen University Cancer Center, Guangzhou, 510060, P.R. China."
+        ]
+      },
+      {
+        "full_name": "Li, Ming",
+        "short_name": "Li M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, Second Affiliated Hospital of Shantou University Medical College, Shantou, 515041, P. R. China. lmdoctor@21cn.com."
+        ]
+      },
+      {
+        "full_name": "Yin, Jun",
+        "short_name": "Yin J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Laboratory Medicine, Second Affiliated Hospital of Shantou University Medical College, Shantou, 515041, P. R. China. jyin@stu.edu.cn.",
+          "Division of Hematology, Second Affiliated Hospital of Shantou University Medical College, Shantou, 515041, P. R. China. jyin@stu.edu.cn.",
+          "Department of Medical Laboratory Technology, Shantou University Medical College, Shantou, 515041, P. R. China. jyin@stu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Naunyn-Schmiedeberg's archives of pharmacology"
+    ],
+    "journal_abbrev": [
+      "Naunyn Schmiedebergs Arch Pharmacol"
+    ],
+    "pub_date": "2026 Nov 28",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/28 05:38",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43104152",
+      "42972293",
+      "41716413",
+      "42997234",
+      "42486346",
+      "42715652",
+      "41836446",
+      "42724394",
+      "42769034",
+      "42183936",
+      "42495647",
+      "41710887",
+      "42079608",
+      "41485251",
+      "42361409",
+      "42185987",
+      "42588699",
+      "42193012",
+      "40542213",
+      "43101298",
+      "43053156",
+      "43087705",
+      "42910173",
+      "42435052",
+      "42801912",
+      "42983362",
+      "41822488",
+      "42860655",
+      "42888438",
+      "42143313",
+      "42255487",
+      "42106773",
+      "42906452",
+      "41685312",
+      "43076194",
+      "41882633",
+      "41584451",
+      "41669266",
+      "43065034",
+      "42209795",
+      "42682961",
+      "42558886",
+      "42477639",
+      "42984787",
+      "42420840",
+      "42923340",
+      "42370567",
+      "42798240",
+      "42695089",
+      "42939584",
+      "42074579",
+      "41624768",
+      "42618857",
+      "42337485",
+      "35581606",
+      "42469699",
+      "41233804",
+      "43012886",
+      "42385356",
+      "41121066",
+      "42504199",
+      "41685329",
+      "42897435",
+      "42500538",
+      "42564958",
+      "42910514",
+      "42591226",
+      "42079644",
+      "43058546",
+      "41472554",
+      "42681916",
+      "42625209",
+      "42328167",
+      "43063789",
+      "43082827",
+      "41948724",
+      "42136962",
+      "43094709",
+      "41351424",
+      "41208987",
+      "42249833",
+      "42798652",
+      "42234046",
+      "42947688",
+      "42270806",
+      "41411923",
+      "42740387",
+      "42591770",
+      "41491011",
+      "41621229",
+      "41436831",
+      "42180849",
+      "42475371",
+      "43016026",
+      "42798643",
+      "42724846",
+      "42220482",
+      "42463939",
+      "40330458",
+      "41609068"
+    ],
+    "review": [
+      "43104152"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.doi.org/10.1007/s00210-026-06145-4",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-303",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

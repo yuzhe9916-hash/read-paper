@@ -1,0 +1,377 @@
+{
+  "identity": {
+    "pmid": "43100250",
+    "doi": "10.64898/2026.06.25.734617",
+    "title": "Targeting Cellular Pseudo-Senescence to Overcome PARP inhibitors Resistance in BRCA1 -Mutated Breast Cancer."
+  },
+  "content": {
+    "abstract": "Poly (ADP-ribose) polymerase (PARP) inhibitors (PARPi) are a mainstay therapy for homologous recombination (HR)-deficient cancers; however, resistance remains a major clinical challenge. Previously, through a genome wide CRISPR screen, we identified ZNF251 haploinsufficiency as a novel driver of PARPi resistance. In BRCA1 -mutant ( BRCA1 (mut) ) cells, ZNF251 deficiency led to HR hyperactivation, conferring PARPi resistance that could be reversed by RAD51 inhibition. In this study, we further show that ZNF251 deficiency induces replication stress and a pseudo-senescence state, in which cells exhibit molecular and phenotypic markers of senescence while retaining proliferative capacity. Because senomorphic and senolytic therapies can target senescent cells, we tested whether these approaches could overcome PARPi resistance in ZNF251 -deficient breast cancer cells. Critically, targeting this senescence-like state with either senomorphic agents, such as cytokine inhibitors, or senolytic agents, such as BCL-2 and BCL-XL inhibitors, overcame PARPi resistance ex vivo and in vivo . Importantly, pseudo-senescence was also observed in other PARPi-resistant contexts driven by HR hyperactivation, including 53BP1 - and Shieldin -mutant cells, suggesting that it may represent a broader mechanism underlying PARPi resistance in breast cancer. Furthermore, in two olaparib-resistant, BRCA (mut) triple-negative breast cancer organoid models, treatment with DT2216, a BCL-XL-targeting PROTAC, sensitized both models to olaparib. Together, our work defines a novel pathway linking HR hyperactivation, replication stress, and pseudo-senescence, and positions both senomorphic and senolytic therapies as promising strategies to overcome PARPi resistance in BRCA1 (mut) breast cancer. HIGHLIGHTS: ZNF251 deficiency drives PARP inhibitor resistance through HR hyperactivation, replication stress, and pseudo-senescence in BRCA1 -mutant breast cancer. Senomorphic and senolytic therapies overcome PARP inhibitor resistance in vitro , in vivo , and in patient-derived organoid models. Pseudo-senescence represents a shared vulnerability of HR-hyperactivated PARPi-resistant cancers and can be therapeutically targeted.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Tian, Zhen",
+        "Chatla, Srinivas",
+        "Indulkar, Shreya",
+        "Liu, Yang",
+        "Morris, Alexander",
+        "Le, Bac Viet",
+        "Kim, Dongwook",
+        "Wei, Xiaoyu",
+        "Liao, Yun",
+        "Yang, Dan",
+        "Pompetti, Anthony",
+        "Calendo, Gennaro",
+        "Wang, Congli",
+        "Edmonston, Tina B",
+        "Lou, Zhenkun",
+        "Chen, Lu",
+        "Skorski, Tomasz",
+        "Wang, Liewei",
+        "Huang, Jian"
+      ],
+      "short_names": [
+        "Tian Z",
+        "Chatla S",
+        "Indulkar S",
+        "Liu Y",
+        "Morris A",
+        "Le BV",
+        "Kim D",
+        "Wei X",
+        "Liao Y",
+        "Yang D",
+        "Pompetti A",
+        "Calendo G",
+        "Wang C",
+        "Edmonston TB",
+        "Lou Z",
+        "Chen L",
+        "Skorski T",
+        "Wang L",
+        "Huang J"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8509-8494",
+        "ORCID: 0000-0002-4510-5530",
+        "ORCID: 0000-0002-4571-7975",
+        "ORCID: 0000-0002-1649-0038"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Tian, Zhen",
+        "short_name": "Tian Z",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Chatla, Srinivas",
+        "short_name": "Chatla S",
+        "identifiers": [
+          "0000-0002-8509-8494"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Indulkar, Shreya",
+        "short_name": "Indulkar S",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Liu, Yang",
+        "short_name": "Liu Y",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Morris, Alexander",
+        "short_name": "Morris A",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Le, Bac Viet",
+        "short_name": "Le BV",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Kim, Dongwook",
+        "short_name": "Kim D",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Wei, Xiaoyu",
+        "short_name": "Wei X",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Liao, Yun",
+        "short_name": "Liao Y",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Yang, Dan",
+        "short_name": "Yang D",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Pompetti, Anthony",
+        "short_name": "Pompetti A",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Calendo, Gennaro",
+        "short_name": "Calendo G",
+        "identifiers": [
+          "0000-0002-4510-5530"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Wang, Congli",
+        "short_name": "Wang C",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Edmonston, Tina B",
+        "short_name": "Edmonston TB",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Lou, Zhenkun",
+        "short_name": "Lou Z",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Chen, Lu",
+        "short_name": "Chen L",
+        "identifiers": [
+          "0000-0002-4571-7975"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Skorski, Tomasz",
+        "short_name": "Skorski T",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Wang, Liewei",
+        "short_name": "Wang L",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Huang, Jian",
+        "short_name": "Huang J",
+        "identifiers": [
+          "0000-0002-1649-0038"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 05:38",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43100250",
+      "39892701",
+      "37066268",
+      "39844055",
+      "28034904",
+      "33487630",
+      "35340889",
+      "42590926",
+      "28242626",
+      "39187844",
+      "29635390",
+      "35921524",
+      "40764992",
+      "27884198",
+      "35897700",
+      "36609487",
+      "33412559",
+      "37509303",
+      "39611179",
+      "41158759",
+      "42764286",
+      "22983061",
+      "30686551",
+      "40274769",
+      "41961819",
+      "40773674",
+      "33324554",
+      "34555355",
+      "42804161",
+      "37042191",
+      "38747337",
+      "40460005",
+      "33832512",
+      "35964058",
+      "41595228",
+      "42116764",
+      "40359851",
+      "29615458",
+      "34367977",
+      "38956205",
+      "42092176",
+      "39265497",
+      "37392863",
+      "40329729",
+      "39318358",
+      "29902865",
+      "37932806",
+      "40548939",
+      "42589411",
+      "37048111",
+      "29870916",
+      "43091953",
+      "38552003",
+      "40054125",
+      "23103855",
+      "29567272",
+      "27634150",
+      "39863903",
+      "36284291",
+      "42017177",
+      "40299557",
+      "33352723",
+      "33236159",
+      "28138868",
+      "31186408",
+      "32245699",
+      "36309080",
+      "33032822",
+      "33767780",
+      "41663638",
+      "36539830",
+      "29644491",
+      "35435784",
+      "37209095",
+      "33473172",
+      "30518089",
+      "27993965",
+      "33514515",
+      "26510816",
+      "39258222",
+      "39994444",
+      "32195033",
+      "40195731",
+      "43028061",
+      "30530501",
+      "32563252",
+      "29592880",
+      "29180466",
+      "40819058",
+      "28925391",
+      "39103848",
+      "24631446",
+      "40934926",
+      "31492187",
+      "31534014",
+      "39626673",
+      "38544832",
+      "42374033",
+      "39594596",
+      "27880910"
+    ],
+    "review": [
+      "43100250",
+      "33487630",
+      "42590926",
+      "27884198",
+      "35897700",
+      "37509303",
+      "33324554",
+      "37042191",
+      "38747337",
+      "40359851",
+      "40329729",
+      "39318358",
+      "42589411",
+      "29870916",
+      "43091953",
+      "27634150",
+      "36284291",
+      "33767780",
+      "29644491",
+      "35435784",
+      "30518089",
+      "43028061",
+      "32563252"
+    ],
+    "pmc": [
+      "13802586"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43100250/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-RAD51C-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-916",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.06.25.734617",
+        "provider": "Cold Spring Harbor Laboratory",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

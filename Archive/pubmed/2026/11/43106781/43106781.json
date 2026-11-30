@@ -1,0 +1,325 @@
+{
+  "identity": {
+    "pmid": "43106781",
+    "doi": "10.1016/j.isci.2026.118254",
+    "title": "Structural placement outpaces catalytic-state prediction in AlphaFold3 models of CRISPR-Cas13a."
+  },
+  "content": {
+    "abstract": "CRISPR-Cas13a has been adopted for biosensing owing to its programmable RNA recognition and collateral RNA cleavage activity. Its function depends on both RNA-guided complex assembly and rearrangement of the higher eukaryotes and prokaryotes nucleotide-binding (HEPN) catalytic core. Although AlphaFold3 predicts biomolecular structures, its ability to capture active CRISPR conformations remains unclear. Here, we evaluate AlphaFold3 using Leptotrichia buccalis Cas13a (LbuCas13a) in apo, guide RNA-bound, target-bound, ion-containing, and ligand-containing states. Predicted structures are benchmarked against published experimental structures and assessed by fluorescence trans-cleavage assays. AlphaFold3 reliably reconstructs overall complex architectures and generates plausible models for target recognition, ion coordination, and ligand binding. However, it consistently failed to reproduce the HEPN catalytic conformations associated with activation. The predicted target-bound complexes retained inactive-like catalytic geometries, although the assays showed trans-cleavage activity. These findings demonstrate that structural plausibility does not reflect functional activation, highlighting the need for experimental validation and molecular simulations in AI-guided CRISPR engineering.",
+    "keywords": [
+      "AlphaFold3",
+      "Cas13a",
+      "HEPN catalytic domain",
+      "biosensing",
+      "structural prediction"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Rongfeng",
+        "Xue, Ruier",
+        "Xu, Xiaohu",
+        "Musso, Tiziana",
+        "Zhang, Qingtian",
+        "Zhao, Yuanyi",
+        "Lai, Junyan",
+        "Gaira, Sukrit",
+        "Wu, Liao",
+        "Sang, Rui",
+        "Zhang, Chengchen",
+        "Deng, Fei",
+        "Tang, Shi-Yang"
+      ],
+      "short_names": [
+        "Wang R",
+        "Xue R",
+        "Xu X",
+        "Musso T",
+        "Zhang Q",
+        "Zhao Y",
+        "Lai J",
+        "Gaira S",
+        "Wu L",
+        "Sang R",
+        "Zhang C",
+        "Deng F",
+        "Tang SY"
+      ],
+      "auids": [],
+      "affiliations": [
+        "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia.",
+        "School of Biomedical Engineering, University of New South Wales, Sydney, NSW 2052, Australia.",
+        "School of Biomedical Engineering, University of New South Wales, Sydney, NSW 2052, Australia.",
+        "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia.",
+        "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia.",
+        "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia.",
+        "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia.",
+        "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia.",
+        "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia.",
+        "School of Biomedical Engineering, University of New South Wales, Sydney, NSW 2052, Australia.",
+        "School of Electronics and Computer Science, University of Southampton, Southampton SO17 1BJ, UK.",
+        "School of Biomedical Engineering, University of New South Wales, Sydney, NSW 2052, Australia.",
+        "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia.",
+        "School of Electronics and Computer Science, University of Southampton, Southampton SO17 1BJ, UK."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Rongfeng",
+        "short_name": "Wang R",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia."
+        ]
+      },
+      {
+        "full_name": "Xue, Ruier",
+        "short_name": "Xue R",
+        "identifiers": [],
+        "affiliations": [
+          "School of Biomedical Engineering, University of New South Wales, Sydney, NSW 2052, Australia."
+        ]
+      },
+      {
+        "full_name": "Xu, Xiaohu",
+        "short_name": "Xu X",
+        "identifiers": [],
+        "affiliations": [
+          "School of Biomedical Engineering, University of New South Wales, Sydney, NSW 2052, Australia."
+        ]
+      },
+      {
+        "full_name": "Musso, Tiziana",
+        "short_name": "Musso T",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia."
+        ]
+      },
+      {
+        "full_name": "Zhang, Qingtian",
+        "short_name": "Zhang Q",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia."
+        ]
+      },
+      {
+        "full_name": "Zhao, Yuanyi",
+        "short_name": "Zhao Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia."
+        ]
+      },
+      {
+        "full_name": "Lai, Junyan",
+        "short_name": "Lai J",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia."
+        ]
+      },
+      {
+        "full_name": "Gaira, Sukrit",
+        "short_name": "Gaira S",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia."
+        ]
+      },
+      {
+        "full_name": "Wu, Liao",
+        "short_name": "Wu L",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia."
+        ]
+      },
+      {
+        "full_name": "Sang, Rui",
+        "short_name": "Sang R",
+        "identifiers": [],
+        "affiliations": [
+          "School of Biomedical Engineering, University of New South Wales, Sydney, NSW 2052, Australia."
+        ]
+      },
+      {
+        "full_name": "Zhang, Chengchen",
+        "short_name": "Zhang C",
+        "identifiers": [],
+        "affiliations": [
+          "School of Electronics and Computer Science, University of Southampton, Southampton SO17 1BJ, UK."
+        ]
+      },
+      {
+        "full_name": "Deng, Fei",
+        "short_name": "Deng F",
+        "identifiers": [],
+        "affiliations": [
+          "School of Biomedical Engineering, University of New South Wales, Sydney, NSW 2052, Australia."
+        ]
+      },
+      {
+        "full_name": "Tang, Shi-Yang",
+        "short_name": "Tang SY",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mechanical and Manufacturing Engineering, University of New South Wales, Sydney, NSW 2052, Australia.",
+          "School of Electronics and Computer Science, University of Southampton, Southampton SO17 1BJ, UK."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "iScience"
+    ],
+    "journal_abbrev": [
+      "iScience"
+    ],
+    "pub_date": "2026 Dec 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/29 08:18",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43106781",
+      "28757251",
+      "30044970",
+      "37546822",
+      "42616864",
+      "42500819",
+      "38552526",
+      "33472057",
+      "38033317",
+      "40812128",
+      "42716355",
+      "35058543",
+      "28086085",
+      "28892041",
+      "39143216",
+      "41352906",
+      "27256883",
+      "40542106",
+      "30873832",
+      "40398759",
+      "42780226",
+      "38636316",
+      "39552005",
+      "41686171",
+      "27936513",
+      "41955489",
+      "38526321",
+      "38661236",
+      "37824705",
+      "37040174",
+      "42482125",
+      "42869024",
+      "38033324",
+      "38657076",
+      "32220933",
+      "37547020",
+      "31668930",
+      "41568169",
+      "39394452",
+      "31921024",
+      "41796733",
+      "41649900",
+      "41313605",
+      "42725430",
+      "42670258",
+      "36138140",
+      "38725495",
+      "35584220",
+      "37163044",
+      "40075056",
+      "42546382",
+      "36316451",
+      "25450173",
+      "35433685",
+      "34505008",
+      "37747760",
+      "43024743",
+      "42385699",
+      "41676703",
+      "33349060",
+      "38637512",
+      "38078412",
+      "40226913",
+      "29555683",
+      "40540289",
+      "31637166",
+      "29551514",
+      "29940185",
+      "35714601",
+      "40938663",
+      "33940494",
+      "28375731",
+      "41108740",
+      "43001918",
+      "26763118",
+      "32670752",
+      "42496030",
+      "35586918",
+      "23768067",
+      "35690427",
+      "36190192",
+      "36423276",
+      "41663226",
+      "39167939",
+      "41932907",
+      "42511621",
+      "36917574",
+      "42872190",
+      "37380027",
+      "36569102",
+      "41834687",
+      "39643640",
+      "35533568",
+      "42184674",
+      "42475469",
+      "34139012",
+      "42858624",
+      "39208796",
+      "42838668",
+      "32797447"
+    ],
+    "review": [
+      "43106781",
+      "42716355",
+      "41796733",
+      "35433685",
+      "33349060",
+      "29940185",
+      "28375731"
+    ],
+    "pmc": [
+      "13814624"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S2589-0042(26)03637-0",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

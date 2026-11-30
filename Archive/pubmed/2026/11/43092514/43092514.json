@@ -1,0 +1,346 @@
+{
+  "identity": {
+    "pmid": "43092514",
+    "doi": "10.3390/microorganisms14112650",
+    "title": "Development and Validation of a Rapid Neutralization Assay for Herpes Simplex Virus Type 1 Using a Recombinant copGFP Reporter Virus."
+  },
+  "content": {
+    "abstract": "Neutralizing antibody titers are important indicators of humoral immunity against herpes simplex virus type 1 (HSV-1). However, conventional plaque reduction neutralization tests (PRNTs) are labor-intensive and time-consuming. Here, we developed a rapid 96-,well fluorescence-based neutralization assay using a recombinant HSV-1-expressing copepod green fluorescent protein (HSV-1-copGFP), constructed through CRISPR/Cas9-mediated homologous recombination. The reporter virus exhibited replication kinetics comparable to those of parental HSV-1, while next-generation sequencing revealed high genomic sequence conservation across passages P5, P8, and P10. Optimized assay conditions included 100 PFU/well and a detection window of 14-16 h post-infection. A custom Python program enabled automated quantification and visual verification of GFP-positive foci. Neutralizing antibody titers showed strong correlations with conventional PRNT in murine (R(2) = 0.9814, p <0.0001) and human sera (R(2) = 0.9840, p <0.0001). Bland-Altman analysis further demonstrated agreement between the methods, with mean biases of -0.03760 and 0.04266 for murine and human sera, respectively. Among 24 human samples, 14 (58.33%) were positive. Specificity testing using six HSV-2-positive and six varicella-zoster virus (VZV)-positive murine sera revealed limited HSV-2 cross-neutralization (22.67-27.33% at 1:10 dilution) and negligible VZV-associated neutralization, with no samples reaching the 50% neutralization endpoint. Overall, this assay represents a promising approach for rapid and quantitative detection of HSV-1-neutralizing antibodies, with the potential to complement conventional PRNT.",
+    "keywords": [
+      "copGFP",
+      "fluorescence-based neutralization assay",
+      "herpes simplex virus type 1",
+      "neutralizing antibody",
+      "reporter virus"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wu, Bochun",
+        "Feng, Xia",
+        "Du, Haijun",
+        "Zhang, Xiaoguang",
+        "Ma, Qi",
+        "Wang, Zihan",
+        "Yang, Yishu",
+        "Ma, Jing",
+        "Li, Hongxia",
+        "Li, Huiying",
+        "Xu, Ke",
+        "Hao, Yanzhe",
+        "Li, Jintao"
+      ],
+      "short_names": [
+        "Wu B",
+        "Feng X",
+        "Du H",
+        "Zhang X",
+        "Ma Q",
+        "Wang Z",
+        "Yang Y",
+        "Ma J",
+        "Li H",
+        "Li H",
+        "Xu K",
+        "Hao Y",
+        "Li J"
+      ],
+      "auids": [
+        "ORCID: 0009-0005-6224-4558",
+        "ORCID: 0009-0007-1640-2521",
+        "ORCID: 0009-0002-4790-1300",
+        "ORCID: 0000-0002-0111-9826"
+      ],
+      "affiliations": [
+        "College of Chemistry and Life Science, Beijing University of Technology, Beijing 100124, China.",
+        "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China.",
+        "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China.",
+        "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China.",
+        "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China.",
+        "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China.",
+        "College of Chemistry and Life Science, Beijing University of Technology, Beijing 100124, China.",
+        "College of Chemistry and Life Science, Beijing University of Technology, Beijing 100124, China.",
+        "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China.",
+        "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China.",
+        "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China.",
+        "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China.",
+        "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China.",
+        "College of Chemistry and Life Science, Beijing University of Technology, Beijing 100124, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wu, Bochun",
+        "short_name": "Wu B",
+        "identifiers": [],
+        "affiliations": [
+          "College of Chemistry and Life Science, Beijing University of Technology, Beijing 100124, China.",
+          "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China."
+        ]
+      },
+      {
+        "full_name": "Feng, Xia",
+        "short_name": "Feng X",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China."
+        ]
+      },
+      {
+        "full_name": "Du, Haijun",
+        "short_name": "Du H",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Xiaoguang",
+        "short_name": "Zhang X",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Qi",
+        "short_name": "Ma Q",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Zihan",
+        "short_name": "Wang Z",
+        "identifiers": [
+          "0009-0005-6224-4558"
+        ],
+        "affiliations": [
+          "College of Chemistry and Life Science, Beijing University of Technology, Beijing 100124, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Yishu",
+        "short_name": "Yang Y",
+        "identifiers": [],
+        "affiliations": [
+          "College of Chemistry and Life Science, Beijing University of Technology, Beijing 100124, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Jing",
+        "short_name": "Ma J",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China."
+        ]
+      },
+      {
+        "full_name": "Li, Hongxia",
+        "short_name": "Li H",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China."
+        ]
+      },
+      {
+        "full_name": "Li, Huiying",
+        "short_name": "Li H",
+        "identifiers": [
+          "0009-0007-1640-2521"
+        ],
+        "affiliations": [
+          "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Ke",
+        "short_name": "Xu K",
+        "identifiers": [
+          "0009-0002-4790-1300"
+        ],
+        "affiliations": [
+          "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China."
+        ]
+      },
+      {
+        "full_name": "Hao, Yanzhe",
+        "short_name": "Hao Y",
+        "identifiers": [
+          "0000-0002-0111-9826"
+        ],
+        "affiliations": [
+          "National Key Laboratory of Intelligent Tracking and Forecasting for Infectious Diseases, National Institute for Viral Disease Control and Prevention, Chinese Center for Disease Control and Prevention, Beijing 102206, China."
+        ]
+      },
+      {
+        "full_name": "Li, Jintao",
+        "short_name": "Li J",
+        "identifiers": [],
+        "affiliations": [
+          "College of Chemistry and Life Science, Beijing University of Technology, Beijing 100124, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Microorganisms"
+    ],
+    "journal_abbrev": [
+      "Microorganisms"
+    ],
+    "pub_date": "2026 Nov 15",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-30 22:44:47"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43092514",
+      "27265458",
+      "28093274",
+      "34437874",
+      "26987753",
+      "15731224",
+      "1651947",
+      "39470275",
+      "26109729",
+      "23742994",
+      "42599190",
+      "30867302",
+      "8202026",
+      "2418583",
+      "42431027",
+      "25142599",
+      "38953379",
+      "24789783",
+      "26658766",
+      "2542443",
+      "6290536",
+      "2826535",
+      "42020326",
+      "16000450",
+      "31826995",
+      "34787495",
+      "6278070",
+      "24486923",
+      "42775897",
+      "17420056",
+      "28794019",
+      "14747031",
+      "232073",
+      "41433208",
+      "41855585",
+      "30946751",
+      "31315283",
+      "15072752",
+      "11527802",
+      "39227969",
+      "28525954",
+      "9420201",
+      "41637152",
+      "42391028",
+      "3018253",
+      "42626959",
+      "10935986",
+      "40035587",
+      "32621615",
+      "24652496",
+      "42036505",
+      "215602",
+      "38392184",
+      "37098507",
+      "32999018",
+      "31415584",
+      "42302614",
+      "42519212",
+      "37205110",
+      "43049377",
+      "2842096",
+      "213699",
+      "30028308",
+      "7216423",
+      "1193713",
+      "6299830",
+      "24021305",
+      "14632159",
+      "8690764",
+      "17397531",
+      "25878344",
+      "29791513",
+      "11064120",
+      "41031247",
+      "20029810",
+      "10325351",
+      "3023439",
+      "15616903",
+      "21123390",
+      "28228587",
+      "1366099",
+      "20534624",
+      "38847539",
+      "163870",
+      "32088016",
+      "2826604",
+      "192762",
+      "29061442",
+      "39672372",
+      "30898479",
+      "33176262",
+      "11320015",
+      "7132789",
+      "7673386",
+      "7966575",
+      "11559791",
+      "11744427",
+      "2159967",
+      "30239569",
+      "23084005"
+    ],
+    "review": [
+      "43092514"
+    ],
+    "pmc": [
+      "13806707"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=microorganisms14112650",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43092514/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-250",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

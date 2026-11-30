@@ -1,0 +1,358 @@
+{
+  "identity": {
+    "pmid": "43107069",
+    "doi": "10.1016/j.mmr.2026.100084",
+    "title": "Scaffolding-dependent CARM1 drives MAPK-activated anaplastic thyroid carcinoma progression via KAP1-S824ph-mediated ECM remodeling."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Anaplastic thyroid carcinoma (ATC) is a highly aggressive malignancy with limited therapeutic options and poor survival outcomes. Although the mitogen-activated protein kinase (MAPK) signaling pathway is frequently activated in ATC, the epigenetic mechanisms essential for its progression remain poorly understood. Coactivator-associated arginine methyltransferase 1 (CARM1) is often overexpressed in various cancers, driving tumorigenesis predominantly through its catalytic methyltransferase activity. However, the precise function of CARM1 in MAPK-activated ATC has yet to be elucidated. METHODS: An epigenetics-focused clustered regularly interspaced short palindromic repeat (CRISPR)-CRISPR-associated protein 9 (Cas9) screening was performed in MAPK-driven ATC models to identify key epigenetic regulators. Functional effects of CARM1 were assessed through in vitro and in vivo assays, including proliferation, migration, invasion, stemness, and metastasis models. Mechanistic studies involved RNA sequencing, chromatin immunoprecipitation (ChIP) sequencing, ascorbate peroxidase 2 (APEX2)-mediated proximity labeling, co-immunoprecipitation, and site-directed mutagenesis. A CARM1-targeting proteolysis-targeting chimera (PROTAC) degrader was therapeutically evaluated in different ATC models. RESULTS: CARM1 was identified as a critical epigenetic regulator required for ATC tumor growth and metastasis. Notably, its oncogenic functions operated independently of its canonical methyltransferase activity. Instead, CARM1 acted as a scaffold to recruit phosphorylated KRAB-associated protein 1 (KAP1-S824ph), maintaining histone H3 K27 acetylation (H3K27ac) enrichment at extracellular matrix (ECM)-related gene promoters to sustain their transcription. Mechanistically, MAPK activation induced protein kinase C (PKC)-dependent phosphorylation at S228 and subsequent ubiquitin protein ligase E3 component N-recognin 4 (UBR4)-mediated ubiquitination at K227, thereby inhibiting CARM1's enzymatic activity while preserving its scaffolding function. Targeting CARM1 with a PROTAC degrader (compound-3b) potently suppressed tumor growth and metastasis across heterogeneous MAPK-activated ATC models. CONCLUSIONS: This study reveals a non-canonical, methylation-independent role for CARM1 as an essential regulator of ATC progression through KAP1-S824ph-mediated ECM remodeling. Furthermore, we demonstrate that CARM1 methyltransferase activity is suppressed within the specific MAPK-hyperactive contexts examined. Importantly, PROTAC-mediated degradation of CARM1 represents a promising therapeutic strategy for ATC and warrants further investigation in other MAPK-driven contexts.",
+    "keywords": [
+      "Anaplastic thyroid carcinoma",
+      "Coactivator-associated arginine methyltransferase 1 (CARM1)",
+      "Mitogen-activated protein kinases",
+      "Post-translational",
+      "Protein modification crosstalk"
+    ],
+    "mesh_terms": [
+      "*Protein-Arginine N-Methyltransferases/metabolism",
+      "Humans",
+      "*Thyroid Carcinoma, Anaplastic/physiopathology/genetics",
+      "Animals",
+      "Disease Progression",
+      "Cell Line, Tumor",
+      "*Extracellular Matrix/metabolism",
+      "Mice",
+      "Mitogen-Activated Protein Kinases"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Cheng, Xuan",
+        "Wan, Jia-Xiang",
+        "Li, Qian",
+        "Ruan, Xian-Hui",
+        "Zhang, Pei-Tao",
+        "Hu, Lin-Fei",
+        "Li, Wei",
+        "Liu, Xiao-Yang",
+        "Luo, Wei",
+        "Tao, Mei",
+        "Liu, Yun-Zhi",
+        "Wu, Xu-Dong",
+        "Dong, Feng",
+        "Zheng, Xiang-Qian"
+      ],
+      "short_names": [
+        "Cheng X",
+        "Wan JX",
+        "Li Q",
+        "Ruan XH",
+        "Zhang PT",
+        "Hu LF",
+        "Li W",
+        "Liu XY",
+        "Luo W",
+        "Tao M",
+        "Liu YZ",
+        "Wu XD",
+        "Dong F",
+        "Zheng XQ"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Thyroid and Neck Tumor, Tianjin Medical University Cancer Institute and Hospital, National Clinical Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, Tianjin's Clinical Research Center for Cancer, Tianjin 300060, China.",
+        "Department of Breast Surgery, Key Laboratory for Cancer Prevention and Treatment of Guizhou Province, Institute of Precision Medicine of Guizhou Province, Affiliated Hospital of Guizhou Medical University, Guiyang 550004, China.",
+        "Department of Cell Biology, Tianjin Medical University, Tianjin 300070, China.",
+        "Department of Cell Biology, Tianjin Medical University, Tianjin 300070, China.",
+        "Department of Thyroid and Neck Tumor, Tianjin Medical University Cancer Institute and Hospital, National Clinical Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, Tianjin's Clinical Research Center for Cancer, Tianjin 300060, China.",
+        "Zhejiang Provincial Key Laboratory of Pancreatic Disease, the First Affiliated Hospital, School of Medicine, Zhejiang University, Hangzhou 310000, China.",
+        "Department of Thyroid and Neck Tumor, Tianjin Medical University Cancer Institute and Hospital, National Clinical Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, Tianjin's Clinical Research Center for Cancer, Tianjin 300060, China.",
+        "Department of Pathology, Tianjin First Central Hospital, Tianjin 300192, China.",
+        "Department of Cell Biology, Tianjin Medical University, Tianjin 300070, China.",
+        "Department of Thyroid and Neck Tumor, Tianjin Medical University Cancer Institute and Hospital, National Clinical Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, Tianjin's Clinical Research Center for Cancer, Tianjin 300060, China.",
+        "Department of Thyroid and Neck Tumor, Tianjin Medical University Cancer Institute and Hospital, National Clinical Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, Tianjin's Clinical Research Center for Cancer, Tianjin 300060, China.",
+        "Department of Cell Biology, Tianjin Medical University, Tianjin 300070, China.",
+        "Department of Cell Biology, Tianjin Medical University, Tianjin 300070, China.",
+        "State Key Laboratory of Experimental Hematology, the Province and Ministry Co-sponsored Collaborative Innovation Center for Medical Epigenetics, Key Laboratory of Immune Microenvironment and Disease (Ministry of Education), Tianjin Key Laboratory of Medical Epigenetics, School of Biomedical Engineering & Technology, Tianjin 300070, China.",
+        "Department of Breast Surgery, Key Laboratory for Cancer Prevention and Treatment of Guizhou Province, Institute of Precision Medicine of Guizhou Province, Affiliated Hospital of Guizhou Medical University, Guiyang 550004, China.",
+        "Department of Thyroid and Neck Tumor, Tianjin Medical University Cancer Institute and Hospital, National Clinical Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, Tianjin's Clinical Research Center for Cancer, Tianjin 300060, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Cheng, Xuan",
+        "short_name": "Cheng X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thyroid and Neck Tumor, Tianjin Medical University Cancer Institute and Hospital, National Clinical Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, Tianjin's Clinical Research Center for Cancer, Tianjin 300060, China.",
+          "Department of Breast Surgery, Key Laboratory for Cancer Prevention and Treatment of Guizhou Province, Institute of Precision Medicine of Guizhou Province, Affiliated Hospital of Guizhou Medical University, Guiyang 550004, China."
+        ]
+      },
+      {
+        "full_name": "Wan, Jia-Xiang",
+        "short_name": "Wan JX",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cell Biology, Tianjin Medical University, Tianjin 300070, China."
+        ]
+      },
+      {
+        "full_name": "Li, Qian",
+        "short_name": "Li Q",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cell Biology, Tianjin Medical University, Tianjin 300070, China."
+        ]
+      },
+      {
+        "full_name": "Ruan, Xian-Hui",
+        "short_name": "Ruan XH",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thyroid and Neck Tumor, Tianjin Medical University Cancer Institute and Hospital, National Clinical Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, Tianjin's Clinical Research Center for Cancer, Tianjin 300060, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Pei-Tao",
+        "short_name": "Zhang PT",
+        "identifiers": [],
+        "affiliations": [
+          "Zhejiang Provincial Key Laboratory of Pancreatic Disease, the First Affiliated Hospital, School of Medicine, Zhejiang University, Hangzhou 310000, China."
+        ]
+      },
+      {
+        "full_name": "Hu, Lin-Fei",
+        "short_name": "Hu LF",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thyroid and Neck Tumor, Tianjin Medical University Cancer Institute and Hospital, National Clinical Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, Tianjin's Clinical Research Center for Cancer, Tianjin 300060, China."
+        ]
+      },
+      {
+        "full_name": "Li, Wei",
+        "short_name": "Li W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, Tianjin First Central Hospital, Tianjin 300192, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Xiao-Yang",
+        "short_name": "Liu XY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cell Biology, Tianjin Medical University, Tianjin 300070, China."
+        ]
+      },
+      {
+        "full_name": "Luo, Wei",
+        "short_name": "Luo W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thyroid and Neck Tumor, Tianjin Medical University Cancer Institute and Hospital, National Clinical Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, Tianjin's Clinical Research Center for Cancer, Tianjin 300060, China."
+        ]
+      },
+      {
+        "full_name": "Tao, Mei",
+        "short_name": "Tao M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thyroid and Neck Tumor, Tianjin Medical University Cancer Institute and Hospital, National Clinical Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, Tianjin's Clinical Research Center for Cancer, Tianjin 300060, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Yun-Zhi",
+        "short_name": "Liu YZ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cell Biology, Tianjin Medical University, Tianjin 300070, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Xu-Dong",
+        "short_name": "Wu XD",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cell Biology, Tianjin Medical University, Tianjin 300070, China.",
+          "State Key Laboratory of Experimental Hematology, the Province and Ministry Co-sponsored Collaborative Innovation Center for Medical Epigenetics, Key Laboratory of Immune Microenvironment and Disease (Ministry of Education), Tianjin Key Laboratory of Medical Epigenetics, School of Biomedical Engineering & Technology, Tianjin 300070, China."
+        ]
+      },
+      {
+        "full_name": "Dong, Feng",
+        "short_name": "Dong F",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast Surgery, Key Laboratory for Cancer Prevention and Treatment of Guizhou Province, Institute of Precision Medicine of Guizhou Province, Affiliated Hospital of Guizhou Medical University, Guiyang 550004, China."
+        ]
+      },
+      {
+        "full_name": "Zheng, Xiang-Qian",
+        "short_name": "Zheng XQ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thyroid and Neck Tumor, Tianjin Medical University Cancer Institute and Hospital, National Clinical Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, Tianjin's Clinical Research Center for Cancer, Tianjin 300060, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Military Medical Research"
+    ],
+    "journal_abbrev": [
+      "Mil Med Res"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/29 08:18",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43107069",
+      "32206101",
+      "42277649",
+      "38018843",
+      "30924726",
+      "41430314",
+      "41612594",
+      "37703322",
+      "41606295",
+      "42401357",
+      "36192735",
+      "39174635",
+      "39593172",
+      "42644464",
+      "38934768",
+      "41240789",
+      "40897519",
+      "40250711",
+      "16497732",
+      "41486477",
+      "32398261",
+      "41214117",
+      "39738892",
+      "34353330",
+      "24711431",
+      "24170107",
+      "23486015",
+      "41212415",
+      "35822558",
+      "42963735",
+      "30257864",
+      "11747826",
+      "20462455",
+      "41152553",
+      "41591365",
+      "30153436",
+      "27309807",
+      "26338896",
+      "21138967",
+      "42679970",
+      "40083919",
+      "33613102",
+      "38704915",
+      "31081124",
+      "40331835",
+      "28315332",
+      "40016178",
+      "41785279",
+      "41413560",
+      "41428171",
+      "20053778",
+      "39743475",
+      "15471871",
+      "39242581",
+      "41467979",
+      "37501099",
+      "39500657",
+      "24726896",
+      "40646641",
+      "41631714",
+      "39251678",
+      "41130304",
+      "38666696",
+      "31077090",
+      "41435981",
+      "37974228",
+      "42236533",
+      "40804247",
+      "41862190",
+      "40141222",
+      "40210476",
+      "39476485",
+      "22723830",
+      "38676947",
+      "24434208",
+      "14966289",
+      "41832516",
+      "22991264",
+      "41394407",
+      "21478268",
+      "41667948",
+      "42844697",
+      "38223978",
+      "19707557",
+      "37983928",
+      "37675898",
+      "12351636",
+      "39922487",
+      "40461291",
+      "42702761",
+      "30853182",
+      "31578932",
+      "12237300",
+      "40752423",
+      "40244468",
+      "36659810",
+      "42901435",
+      "30196299",
+      "37184950",
+      "40133267"
+    ],
+    "review": [
+      "43107069",
+      "41152553",
+      "42679970"
+    ],
+    "pmc": [
+      "13815555"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S2054-9369(26)00116-0",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-OTUB1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-446",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

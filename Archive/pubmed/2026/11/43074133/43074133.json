@@ -1,0 +1,307 @@
+{
+  "identity": {
+    "pmid": "43074133",
+    "doi": "10.1002/cam4.72464",
+    "title": "Integrative Single-Cell and Bulk RNA Sequencing Reveals a Pan-Cancer Treg Cell Signature Associated With Immunotherapy Resistance."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Regulatory T (Treg) cells contribute to immune checkpoint inhibitor (ICIs) resistance in cancer, yet a systematic approach to capture their pan-cancer impact on treatment outcomes remains limited. METHODS: We analyzed scRNA-seq data from ICI-treated patients to characterize Treg-related features, including patient-level Treg proportions and exploratory intra-Treg CIBERSORTx scores. Treg.Sig, a pan-cancer Treg-associated immune-microenvironmental signature, was then derived from pre-annotated Treg cells across 32 scRNA-seq datasets and further evaluated by patient-level pseudobulk sensitivity analyses. The signature's association with immunosuppression, intratumor heterogeneity (ITH), and total mutation burden (TMB) was assessed in the TCGA pan-cancer cohort. Building upon this signature, we applied and systematically compared seven machine learning and four deep learning algorithms across 10 ICIs-treated RNA-Seq cohorts to identify the optimal predictive model. Finally, 29 CRISPR datasets were analyzed to prioritize resistance-associated targets, with candidate genes validated by immunohistochemistry, qRT-PCR, and Western blot. RESULTS: Exploratory cell-level analyses showed lower intra-Treg CIBERSORTx scores in responders in both cohorts. In SKCM, patient-level analysis showed a higher Treg/CD4 T-cell proportion in non-responders, whereas broader Treg proportions did not differ by response. Treg.Sig was positively correlated with markers of immunosuppression, ITH, and TMB. The optimal Treg.Sig model achieved area under the receiver operator characteristic (ROC) curves (AUCs) of 0.74 and 0.72 in validation and test sets, respectively, and 0.61-0.87 in independent test sets, outperforming existing transcriptomic models in predicting ICIs response. Among Treg.Sig genes, five immune resistance-related genes were identified through CRISPR data; LYZ and C1QA were significantly downregulated in ICIs responders, as confirmed by multiple experimental approaches. CONCLUSION: We developed a pan-cancer Treg-associated immune-microenvironmental signature and, through systematic application of multiple machine-learning and deep-learning algorithms, established a predictive model for ICI-response stratification. These findings support the potential utility of Treg.Sig for treatment-response stratification and highlight candidate genes for further investigation in Treg-associated immune resistance.",
+    "keywords": [
+      "scRNA-seq",
+      "Treg cell",
+      "immune checkpoint therapy",
+      "immunotherapy resistance",
+      "pan-cancer analysis"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*T-Lymphocytes, Regulatory/immunology/metabolism",
+      "*Drug Resistance, Neoplasm/genetics/immunology",
+      "*Neoplasms/immunology/genetics/drug therapy",
+      "Tumor Microenvironment/immunology",
+      "Immunotherapy",
+      "*Immune Checkpoint Inhibitors/therapeutic use/pharmacology",
+      "Sequence Analysis, RNA",
+      "Single-Cell Analysis",
+      "RNA-Seq",
+      "Biomarkers, Tumor/genetics",
+      "Single-Cell Gene Expression Analysis",
+      "Machine Learning"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Lin, Dandan",
+        "Li, Hui",
+        "Chen, Dan",
+        "Wang, Yida",
+        "Guo, Wenjia",
+        "Li, Huling",
+        "Wang, Kai"
+      ],
+      "short_names": [
+        "Lin D",
+        "Li H",
+        "Chen D",
+        "Wang Y",
+        "Guo W",
+        "Li H",
+        "Wang K"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-4947-9708",
+        "ORCID: 0000-0001-5207-347X",
+        "ORCID: 0000-0002-6224-8453"
+      ],
+      "affiliations": [
+        "School of Clinical Medicine, Ya'an Polytechnic College, Ya'an, China.",
+        "School of Basic Medicine, Xinjiang Medical University, Urumqi, China.",
+        "College of Medical Engineering and Technology, Xinjiang Medical University, Urumqi, China.",
+        "Department of Medical Affairs, First Hospital of Nanping City, Nanping, China.",
+        "Department of Cancer Research Institute, Affiliated Cancer Hospital of Xinjiang Medical University, Urumqi, China.",
+        "College of Medical Engineering and Technology, Xinjiang Medical University, Urumqi, China.",
+        "Institute of Medical Engineering Interdisciplinary Research, Xinjiang Medical University, Urumqi, China.",
+        "College of Medical Engineering and Technology, Xinjiang Medical University, Urumqi, China.",
+        "Institute of Medical Engineering Interdisciplinary Research, Xinjiang Medical University, Urumqi, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Lin, Dandan",
+        "short_name": "Lin D",
+        "identifiers": [
+          "0000-0002-4947-9708"
+        ],
+        "affiliations": [
+          "School of Clinical Medicine, Ya'an Polytechnic College, Ya'an, China."
+        ]
+      },
+      {
+        "full_name": "Li, Hui",
+        "short_name": "Li H",
+        "identifiers": [
+          "0000-0001-5207-347X"
+        ],
+        "affiliations": [
+          "School of Basic Medicine, Xinjiang Medical University, Urumqi, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Dan",
+        "short_name": "Chen D",
+        "identifiers": [],
+        "affiliations": [
+          "College of Medical Engineering and Technology, Xinjiang Medical University, Urumqi, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Yida",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medical Affairs, First Hospital of Nanping City, Nanping, China."
+        ]
+      },
+      {
+        "full_name": "Guo, Wenjia",
+        "short_name": "Guo W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cancer Research Institute, Affiliated Cancer Hospital of Xinjiang Medical University, Urumqi, China."
+        ]
+      },
+      {
+        "full_name": "Li, Huling",
+        "short_name": "Li H",
+        "identifiers": [],
+        "affiliations": [
+          "College of Medical Engineering and Technology, Xinjiang Medical University, Urumqi, China.",
+          "Institute of Medical Engineering Interdisciplinary Research, Xinjiang Medical University, Urumqi, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Kai",
+        "short_name": "Wang K",
+        "identifiers": [
+          "0000-0002-6224-8453"
+        ],
+        "affiliations": [
+          "College of Medical Engineering and Technology, Xinjiang Medical University, Urumqi, China.",
+          "Institute of Medical Engineering Interdisciplinary Research, Xinjiang Medical University, Urumqi, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Cancer medicine"
+    ],
+    "journal_abbrev": [
+      "Cancer Med"
+    ],
+    "pub_date": "2026 Nov",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 05:33",
+    "fetched_at": "2026-11-30 22:46:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43074133",
+      "35488273",
+      "40226609",
+      "40771813",
+      "40574864",
+      "41080584",
+      "40777041",
+      "41436831",
+      "40816003",
+      "40375605",
+      "38878852",
+      "40423850",
+      "41656832",
+      "41419193",
+      "42035196",
+      "41526921",
+      "41710887",
+      "41263399",
+      "38664705",
+      "38569519",
+      "41235257",
+      "41112295",
+      "41438751",
+      "41305714",
+      "40438115",
+      "41603185",
+      "41535649",
+      "38795156",
+      "41913413",
+      "41425595",
+      "39110142",
+      "34604032",
+      "42445388",
+      "39800381",
+      "40635219",
+      "41726702",
+      "40406120",
+      "41488652",
+      "42180849",
+      "41759266",
+      "39513308",
+      "39085893",
+      "39735553",
+      "42359574",
+      "41524793",
+      "42050659",
+      "39726597",
+      "42429963",
+      "42983496",
+      "40159652",
+      "41164195",
+      "41758825",
+      "34531868",
+      "41403935",
+      "41286470",
+      "41202314",
+      "38774870",
+      "41281377",
+      "41674779",
+      "30120041",
+      "40382612",
+      "42724746",
+      "42391672",
+      "40141028",
+      "42985641",
+      "38970067",
+      "41601635",
+      "37936457",
+      "39708127",
+      "41555384",
+      "36978029",
+      "40438100",
+      "41693709",
+      "39723204",
+      "42580240",
+      "42606648",
+      "34175739",
+      "38343549",
+      "39904693",
+      "38773508",
+      "39739618",
+      "38714579",
+      "42675914",
+      "41685312",
+      "41562081",
+      "38822443",
+      "42162740",
+      "39987127",
+      "42151849",
+      "40330458",
+      "41208987",
+      "39367493",
+      "39724105",
+      "40485623",
+      "42801723",
+      "39170145",
+      "36973787",
+      "41052233",
+      "40630945",
+      "41882633"
+    ],
+    "review": [
+      "43074133"
+    ],
+    "pmc": [
+      "13793690"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/cancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Cancer"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43074133/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/cam4.72464",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CD4-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3638",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

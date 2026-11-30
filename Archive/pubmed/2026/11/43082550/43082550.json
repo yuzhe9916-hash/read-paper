@@ -1,0 +1,345 @@
+{
+  "identity": {
+    "pmid": "43082550",
+    "doi": "10.3390/bios16110656",
+    "title": "Microfluidic Biosensing and Data-Driven Surveillance of Fish Pathogens in Marine Ranching: Capabilities, Validation Gaps and Deployment Barriers."
+  },
+  "content": {
+    "abstract": "Marine ranches are open ecological-production integrated systems, and as intensive coastal aquaculture expands, the threat of pathogenic diseases is increasingly severe. Pathogen monitoring in these environments faces three major practical challenges: dispersed sampling, low pathogen loads, and strong environmental interference (high salinity, high turbidity, and high organic content), which limit the effectiveness of conventional laboratory methods. This review therefore explores the potential and bottlenecks of microfluidic biosensing technologies for in situ pathogen monitoring in marine ranches. Using a structured literature search and title/abstract evidence mapping, we summarize recent advances in pathogen characteristics, continuous-flow/droplet/digital microfluidic platforms, and AI-based early warning systems. A complementary bibliometric scan of the Web of Science Core Collection (44,892 records) tracks publication growth in this field. Comparisons between reported environmental pathogen concentrations (e.g., culturable Vibrio communities at 10(3)-10(5) CFU.mL(-1) in production water) and analytical sensitivity in buffer (<1 copy/muL) show that buffer LOD alone is insufficient to establish field applicability. The key bottlenecks include matrix tolerance, sample-processing throughput, and validation depth. Among the 20 evaluated platforms, two reported on-site or field demonstrations, but neither constitutes multi-center prospective diagnostic validation. Consequently, four key deployment barriers for microfluidic monitoring in marine ranch settings can be identified: (1) mismatch between sampling volume and chip interface; (2) matrix inhibition affecting quantitative accuracy; (3) difficulty in distinguishing pathogen viability states; and (4) failure of mechanisms such as electrowetting in seawater. To address these issues, this paper proposes a three-step implementation pathway: developing validated multiplex detection panels; launching regional early-warning pilot projects; and finally, establishing a data-driven closed-loop monitoring ecosystem. The case study focuses on the South China Sea, while the framework is applicable to warm-water regions worldwide.",
+    "keywords": [
+      "CRISPR detection",
+      "diagnostic validation",
+      "digital microfluidics",
+      "early warning",
+      "fish pathogens",
+      "marine ranching",
+      "matrix effects",
+      "microfluidic biosensors"
+    ],
+    "mesh_terms": [
+      "*Biosensing Techniques",
+      "Animals",
+      "*Microfluidics",
+      "*Fishes/microbiology",
+      "Environmental Monitoring",
+      "Aquaculture",
+      "*Fish Diseases"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Wei",
+        "Wang, Yuezhu",
+        "Yan, Jin",
+        "Wang, Xianzhang",
+        "Peng, Ran",
+        "Lu, Yishan"
+      ],
+      "short_names": [
+        "Wang W",
+        "Wang Y",
+        "Yan J",
+        "Wang X",
+        "Peng R",
+        "Lu Y"
+      ],
+      "auids": [
+        "ORCID: 0009-0001-0448-3420",
+        "ORCID: 0000-0001-9388-0120",
+        "ORCID: 0000-0002-3444-9805"
+      ],
+      "affiliations": [
+        "Guangdong Provincial Key Laboratory of Intelligent Equipment for South China Sea Marine Ranching, Guangdong Ocean University, Zhanjiang 524088, China.",
+        "College of Naval Architecture and Shipping, Guangdong Ocean University, Zhanjiang 524088, China.",
+        "Liaoning Key Laboratory of Marine Sensing and Intelligent Detection, Dalian Maritime University, Dalian 116026, China.",
+        "Guangdong Provincial Key Laboratory of Intelligent Equipment for South China Sea Marine Ranching, Guangdong Ocean University, Zhanjiang 524088, China.",
+        "College of Naval Architecture and Shipping, Guangdong Ocean University, Zhanjiang 524088, China.",
+        "Guangdong Provincial Key Laboratory of Intelligent Equipment for South China Sea Marine Ranching, Guangdong Ocean University, Zhanjiang 524088, China.",
+        "Marine Engineering College, Dalian Maritime University, Dalian 116026, China.",
+        "Fisheries College, Guangdong Ocean University, Zhanjiang 524088, China.",
+        "Guangdong Provincial Key Laboratory of Aquatic Animal Disease Control and Healthy Culture, Zhanjiang 524088, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Wei",
+        "short_name": "Wang W",
+        "identifiers": [
+          "0009-0001-0448-3420"
+        ],
+        "affiliations": [
+          "Guangdong Provincial Key Laboratory of Intelligent Equipment for South China Sea Marine Ranching, Guangdong Ocean University, Zhanjiang 524088, China.",
+          "College of Naval Architecture and Shipping, Guangdong Ocean University, Zhanjiang 524088, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Yuezhu",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Liaoning Key Laboratory of Marine Sensing and Intelligent Detection, Dalian Maritime University, Dalian 116026, China."
+        ]
+      },
+      {
+        "full_name": "Yan, Jin",
+        "short_name": "Yan J",
+        "identifiers": [],
+        "affiliations": [
+          "Guangdong Provincial Key Laboratory of Intelligent Equipment for South China Sea Marine Ranching, Guangdong Ocean University, Zhanjiang 524088, China.",
+          "College of Naval Architecture and Shipping, Guangdong Ocean University, Zhanjiang 524088, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Xianzhang",
+        "short_name": "Wang X",
+        "identifiers": [
+          "0000-0001-9388-0120"
+        ],
+        "affiliations": [
+          "Guangdong Provincial Key Laboratory of Intelligent Equipment for South China Sea Marine Ranching, Guangdong Ocean University, Zhanjiang 524088, China."
+        ]
+      },
+      {
+        "full_name": "Peng, Ran",
+        "short_name": "Peng R",
+        "identifiers": [
+          "0000-0002-3444-9805"
+        ],
+        "affiliations": [
+          "Marine Engineering College, Dalian Maritime University, Dalian 116026, China."
+        ]
+      },
+      {
+        "full_name": "Lu, Yishan",
+        "short_name": "Lu Y",
+        "identifiers": [],
+        "affiliations": [
+          "Fisheries College, Guangdong Ocean University, Zhanjiang 524088, China.",
+          "Guangdong Provincial Key Laboratory of Aquatic Animal Disease Control and Healthy Culture, Zhanjiang 524088, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biosensors"
+    ],
+    "journal_abbrev": [
+      "Biosensors (Basel)"
+    ],
+    "pub_date": "2026 Nov 16",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 11:32",
+    "fetched_at": "2026-11-30 22:45:26"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43082550",
+      "42715733",
+      "41200967",
+      "36321557",
+      "36969097",
+      "42783150",
+      "42475469",
+      "42783141",
+      "42187477",
+      "33340375",
+      "42150258",
+      "42339985",
+      "42670973",
+      "42883761",
+      "43082512",
+      "41299618",
+      "42614511",
+      "40862935",
+      "41590268",
+      "41803510",
+      "35713922",
+      "38973015",
+      "42044246",
+      "31442755",
+      "42671221",
+      "41902172",
+      "40945481",
+      "42279769",
+      "27089377",
+      "42491056",
+      "41435708",
+      "41912385",
+      "42217635",
+      "42513036",
+      "42742778",
+      "24954661",
+      "32539431",
+      "41013029",
+      "42282079",
+      "41337494",
+      "42369745",
+      "41683904",
+      "41945376",
+      "41184410",
+      "42728358",
+      "42660359",
+      "33354517",
+      "40554342",
+      "42207849",
+      "42288273",
+      "42075335",
+      "43082544",
+      "41527500",
+      "37366949",
+      "42639630",
+      "39282714",
+      "42491247",
+      "37131375",
+      "42482989",
+      "43004800",
+      "35064302",
+      "37709421",
+      "32930158",
+      "42710138",
+      "42299934",
+      "38309959",
+      "34904892",
+      "41349964",
+      "37851522",
+      "33314144",
+      "41936885",
+      "43016189",
+      "42930084",
+      "37499276",
+      "33311142",
+      "15596166",
+      "42772154",
+      "36514783",
+      "41194740",
+      "41614335",
+      "42265494",
+      "42375884",
+      "42546384",
+      "42285010",
+      "42041423",
+      "42617304",
+      "42790644",
+      "24019250",
+      "41602473",
+      "29534915",
+      "31892085",
+      "42242798",
+      "42914398",
+      "42632987",
+      "42892439",
+      "41692150",
+      "41391421",
+      "37431235",
+      "41516578",
+      "26633409"
+    ],
+    "review": [
+      "43082550",
+      "42715733",
+      "41200967",
+      "36321557",
+      "36969097",
+      "42783150",
+      "42783141",
+      "42187477",
+      "42150258",
+      "42670973",
+      "42883761",
+      "43082512",
+      "42614511",
+      "40862935",
+      "41590268",
+      "41803510",
+      "35713922",
+      "38973015",
+      "42671221",
+      "41902172",
+      "40945481",
+      "42279769",
+      "27089377",
+      "42491056",
+      "41912385",
+      "42217635",
+      "42513036",
+      "32539431",
+      "41013029",
+      "42282079",
+      "41337494",
+      "41945376",
+      "41184410",
+      "42660359",
+      "33354517",
+      "40554342",
+      "42207849",
+      "42288273",
+      "42075335",
+      "43082544",
+      "41527500",
+      "37366949",
+      "39282714",
+      "42491247",
+      "42482989",
+      "43004800",
+      "35064302",
+      "37709421",
+      "42299934",
+      "41349964",
+      "41936885",
+      "43016189",
+      "42930084",
+      "15596166",
+      "42772154",
+      "36514783",
+      "41194740",
+      "41614335",
+      "42375884",
+      "42790644",
+      "24019250",
+      "41602473",
+      "29534915",
+      "42242798",
+      "42914398",
+      "42632987",
+      "42892439",
+      "41692150",
+      "41516578",
+      "26633409"
+    ],
+    "pmc": [
+      "13801023"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=bios16110656",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43082550/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

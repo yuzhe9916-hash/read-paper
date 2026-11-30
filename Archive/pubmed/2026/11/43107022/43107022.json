@@ -1,0 +1,422 @@
+{
+  "identity": {
+    "pmid": "43107022",
+    "doi": "10.1016/j.isci.2026.118249",
+    "title": "Single-cell multiomic analysis of the hypothalamus identifies obesity associated cell-type specific regulatory elements."
+  },
+  "content": {
+    "abstract": "Over 500 noncoding genomic loci are associated with obesity. The majority of these loci reside near genes that are active in the hypothalamus in specific neuronal subpopulations that regulate food intake, hindering the ability to characterize them. Here, we carried out multiomic analysis (RNA/assay for transposase-accessible chromatin using sequencing [ATAC-seq]) on both mouse and human male and female hypothalamus, identified over 30 different cell populations and characterized several sex-specific differentially expressed genes and regulatory elements. By overlapping cell-specific ATAC peaks with obesity genome-wide association studies (GWAS) variants, we identified obesity-associated gene regulatory elements. Utilizing reporter assays and CRISPR editing, we show that many of these sequences, including the top two obesity-associated loci (FTO and MC4R), regulate known obesity genes and that their activity is altered due to the obesity-associated variant. Combined, our work provides a catalog of genes and regulatory elements in hypothalamus cell subpopulations and shows how multiomic single-cell sequencing can identify functional variants associated with obesity.",
+    "keywords": [
+      "enhancer",
+      "hypothalamus",
+      "metabolism",
+      "multiome",
+      "singlecell"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Chan, Candace S Y",
+        "Nguyen, Hai P",
+        "Baek, Seungbyn",
+        "Cintron, Dianne Laboy",
+        "Sheng, Rory R",
+        "Harshman, Lana",
+        "Nobuhara, Mai",
+        "Ushiki, Aki",
+        "Biellak, Cassidy",
+        "An, Kelly",
+        "Gordon, Gracie M",
+        "Mifsud, Francois",
+        "Blake, Abbey Diener",
+        "Diamant, Aristides",
+        "Lee, Insuk",
+        "Huang, Eric",
+        "Hemberg, Martin",
+        "Vaisse, Christian",
+        "Ahituv, Nadav"
+      ],
+      "short_names": [
+        "Chan CSY",
+        "Nguyen HP",
+        "Baek S",
+        "Cintron DL",
+        "Sheng RR",
+        "Harshman L",
+        "Nobuhara M",
+        "Ushiki A",
+        "Biellak C",
+        "An K",
+        "Gordon GM",
+        "Mifsud F",
+        "Blake AD",
+        "Diamant A",
+        "Lee I",
+        "Huang E",
+        "Hemberg M",
+        "Vaisse C",
+        "Ahituv N"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+        "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA.",
+        "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+        "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA.",
+        "Department of Biotechnology, College of Life Science and Biotechnology, Yonsei University, Seoul 03722, Republic of Korea.",
+        "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+        "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA.",
+        "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+        "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA.",
+        "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+        "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA.",
+        "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+        "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA.",
+        "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+        "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA.",
+        "Department of Genetics, Washington University School of Medicine, St. Louis, MO, USA.",
+        "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+        "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA.",
+        "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+        "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA.",
+        "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+        "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA.",
+        "Diabetes Center, University of California, San Francisco, San Francisco, CA, USA.",
+        "Universite Paris Cite, CNRS, Unite de Biologie Fonctionelle et Adaptive, Paris, France.",
+        "Diabetes Center, University of California, San Francisco, San Francisco, CA, USA.",
+        "Department of Metabolic Biology and Nutrition, University of California, Berkeley, Berkeley, CA, USA.",
+        "Diabetes Center, University of California, San Francisco, San Francisco, CA, USA.",
+        "Department of Biotechnology, College of Life Science and Biotechnology, Yonsei University, Seoul 03722, Republic of Korea.",
+        "POSTECH Biotech Center, Pohang University of Science and Technology (POSTECH), Pohang 37673, Republic of Korea.",
+        "Department of Pathology, University of California, San Francisco, San Francisco, CA, USA.",
+        "The Gene Lay Institute of Immunology and Inflammation, Brigham and Women's Hospital, Massachusetts General Hospital and Harvard Medical School, Boston, MA, USA.",
+        "Diabetes Center, University of California, San Francisco, San Francisco, CA, USA.",
+        "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+        "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Chan, Candace S Y",
+        "short_name": "Chan CSY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+          "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Nguyen, Hai P",
+        "short_name": "Nguyen HP",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+          "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Baek, Seungbyn",
+        "short_name": "Baek S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biotechnology, College of Life Science and Biotechnology, Yonsei University, Seoul 03722, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Cintrón, Dianne Laboy",
+        "short_name": "Cintrón DL",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+          "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Sheng, Rory R",
+        "short_name": "Sheng RR",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+          "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Harshman, Lana",
+        "short_name": "Harshman L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+          "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Nobuhara, Mai",
+        "short_name": "Nobuhara M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+          "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Ushiki, Aki",
+        "short_name": "Ushiki A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+          "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA.",
+          "Department of Genetics, Washington University School of Medicine, St. Louis, MO, USA."
+        ]
+      },
+      {
+        "full_name": "Biellak, Cassidy",
+        "short_name": "Biellak C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+          "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA."
+        ]
+      },
+      {
+        "full_name": "An, Kelly",
+        "short_name": "An K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+          "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Gordon, Gracie M",
+        "short_name": "Gordon GM",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+          "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Mifsud, Francois",
+        "short_name": "Mifsud F",
+        "identifiers": [],
+        "affiliations": [
+          "Diabetes Center, University of California, San Francisco, San Francisco, CA, USA.",
+          "Université Paris Cité, CNRS, Unité de Biologie Fonctionelle et Adaptive, Paris, France."
+        ]
+      },
+      {
+        "full_name": "Blake, Abbey Diener",
+        "short_name": "Blake AD",
+        "identifiers": [],
+        "affiliations": [
+          "Diabetes Center, University of California, San Francisco, San Francisco, CA, USA.",
+          "Department of Metabolic Biology and Nutrition, University of California, Berkeley, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Diamant, Aristides",
+        "short_name": "Diamant A",
+        "identifiers": [],
+        "affiliations": [
+          "Diabetes Center, University of California, San Francisco, San Francisco, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Lee, Insuk",
+        "short_name": "Lee I",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biotechnology, College of Life Science and Biotechnology, Yonsei University, Seoul 03722, Republic of Korea.",
+          "POSTECH Biotech Center, Pohang University of Science and Technology (POSTECH), Pohang 37673, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Huang, Eric",
+        "short_name": "Huang E",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, University of California, San Francisco, San Francisco, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Hemberg, Martin",
+        "short_name": "Hemberg M",
+        "identifiers": [],
+        "affiliations": [
+          "The Gene Lay Institute of Immunology and Inflammation, Brigham and Women's Hospital, Massachusetts General Hospital and Harvard Medical School, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Vaisse, Christian",
+        "short_name": "Vaisse C",
+        "identifiers": [],
+        "affiliations": [
+          "Diabetes Center, University of California, San Francisco, San Francisco, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Ahituv, Nadav",
+        "short_name": "Ahituv N",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA, USA.",
+          "Institute for Human Genetics, University of California, San Francisco, San Francisco, CA, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "iScience"
+    ],
+    "journal_abbrev": [
+      "iScience"
+    ],
+    "pub_date": "2026 Dec 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/29 08:18",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43107022",
+      "38948854",
+      "40421528",
+      "26977395",
+      "34489471",
+      "33191916",
+      "35971868",
+      "42547575",
+      "31535083",
+      "40737125",
+      "32363570",
+      "42619906",
+      "34699533",
+      "37751945",
+      "33788674",
+      "33246552",
+      "35195064",
+      "40205616",
+      "30079747",
+      "41920912",
+      "32029221",
+      "39326643",
+      "37756045",
+      "40506539",
+      "42366973",
+      "34552866",
+      "33044128",
+      "41832957",
+      "34529725",
+      "33626337",
+      "38479789",
+      "36276837",
+      "34977215",
+      "39991798",
+      "35858748",
+      "28335009",
+      "38991381",
+      "39813287",
+      "41057395",
+      "39606421",
+      "41570977",
+      "35590387",
+      "38199974",
+      "36099032",
+      "42190655",
+      "42969051",
+      "32637041",
+      "41531810",
+      "34462306",
+      "42935243",
+      "38369936",
+      "40196652",
+      "40250421",
+      "35274129",
+      "35604124",
+      "27903283",
+      "42745457",
+      "41896987",
+      "42951970",
+      "36423637",
+      "37693606",
+      "41721429",
+      "32248749",
+      "34541447",
+      "42185984",
+      "42856121",
+      "42114111",
+      "33040635",
+      "33397451",
+      "24920305",
+      "42275102",
+      "36454649",
+      "29466028",
+      "41299220",
+      "41528844",
+      "33508947",
+      "40141276",
+      "41650936",
+      "39256582",
+      "31123324",
+      "37211599",
+      "39302339",
+      "38308274",
+      "39240351",
+      "34898596",
+      "33239788",
+      "41218606",
+      "37066327",
+      "40034789",
+      "29030344",
+      "33775205",
+      "32850739",
+      "37895219",
+      "42794823",
+      "38012720",
+      "42493808",
+      "39266564",
+      "40086448",
+      "42816628",
+      "22627920"
+    ],
+    "review": [
+      "43107022",
+      "35971868",
+      "32637041"
+    ],
+    "pmc": [
+      "13815213"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S2589-0042(26)03632-1",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://yoda.yale.edu/clinical-trial/nct00367237-a-randomized-multicenter-international-open-label-study-of-infliximab-plus-methotrexate-versus-methotrexate-mtx-alone-for-the-treatment-of-mtx-naive-subjects-with-active-psoriatic/",
+        "provider": "The YODA Project",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "A Randomized, Multicenter, International, Open-label Study of Infliximab Plus Methotrexate Versus Methotrexate (MTX) Alone for the Treatment of MTX naïve Subjects With Active Psoriatic Arthritis"
+      }
+    ],
+    "text_mined": []
+  }
+}

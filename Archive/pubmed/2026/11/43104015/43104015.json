@@ -1,0 +1,435 @@
+{
+  "identity": {
+    "pmid": "43104015",
+    "doi": "10.1038/s41556-026-02131-3",
+    "title": "Tissue-wide single-cell CRISPR screening for microproteins unveils hidden layers of ribosomal complexity."
+  },
+  "content": {
+    "abstract": "The dark proteome comprises a rapidly expanding catalogue of microproteins with largely unknown functions. Here we exploit an in vivo single-cell CRISPR screening strategy in the mouse epidermis to systematically investigate their tissue-wide function. We document the global and cell-type-specific roles of microproteins at single-cell transcriptomic resolution and identify a cohort of functional ribosomal protein-like microproteins. We characterize a microprotein on Gm10076, identical to the ribosomal intersubunit bridge protein RPL41, whose perturbation strongly impairs protein synthesis. Cryo-electron microscopy reveals that, unlike canonical RPL41, Gm10076-encoded RPL41 is not incorporated into the intersubunit bridge but localizes to the nucleolus. Comparative translational profiling of Gm10076 and Rpl41 knockouts indicates that Gm10076 loss alters the translational efficiency of ribosome biogenesis factors and disrupts coordination of 40S and 60S maturation programs. Together, our study charts the tissue-wide functional landscape of the dark proteome and implicates transcript context-dependent diversification of identical microproteins in shaping translational landscapes.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Valdivia-Francia, Fabiola",
+        "Rabl, Julius",
+        "Muzumdar, Sukalp",
+        "Khandekar, Ameya",
+        "Pfammatter, Sibylle",
+        "Renz, Peter F",
+        "Spies, Daniel",
+        "Ormiston, Mark",
+        "Hyams, Katie",
+        "Weber, Ramona",
+        "Shi, Chenke",
+        "Ghoshdastider, Umesh",
+        "Lin, Chia-Wei",
+        "Wuthrich, Simone",
+        "Dure, Clara",
+        "Yigit, Merve",
+        "Taborsky, David",
+        "Yamahachi, Homare",
+        "Ellis, Stephanie J",
+        "Sendoel, Ataman"
+      ],
+      "short_names": [
+        "Valdivia-Francia F",
+        "Rabl J",
+        "Muzumdar S",
+        "Khandekar A",
+        "Pfammatter S",
+        "Renz PF",
+        "Spies D",
+        "Ormiston M",
+        "Hyams K",
+        "Weber R",
+        "Shi C",
+        "Ghoshdastider U",
+        "Lin CW",
+        "Wuthrich S",
+        "Dure C",
+        "Yigit M",
+        "Taborsky D",
+        "Yamahachi H",
+        "Ellis SJ",
+        "Sendoel A"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-9338-2225",
+        "ORCID: 0000-0003-0072-0799",
+        "ORCID: 0000-0003-4777-2916",
+        "ORCID: 0000-0003-3341-3453",
+        "ORCID: 0000-0002-0381-9965"
+      ],
+      "affiliations": [
+        "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+        "Life Science Zurich Graduate School, Molecular Life Science Program, University of Zurich, Zurich, Switzerland.",
+        "Cryo-EM Knowledge Hub, ETH Zurich, Zurich, Switzerland.",
+        "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+        "Max Perutz Labs, Vienna BioCenter Campus, Vienna, Austria.",
+        "Center for Molecular Biology, Department of Microbiology, Immunobiology, and Genetics, University of Vienna, Vienna, Austria.",
+        "Vienna BioCenter, University of Vienna and Medical University of Vienna, Vienna, Austria.",
+        "Functional Genomics Center Zurich, ETH, University of Zurich, Zurich, Switzerland.",
+        "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+        "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+        "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+        "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+        "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+        "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+        "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+        "Functional Genomics Center Zurich, ETH, University of Zurich, Zurich, Switzerland.",
+        "Functional Genomics Center Zurich, ETH, University of Zurich, Zurich, Switzerland.",
+        "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+        "Life Science Zurich Graduate School, Molecular Life Science Program, University of Zurich, Zurich, Switzerland.",
+        "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+        "Life Science Zurich Graduate School, Molecular Life Science Program, University of Zurich, Zurich, Switzerland.",
+        "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+        "Life Science Zurich Graduate School, Molecular Life Science Program, University of Zurich, Zurich, Switzerland.",
+        "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+        "Max Perutz Labs, Vienna BioCenter Campus, Vienna, Austria.",
+        "Center for Molecular Biology, Department of Microbiology, Immunobiology, and Genetics, University of Vienna, Vienna, Austria.",
+        "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland. ataman.sendoel@uzh.ch."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Valdivia-Francia, Fabiola",
+        "short_name": "Valdivia-Francia F",
+        "identifiers": [
+          "0000-0002-9338-2225"
+        ],
+        "affiliations": [
+          "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+          "Life Science Zurich Graduate School, Molecular Life Science Program, University of Zurich, Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Rabl, Julius",
+        "short_name": "Rabl J",
+        "identifiers": [],
+        "affiliations": [
+          "Cryo-EM Knowledge Hub, ETH Zurich, Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Muzumdar, Sukalp",
+        "short_name": "Muzumdar S",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Khandekar, Ameya",
+        "short_name": "Khandekar A",
+        "identifiers": [],
+        "affiliations": [
+          "Max Perutz Labs, Vienna BioCenter Campus, Vienna, Austria.",
+          "Center for Molecular Biology, Department of Microbiology, Immunobiology, and Genetics, University of Vienna, Vienna, Austria.",
+          "Vienna BioCenter, University of Vienna and Medical University of Vienna, Vienna, Austria."
+        ]
+      },
+      {
+        "full_name": "Pfammatter, Sibylle",
+        "short_name": "Pfammatter S",
+        "identifiers": [],
+        "affiliations": [
+          "Functional Genomics Center Zurich, ETH, University of Zurich, Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Renz, Peter F",
+        "short_name": "Renz PF",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Spies, Daniel",
+        "short_name": "Spies D",
+        "identifiers": [
+          "0000-0003-0072-0799"
+        ],
+        "affiliations": [
+          "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Ormiston, Mark",
+        "short_name": "Ormiston M",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Hyams, Katie",
+        "short_name": "Hyams K",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Weber, Ramona",
+        "short_name": "Weber R",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Shi, Chenke",
+        "short_name": "Shi C",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Ghoshdastider, Umesh",
+        "short_name": "Ghoshdastider U",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Lin, Chia-Wei",
+        "short_name": "Lin CW",
+        "identifiers": [
+          "0000-0003-4777-2916"
+        ],
+        "affiliations": [
+          "Functional Genomics Center Zurich, ETH, University of Zurich, Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Wüthrich, Simone",
+        "short_name": "Wüthrich S",
+        "identifiers": [],
+        "affiliations": [
+          "Functional Genomics Center Zurich, ETH, University of Zurich, Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Duré, Clara",
+        "short_name": "Duré C",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+          "Life Science Zurich Graduate School, Molecular Life Science Program, University of Zurich, Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Yigit, Merve",
+        "short_name": "Yigit M",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+          "Life Science Zurich Graduate School, Molecular Life Science Program, University of Zurich, Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Taborsky, David",
+        "short_name": "Taborsky D",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland.",
+          "Life Science Zurich Graduate School, Molecular Life Science Program, University of Zurich, Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Yamahachi, Homare",
+        "short_name": "Yamahachi H",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Ellis, Stephanie J",
+        "short_name": "Ellis SJ",
+        "identifiers": [
+          "0000-0003-3341-3453"
+        ],
+        "affiliations": [
+          "Max Perutz Labs, Vienna BioCenter Campus, Vienna, Austria.",
+          "Center for Molecular Biology, Department of Microbiology, Immunobiology, and Genetics, University of Vienna, Vienna, Austria."
+        ]
+      },
+      {
+        "full_name": "Sendoel, Ataman",
+        "short_name": "Sendoel A",
+        "identifiers": [
+          "0000-0002-0381-9965"
+        ],
+        "affiliations": [
+          "Institute for Regenerative Medicine, University of Zurich, Schlieren-Zurich, Switzerland. ataman.sendoel@uzh.ch."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature cell biology"
+    ],
+    "journal_abbrev": [
+      "Nat Cell Biol"
+    ],
+    "pub_date": "2026 Nov 27",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/28 05:38",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43104015",
+      "42173100",
+      "40196549",
+      "42694307",
+      "42613035",
+      "41241895",
+      "32139545",
+      "42475469",
+      "40756675",
+      "42888895",
+      "39497054",
+      "35905735",
+      "41773075",
+      "40083654",
+      "39753408",
+      "39722009",
+      "42576277",
+      "40773238",
+      "42161277",
+      "32138239",
+      "39914663",
+      "37603371",
+      "38065954",
+      "39223429",
+      "35300685",
+      "38737506",
+      "32449352",
+      "39171377",
+      "42127136",
+      "36423630",
+      "35925480",
+      "34603269",
+      "41942871",
+      "22363708",
+      "42120659",
+      "19007789",
+      "36444300",
+      "37247644",
+      "42818555",
+      "40458728",
+      "32408794",
+      "26709046",
+      "41241907",
+      "35060666",
+      "23462953",
+      "40245464",
+      "37932451",
+      "30220558",
+      "27038511",
+      "40185099",
+      "35137207",
+      "25319368",
+      "34827671",
+      "28589727",
+      "29584760",
+      "39978337",
+      "35139378",
+      "35441050",
+      "42061506",
+      "22064470",
+      "41756953",
+      "34381774",
+      "28238762",
+      "30215512",
+      "42156223",
+      "36009873",
+      "37169754",
+      "27251291",
+      "31413149",
+      "35393574",
+      "43022210",
+      "22688513",
+      "41875886",
+      "42247584",
+      "28338802",
+      "37961559",
+      "39481601",
+      "42771507",
+      "19287375",
+      "41545854",
+      "41465308",
+      "39840464",
+      "40124493",
+      "42863563",
+      "37213226",
+      "39814675",
+      "28099941",
+      "27875256",
+      "19373251",
+      "35227063",
+      "34200446",
+      "34508074",
+      "25122893",
+      "23778934",
+      "26801560",
+      "36951107",
+      "32694206",
+      "17569673",
+      "40245354",
+      "40272563"
+    ],
+    "review": [
+      "43104015",
+      "42694307",
+      "41241895",
+      "42888895",
+      "39753408",
+      "42576277",
+      "37603371",
+      "39223429",
+      "35300685",
+      "42127136",
+      "36444300",
+      "35060666",
+      "40245464",
+      "22064470",
+      "43022210",
+      "42247584",
+      "41465308",
+      "37213226",
+      "27875256",
+      "19373251"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41556-026-02131-3",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "identity": {
+    "pmid": "43074646",
+    "doi": "10.1021/acs.analchem.6c06057",
+    "title": "Blocker-Strand Continuity Regulates CRISPR/Cas12a Activity for Dual-Enzyme-Responsive Fluorescence Sensing."
+  },
+  "content": {
+    "abstract": "CRISPR/Cas12a is widely used for nucleic acid analysis because it is programmable and provides trans-cleavage-based signal amplification. However, precise control of Cas12a activity remains important for reliable sensing. Here, we examined how blocker continuity affects Cas12a regulation by comparing continuous and split blockers with the same total number of complementary bases. A continuous ssDNA blocker spanning both the spacer and repeat-derived handle regions stabilized the caged crRNA state more effectively. The split design was less inhibitory, consistent with the heterogeneous complexes and reduced stability predicted by thermodynamic calculations. We introduced uracil sites into the continuous blocker so that sequential processing by two base excision repair (BER) enzymes could disrupt its continuity. This design yielded a dual-enzyme-responsive platform, termed DualEnz-Cas12a. Sequential processing by UDG and APE1 restored Cas12a activity and enabled sensitive detection of either enzyme when the other was supplied in excess. The platform was also applied to proof-of-concept inhibitor testing and analysis of coupled UDG/APE1 activity in cell lysates. These results identify blocker continuity as a useful design parameter for low-leakage, input-responsive Cas12a biosensors. They also provide a general strategy for controlling CRISPR-based diagnostic systems.",
+    "keywords": [
+      "CRISPR/Cas12a",
+      "base excision repair",
+      "crRNA caging",
+      "ssDNA blocker"
+    ],
+    "mesh_terms": [
+      "*DNA, Single-Stranded/metabolism/chemistry",
+      "*CRISPR-Cas Systems",
+      "*CRISPR-Associated Proteins/metabolism",
+      "*Endodeoxyribonucleases/metabolism",
+      "*DNA-(Apurinic or Apyrimidinic Site) Lyase/metabolism",
+      "Uracil-DNA Glycosidase/metabolism",
+      "Excision Repair",
+      "*Biosensing Techniques/methods",
+      "Fluorescence",
+      "*Bacterial Proteins/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Sun, Yi",
+        "Li, Jiaqi",
+        "Yang, Sisi",
+        "Sun, Hao",
+        "Du, Yan"
+      ],
+      "short_names": [
+        "Sun Y",
+        "Li J",
+        "Yang S",
+        "Sun H",
+        "Du Y"
+      ],
+      "auids": [
+        "ORCID: 0009-0001-4399-4231",
+        "ORCID: 0009-0006-1953-1073",
+        "ORCID: 0000-0003-3197-7204"
+      ],
+      "affiliations": [
+        "Key Laboratory of Electroanalytical Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun130022, China.",
+        "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei230026, China.",
+        "Key Laboratory of Electroanalytical Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun130022, China.",
+        "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei230026, China.",
+        "Key Laboratory of Electroanalytical Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun130022, China.",
+        "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei230026, China.",
+        "Key Laboratory of Electroanalytical Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun130022, China.",
+        "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei230026, China.",
+        "Key Laboratory of Electroanalytical Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun130022, China.",
+        "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei230026, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Sun, Yi",
+        "short_name": "Sun Y",
+        "identifiers": [
+          "0009-0001-4399-4231"
+        ],
+        "affiliations": [
+          "Key Laboratory of Electroanalytical Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun130022, China.",
+          "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei230026, China."
+        ]
+      },
+      {
+        "full_name": "Li, Jiaqi",
+        "short_name": "Li J",
+        "identifiers": [
+          "0009-0006-1953-1073"
+        ],
+        "affiliations": [
+          "Key Laboratory of Electroanalytical Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun130022, China.",
+          "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei230026, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Sisi",
+        "short_name": "Yang S",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Electroanalytical Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun130022, China.",
+          "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei230026, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Hao",
+        "short_name": "Sun H",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Electroanalytical Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun130022, China.",
+          "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei230026, China."
+        ]
+      },
+      {
+        "full_name": "Du, Yan",
+        "short_name": "Du Y",
+        "identifiers": [
+          "0000-0003-3197-7204"
+        ],
+        "affiliations": [
+          "Key Laboratory of Electroanalytical Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun130022, China.",
+          "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei230026, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Analytical chemistry"
+    ],
+    "journal_abbrev": [
+      "Anal Chem"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 05:34",
+    "fetched_at": "2026-11-30 22:46:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43074646",
+      "41793179",
+      "40751732",
+      "43072947",
+      "40059750",
+      "40015794",
+      "39467442",
+      "38876521",
+      "41628563",
+      "41671237",
+      "38987221",
+      "40157150",
+      "37531567",
+      "39954412",
+      "42753299",
+      "40527291",
+      "37220689",
+      "34928030",
+      "40261268",
+      "40815833",
+      "38372397",
+      "41330674",
+      "38772660",
+      "41505087",
+      "40610153",
+      "39197313",
+      "39676682",
+      "42138212",
+      "41352908",
+      "36806764",
+      "40187291",
+      "40183844",
+      "40886669",
+      "39788669",
+      "41614690",
+      "39637570",
+      "39588774",
+      "39643309",
+      "42441514",
+      "40469012",
+      "43074628",
+      "41261856",
+      "40749399",
+      "42720009",
+      "42080258",
+      "38866727",
+      "42217942",
+      "42858626",
+      "40544550",
+      "34011151",
+      "34542728",
+      "39516870",
+      "37120835",
+      "33069955",
+      "41261109",
+      "41555514",
+      "42659818",
+      "42546382",
+      "40262340",
+      "40745870",
+      "31403279",
+      "42503780",
+      "40441113",
+      "42808823",
+      "40135711",
+      "39693940",
+      "43046380",
+      "42424186",
+      "41474879",
+      "41257956",
+      "40334424",
+      "38217497",
+      "42144912",
+      "42543449",
+      "41073014",
+      "42674033",
+      "39982896",
+      "42485704",
+      "41603277",
+      "39718242",
+      "42648078",
+      "41576437",
+      "39620398",
+      "40203601",
+      "38849560",
+      "40263707",
+      "39392054",
+      "41022494",
+      "40020637",
+      "36214815",
+      "32999292",
+      "42399613",
+      "39283984",
+      "40412199",
+      "39542433",
+      "42391661",
+      "39254031",
+      "41039127",
+      "42489285",
+      "38477377"
+    ],
+    "review": [
+      "43074646",
+      "42144912"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-APEX1-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-23",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/ancham/article-lookup/doi/10.1021/acs.analchem.6c06057",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

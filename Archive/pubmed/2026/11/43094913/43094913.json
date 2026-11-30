@@ -1,0 +1,293 @@
+{
+  "identity": {
+    "pmid": "43094913",
+    "doi": "10.3389/fimmu.2026.1967212",
+    "title": "Integrated functional genomics and tissue-resolved transcriptomics identify PARD6B as a context-dependent proliferative dependency in high-grade serous ovarian cancer."
+  },
+  "content": {
+    "abstract": "INTRODUCTION: High-grade serous ovarian cancer (HGSOC) is characterized by profound genomic instability and tissue-level heterogeneity, complicating the translation of cell-line dependencies into patient-relevant vulnerabilities. METHODS: This study developed a function-first, tissue-resolved framework integrating DepMap CRISPR screening, four independent HGSOC single-cell RNA sequencing cohorts, paired malignant-microenvironment analyses within the same physical samples, spatial transcriptomics, normal fallopian-tube single-cell references, and experimental perturbation. RESULTS: Among 18,513 genes evaluable across 11 HGSOC models, 1,762 met prespecified recurrence criteria, and 58 remained after exclusion of common-essential and broadly dependent genes. par-6 family cell polarity regulator beta (PARD6B) was dependent in eight of 11 models, with a stable dependency phenotype across DepMap releases. Across 29 patients from four independent single-cell cohorts, PARD6B was recurrently detected in malignant cells. Within matched tissue samples, PARD6B was strongly enriched in malignant cells relative to fibroblast, endothelial, and immune compartments, whereas enrichment relative to mesothelial-like cells was modest and did not reach multiplicity-adjusted significance. Patient-level tissue analyses further supported malignant-compartment enrichment. Importantly, PARD6B remained readily detectable in normal fallopian-tube secretory and ciliated epithelium, indicating that its functional selectivity cannot be inferred from tumor-versus-normal expression alone. In KURAMOCHI and OVCAR-8 cells, two independent PARD6B-directed shRNAs suppressed short-term growth and clonogenic capacity, increased G1 representation and reduced S-phase entry, and produced a progressive competitive-fitness disadvantage, with stronger effects in KURAMOCHI cells. CONCLUSIONS: Together, these findings identify PARD6B as a recurrent, context-dependent proliferative dependency in HGSOC and establish a function-first, tissue-resolved framework for distinguishing tumor-cell vulnerabilities from expression patterns across the tumor microenvironment and normal epithelium. Further studies are warranted to define the molecular determinants of PARD6B dependence and its therapeutic index.",
+    "keywords": [
+      "PARD6B",
+      "functional genomics",
+      "high-grade serous ovarian cancer",
+      "single-cell transcriptomics",
+      "tumor microenvironment"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "Female",
+      "*Ovarian Neoplasms/genetics/pathology/metabolism",
+      "Cell Proliferation/genetics",
+      "Gene Expression Regulation, Neoplastic",
+      "Genomics/methods",
+      "*Cystadenocarcinoma, Serous/genetics/pathology",
+      "Neoplasm Grading",
+      "Tumor Microenvironment/genetics",
+      "Cell Line, Tumor",
+      "*Transcriptome",
+      "Single-Cell Gene Expression Analysis",
+      "Gene Expression Profiling",
+      "Single-Cell Analysis"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Gao, Chen",
+        "Li, Hui",
+        "Zhang, Li",
+        "Yang, Tailai",
+        "Li, Jinluan",
+        "Zeng, Xiaomei",
+        "Chen, Jinguo"
+      ],
+      "short_names": [
+        "Gao C",
+        "Li H",
+        "Zhang L",
+        "Yang T",
+        "Li J",
+        "Zeng X",
+        "Chen J"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Obstetrics and Gynecology, Ningde Clinical Medical College of Fujian Medical University, Ningde Municipal Hospital, Ningde, Fujian, China.",
+        "Department of Obstetrics and Gynecology, Ningde Municipal Hospital. Ningde, Fujian, China.",
+        "Department of Radiation Oncology, Clinical Oncology School of Fujian Medical University, Fujian Cancer Hospital. Fuzhou, Fujian, China.",
+        "Department of Obstetrics and Gynecology, Ningde Municipal Hospital. Ningde, Fujian, China.",
+        "Department of Obstetrics and Gynecology, Ningde Municipal Hospital. Ningde, Fujian, China.",
+        "Department of Radiation Oncology, Clinical Oncology School of Fujian Medical University, Fujian Cancer Hospital. Fuzhou, Fujian, China.",
+        "Department of Obstetrics and Gynecology, Ningde Clinical Medical College of Fujian Medical University, Ningde Municipal Hospital, Ningde, Fujian, China.",
+        "Department of Obstetrics and Gynecology, Ningde Municipal Hospital. Ningde, Fujian, China.",
+        "Department of Obstetrics and Gynecology, Ningde Clinical Medical College of Fujian Medical University, Ningde Municipal Hospital, Ningde, Fujian, China.",
+        "Department of Obstetrics and Gynecology, Ningde Maternity and Child Health Hospital. Ningde, Fujian, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Gao, Chen",
+        "short_name": "Gao C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Obstetrics and Gynecology, Ningde Clinical Medical College of Fujian Medical University, Ningde Municipal Hospital, Ningde, Fujian, China.",
+          "Department of Obstetrics and Gynecology, Ningde Municipal Hospital. Ningde, Fujian, China."
+        ]
+      },
+      {
+        "full_name": "Li, Hui",
+        "short_name": "Li H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Radiation Oncology, Clinical Oncology School of Fujian Medical University, Fujian Cancer Hospital. Fuzhou, Fujian, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Li",
+        "short_name": "Zhang L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Obstetrics and Gynecology, Ningde Municipal Hospital. Ningde, Fujian, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Tailai",
+        "short_name": "Yang T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Obstetrics and Gynecology, Ningde Municipal Hospital. Ningde, Fujian, China."
+        ]
+      },
+      {
+        "full_name": "Li, Jinluan",
+        "short_name": "Li J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Radiation Oncology, Clinical Oncology School of Fujian Medical University, Fujian Cancer Hospital. Fuzhou, Fujian, China."
+        ]
+      },
+      {
+        "full_name": "Zeng, Xiaomei",
+        "short_name": "Zeng X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Obstetrics and Gynecology, Ningde Clinical Medical College of Fujian Medical University, Ningde Municipal Hospital, Ningde, Fujian, China.",
+          "Department of Obstetrics and Gynecology, Ningde Municipal Hospital. Ningde, Fujian, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Jinguo",
+        "short_name": "Chen J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Obstetrics and Gynecology, Ningde Clinical Medical College of Fujian Medical University, Ningde Municipal Hospital, Ningde, Fujian, China.",
+          "Department of Obstetrics and Gynecology, Ningde Maternity and Child Health Hospital. Ningde, Fujian, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in immunology"
+    ],
+    "journal_abbrev": [
+      "Front Immunol"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:32",
+    "fetched_at": "2026-11-30 22:44:47"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43094913",
+      "41520487",
+      "39896800",
+      "39669575",
+      "41735641",
+      "42500684",
+      "42911976",
+      "42624178",
+      "39876019",
+      "38975339",
+      "31878941",
+      "39627836",
+      "39496775",
+      "29060967",
+      "34965383",
+      "42426841",
+      "39155781",
+      "42608147",
+      "28972047",
+      "42058211",
+      "40355485",
+      "28623900",
+      "41596598",
+      "35675036",
+      "42202064",
+      "41953398",
+      "41214543",
+      "40036264",
+      "32362568",
+      "32747365",
+      "41099994",
+      "41155518",
+      "41716413",
+      "42050900",
+      "34238352",
+      "42510824",
+      "32544083",
+      "43094616",
+      "33121525",
+      "42614523",
+      "39594652",
+      "33290867",
+      "42546410",
+      "25273528",
+      "28482906",
+      "32180586",
+      "30018258",
+      "38714753",
+      "40359002",
+      "33109540",
+      "31767542",
+      "41710887",
+      "41500423",
+      "33731859",
+      "34736492",
+      "24368280",
+      "40859223",
+      "27940126",
+      "42385356",
+      "42176362",
+      "40456794",
+      "42972597",
+      "39704522",
+      "24045973",
+      "33811746",
+      "42001613",
+      "38864487",
+      "42420916",
+      "39276277",
+      "31935430",
+      "42890305",
+      "22321344",
+      "41498033",
+      "41813751",
+      "41462255",
+      "38714290",
+      "42707325",
+      "41567189",
+      "38140698",
+      "42277915",
+      "42625209",
+      "42883944",
+      "41290867",
+      "42928163",
+      "42511606",
+      "31775874",
+      "39181218",
+      "42136962",
+      "39378751",
+      "41655669",
+      "42475469",
+      "28965696",
+      "25608477",
+      "41214061",
+      "42332790",
+      "40663509",
+      "41588542",
+      "33221455",
+      "43076194",
+      "41394809"
+    ],
+    "review": [
+      "43094913"
+    ],
+    "pmc": [
+      "13796403"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/ovariancancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Ovarian Cancer"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43094913/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1496",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.3389/fimmu.2026.1967212",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

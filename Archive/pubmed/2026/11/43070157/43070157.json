@@ -1,0 +1,437 @@
+{
+  "identity": {
+    "pmid": "43070157",
+    "doi": "10.1093/nar/gkag1237",
+    "title": "AAV-mediated XIST deletion in female human hepatocytes with skewed X-inactivation induces limited reactivation of the X-linked OTC gene in vivo."
+  },
+  "content": {
+    "abstract": "Reactivation of silenced wild-type alleles on the inactive X chromosome (Xi) offers a promising therapeutic avenue for X-linked disorders affecting females. The long non-coding RNA XIST is central to Xi silencing, yet its complete loss risks chromosome-wide dosage imbalance. To explore reactivation in a translational context, we employed chimeric mouse-human FRG livers repopulated with primary hepatocytes from a female patient with ornithine transcarbamylase (OTC) deficiency exhibiting highly skewed X-inactivation. Adeno-associated virus (AAV)-mediated CRISPR-Cas9 delivery was used to disrupt XIST in vivo to assess effects on chromatin landscape and OTC expression. Despite differential XIST promoter methylation, the Xi remained accessible to CRISPR-Cas9, with editing frequencies comparable to those of the active X chromosome. XIST deletion induced limited reactivation of the wild-type OTC allele and was accompanied by broader epigenetic effects. CUT&RUN profiling distinguished effects of vector delivery and XIST deletion, including global H3K4me3 reduction after AAV transduction, X chromosome-restricted H3K27me3 reduction after XIST deletion, and broader H3K27ac reduction in edited hepatocytes. These findings demonstrate the feasibility of manipulating the human Xi in vivo while revealing distinct Xi-specific and broader chromatin effects. Together, they highlight the need for precise, locus-specific strategies to achieve therapeutic gene reactivation while preserving chromosome-wide epigenetic regulation.",
+    "keywords": [],
+    "mesh_terms": [
+      "Humans",
+      "Female",
+      "*X Chromosome Inactivation/genetics",
+      "*Hepatocytes/metabolism",
+      "*RNA, Long Noncoding/genetics",
+      "Dependovirus/genetics",
+      "Animals",
+      "*Ornithine Carbamoyltransferase/genetics/metabolism",
+      "*Ornithine Carbamoyltransferase Deficiency Disease/genetics/therapy",
+      "Mice",
+      "*Genes, X-Linked",
+      "CRISPR-Cas Systems",
+      "Chromosomes, Human, X/genetics",
+      "Gene Deletion",
+      "DNA Methylation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Mandwie, Mawj",
+        "Cunningham, Sharon C",
+        "Zhu, Erhua",
+        "Giles, Katherine A",
+        "Ginn, Samantha L",
+        "van Dijk, Eva B",
+        "Scott, Suzanne",
+        "Klein, Anne H",
+        "Sugden, Maya",
+        "Wilson, Laurence O W",
+        "Siew, Susan M",
+        "Logan, Grant J",
+        "Kerr, James",
+        "Aryamanesh, Nader",
+        "Taberlay, Phillippa C",
+        "Cesare, Anthony J",
+        "Lister, Ryan",
+        "Alexander, Ian E"
+      ],
+      "short_names": [
+        "Mandwie M",
+        "Cunningham SC",
+        "Zhu E",
+        "Giles KA",
+        "Ginn SL",
+        "van Dijk EB",
+        "Scott S",
+        "Klein AH",
+        "Sugden M",
+        "Wilson LOW",
+        "Siew SM",
+        "Logan GJ",
+        "Kerr J",
+        "Aryamanesh N",
+        "Taberlay PC",
+        "Cesare AJ",
+        "Lister R",
+        "Alexander IE"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-4165-4276",
+        "ORCID: 0000-0001-5909-5452",
+        "ORCID: 0000-0002-0876-6292",
+        "ORCID: 0009-0000-7241-2280",
+        "ORCID: 0000-0002-5830-8943",
+        "ORCID: 0000-0001-5688-5758",
+        "ORCID: 0000-0002-8987-119X",
+        "ORCID: 0000-0002-0864-1254",
+        "ORCID: 0000-0001-6637-7239"
+      ],
+      "affiliations": [
+        "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia.",
+        "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia.",
+        "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia.",
+        "Genome Integrity Unit, Children's Medical Research Institute, University of Sydney, Westmead, NSW 2145, Australia.",
+        "Menzies Institute for Medical Research, University of Tasmania, Hobart, TAS 7000, Australia.",
+        "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia.",
+        "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia.",
+        "Translational Vectorology Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia.",
+        "CSIRO Agricultural and Environmental Biosecurity, Herston, Queensland 4006,Australia.",
+        "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia.",
+        "CSIRO Agricultural and Environmental Biosecurity, Herston, Queensland 4006,Australia.",
+        "Department of Applied BioSciences, Faculty of Science and Engineering, Macquarie University, Macquarie Park, NSW 2113, Australia.",
+        "Discipline of Child and Adolescent Health, Faculty of Medicine and Health, The University of Sydney, Westmead, NSW 2145, Australia.",
+        "Department of Gastroenterology, James Fairfax Institute of Paediatric Nutrition, Sydney Children's Hospitals Network, Westmead 2145, Australia.",
+        "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia.",
+        "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia.",
+        "Bioinformatic Group, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney, Westmead, NSW 2145, Australia.",
+        "Menzies Institute for Medical Research, University of Tasmania, Hobart, TAS 7000, Australia.",
+        "Genome Integrity Unit, Children's Medical Research Institute, University of Sydney, Westmead, NSW 2145, Australia.",
+        "Australian Research Council Centres of Excellence in Plant Energy Biology and Plants for Space, School of Molecular Sciences, The University of Western Australia, Crawley WA 6009, Australia.",
+        "Harry Perkins Institute of Medical Research, Nedlands, WA 6009,Australia.",
+        "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia.",
+        "Discipline of Child and Adolescent Health, Faculty of Medicine and Health, The University of Sydney, Westmead, NSW 2145, Australia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Mandwie, Mawj",
+        "short_name": "Mandwie M",
+        "identifiers": [
+          "0000-0002-4165-4276"
+        ],
+        "affiliations": [
+          "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia."
+        ]
+      },
+      {
+        "full_name": "Cunningham, Sharon C",
+        "short_name": "Cunningham SC",
+        "identifiers": [],
+        "affiliations": [
+          "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia."
+        ]
+      },
+      {
+        "full_name": "Zhu, Erhua",
+        "short_name": "Zhu E",
+        "identifiers": [],
+        "affiliations": [
+          "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia."
+        ]
+      },
+      {
+        "full_name": "Giles, Katherine A",
+        "short_name": "Giles KA",
+        "identifiers": [
+          "0000-0001-5909-5452"
+        ],
+        "affiliations": [
+          "Genome Integrity Unit, Children's Medical Research Institute, University of Sydney, Westmead, NSW 2145, Australia.",
+          "Menzies Institute for Medical Research, University of Tasmania, Hobart, TAS 7000, Australia."
+        ]
+      },
+      {
+        "full_name": "Ginn, Samantha L",
+        "short_name": "Ginn SL",
+        "identifiers": [
+          "0000-0002-0876-6292"
+        ],
+        "affiliations": [
+          "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia."
+        ]
+      },
+      {
+        "full_name": "van Dijk, Eva B",
+        "short_name": "van Dijk EB",
+        "identifiers": [
+          "0009-0000-7241-2280"
+        ],
+        "affiliations": [
+          "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia."
+        ]
+      },
+      {
+        "full_name": "Scott, Suzanne",
+        "short_name": "Scott S",
+        "identifiers": [
+          "0000-0002-5830-8943"
+        ],
+        "affiliations": [
+          "Translational Vectorology Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia."
+        ]
+      },
+      {
+        "full_name": "Klein, Anne H",
+        "short_name": "Klein AH",
+        "identifiers": [],
+        "affiliations": [
+          "CSIRO Agricultural and Environmental Biosecurity, Herston, Queensland 4006,Australia."
+        ]
+      },
+      {
+        "full_name": "Sugden, Maya",
+        "short_name": "Sugden M",
+        "identifiers": [],
+        "affiliations": [
+          "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia."
+        ]
+      },
+      {
+        "full_name": "Wilson, Laurence O W",
+        "short_name": "Wilson LOW",
+        "identifiers": [
+          "0000-0001-5688-5758"
+        ],
+        "affiliations": [
+          "CSIRO Agricultural and Environmental Biosecurity, Herston, Queensland 4006,Australia.",
+          "Department of Applied BioSciences, Faculty of Science and Engineering, Macquarie University, Macquarie Park, NSW 2113, Australia."
+        ]
+      },
+      {
+        "full_name": "Siew, Susan M",
+        "short_name": "Siew SM",
+        "identifiers": [
+          "0000-0002-8987-119X"
+        ],
+        "affiliations": [
+          "Discipline of Child and Adolescent Health, Faculty of Medicine and Health, The University of Sydney, Westmead, NSW 2145, Australia.",
+          "Department of Gastroenterology, James Fairfax Institute of Paediatric Nutrition, Sydney Children's Hospitals Network, Westmead 2145, Australia."
+        ]
+      },
+      {
+        "full_name": "Logan, Grant J",
+        "short_name": "Logan GJ",
+        "identifiers": [],
+        "affiliations": [
+          "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia."
+        ]
+      },
+      {
+        "full_name": "Kerr, James",
+        "short_name": "Kerr J",
+        "identifiers": [],
+        "affiliations": [
+          "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia."
+        ]
+      },
+      {
+        "full_name": "Aryamanesh, Nader",
+        "short_name": "Aryamanesh N",
+        "identifiers": [],
+        "affiliations": [
+          "Bioinformatic Group, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney, Westmead, NSW 2145, Australia."
+        ]
+      },
+      {
+        "full_name": "Taberlay, Phillippa C",
+        "short_name": "Taberlay PC",
+        "identifiers": [],
+        "affiliations": [
+          "Menzies Institute for Medical Research, University of Tasmania, Hobart, TAS 7000, Australia."
+        ]
+      },
+      {
+        "full_name": "Cesare, Anthony J",
+        "short_name": "Cesare AJ",
+        "identifiers": [
+          "0000-0002-0864-1254"
+        ],
+        "affiliations": [
+          "Genome Integrity Unit, Children's Medical Research Institute, University of Sydney, Westmead, NSW 2145, Australia."
+        ]
+      },
+      {
+        "full_name": "Lister, Ryan",
+        "short_name": "Lister R",
+        "identifiers": [
+          "0000-0001-6637-7239"
+        ],
+        "affiliations": [
+          "Australian Research Council Centres of Excellence in Plant Energy Biology and Plants for Space, School of Molecular Sciences, The University of Western Australia, Crawley WA 6009, Australia.",
+          "Harry Perkins Institute of Medical Research, Nedlands, WA 6009,Australia."
+        ]
+      },
+      {
+        "full_name": "Alexander, Ian E",
+        "short_name": "Alexander IE",
+        "identifiers": [],
+        "affiliations": [
+          "Gene Therapy Research Unit, Children's Medical Research Institute, Faculty of Medicine and Health, The University of Sydney and Sydney Children's Hospitals Network, Westmead, NSW 2145, Australia.",
+          "Discipline of Child and Adolescent Health, Faculty of Medicine and Health, The University of Sydney, Westmead, NSW 2145, Australia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nucleic acids research"
+    ],
+    "journal_abbrev": [
+      "Nucleic Acids Res"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 05:33",
+    "fetched_at": "2026-11-30 22:46:43"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43070157",
+      "37350098",
+      "39754175",
+      "39639337",
+      "42427028",
+      "42368022",
+      "25428210",
+      "32095520",
+      "34103397",
+      "27437574",
+      "29623395",
+      "32039406",
+      "28118853",
+      "26786668",
+      "28991910",
+      "33745031",
+      "19581487",
+      "32628254",
+      "42928245",
+      "30783652",
+      "20520737",
+      "41128597",
+      "28947657",
+      "30170615",
+      "23166390",
+      "35717799",
+      "32379046",
+      "26511926",
+      "21541345",
+      "39375734",
+      "29237010",
+      "27507283",
+      "40185090",
+      "25887447",
+      "26739568",
+      "35145162",
+      "25000994",
+      "21852535",
+      "26829317",
+      "40682144",
+      "26786180",
+      "16682630",
+      "38834912",
+      "28143937",
+      "24108150",
+      "28236732",
+      "28401797",
+      "28686623",
+      "39838109",
+      "17570074",
+      "30671059",
+      "19783189",
+      "38654121",
+      "42880244",
+      "21389056",
+      "27989770",
+      "32036747",
+      "20150277",
+      "25489864",
+      "31175153",
+      "33484963",
+      "19571810",
+      "28947736",
+      "41398052",
+      "40999523",
+      "28368037",
+      "36590687",
+      "25653311",
+      "28947658",
+      "25200388",
+      "34853312",
+      "33360102",
+      "24162848",
+      "34131144",
+      "27001848",
+      "30539545",
+      "32041873",
+      "33859315",
+      "33228018",
+      "26260844",
+      "38181737",
+      "26477563",
+      "17537922",
+      "28320934",
+      "28283349",
+      "27716834",
+      "30017906",
+      "26429547",
+      "17848991",
+      "38822397",
+      "40981384",
+      "26244333",
+      "42039161",
+      "15781624",
+      "31180354",
+      "28663000",
+      "21386824",
+      "8769643",
+      "39365876",
+      "27115694"
+    ],
+    "review": [
+      "43070157",
+      "39639337",
+      "28947657",
+      "23166390",
+      "35717799",
+      "39375734",
+      "25000994",
+      "28236732",
+      "33360102",
+      "26260844",
+      "30017906"
+    ],
+    "pmc": [
+      "13791046"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43070157/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkag1237",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

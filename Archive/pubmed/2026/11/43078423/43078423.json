@@ -1,0 +1,269 @@
+{
+  "identity": {
+    "pmid": "43078423",
+    "doi": "10.1016/j.ymben.2026.102596",
+    "title": "RECODE-guided chromosomal engineering redirects triterpenoid biosynthesis and enhances multi-stress tolerance in yeast."
+  },
+  "content": {
+    "abstract": "Metabolic engineering of yeast cell factories requires precise nucleotide substitutions to optimize enzymes, fine-tune regulators, and elucidate genotype-phenotype relationships. However, CRISPR-Cas9-assisted homology-directed repair in Saccharomyces cerevisiae suffers from low efficiency when editing sites are distant from the cleavage site, limiting the construction of chromosomal variants. To overcome this barrier, we developed RECODE (Recoded Chromosome-oriented Directed Editing), a CRISPR-assisted donor-design strategy that extends synonymous recoding across the interval between an available Cas9 cleavage site and the intended mutation to improve distal allele incorporation. RECODE introduced precise substitutions up to 70 bp from the Cas9 cleavage site. In the two-round workflow, temporary synonymous recoding was restored to the native sequence either after installation of the intended mutation or concomitantly with its introduction, yielding final chromosomal alleles containing only the intended mutations. Integrating a helper plasmid for rapid CRISPR-plasmid curing shortened the two-round editing workflow from 13 to 8 days. We applied RECODE to achieve de novo biosynthesis of uvaol, a high-value triterpenoid. Through redesign of the chromosomally encoded plant cytochrome P450 Ej8656, RECODE generated the V114N/E123S double variant. This precision engineering reconfigured the enzyme's product specificity, redirecting triterpenoid biosynthesis toward uvaol production with 90.4% selectivity and a titer of 71.16 mg/L. Moreover, RECODE enabled functional diversification of the transcriptional regulator Med15 and identified a robust variant with enhanced tolerance to osmotic, oxidative, and acetic acid stresses. Together, these results establish RECODE as an efficient, donor-optimized, and footprint-free chromosomal engineering platform for metabolic pathway engineering and rapid optimization of yeast cell factories.",
+    "keywords": [
+      "Donor-optimized chromosomal engineering",
+      "Saccharomyces cerevisiae",
+      "Transcriptional regulator engineering",
+      "Uvaol biosynthesis",
+      "Yeast cell factory"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Shuai",
+        "Jiang, Yaozhu",
+        "Meng, Dong",
+        "Na, Xuemei",
+        "Feng, Meilin",
+        "Li, Jialong",
+        "Wang, Ying",
+        "Li, Chun"
+      ],
+      "short_names": [
+        "Wang S",
+        "Jiang Y",
+        "Meng D",
+        "Na X",
+        "Feng M",
+        "Li J",
+        "Wang Y",
+        "Li C"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China.",
+        "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China.",
+        "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China.",
+        "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China.",
+        "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China.",
+        "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China.",
+        "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China. Electronic address: wy2015@bit.edu.cn.",
+        "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China; Key Laboratory for Industrial Biocatalysis, Ministry of Education, and Center for Synthetic and Systems Biology, Department of Chemical Engineering, Tsinghua University, Beijing, 100084, China; Center for Synthetic and Systems Biology, Tsinghua University, Beijing, 100084, China; Beijing Key Laboratory of Recombinant Protein Synthetic Biomanufacturing, Beijing, China; State Key Laboratory of Green Biomanufacturing, Beijing, China. Electronic address: lichun@tsinghua.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Shuai",
+        "short_name": "Wang S",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Yaozhu",
+        "short_name": "Jiang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China."
+        ]
+      },
+      {
+        "full_name": "Meng, Dong",
+        "short_name": "Meng D",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China."
+        ]
+      },
+      {
+        "full_name": "Na, Xuemei",
+        "short_name": "Na X",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China."
+        ]
+      },
+      {
+        "full_name": "Feng, Meilin",
+        "short_name": "Feng M",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China."
+        ]
+      },
+      {
+        "full_name": "Li, Jialong",
+        "short_name": "Li J",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Ying",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China. Electronic address: wy2015@bit.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Li, Chun",
+        "short_name": "Li C",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Medical Molecule Science and Pharmaceutical Engineering, Ministry of Industry and Information Technology, Institute of Biochemical Engineering, School of Chemistry and Chemical Engineering, Beijing Institute of Technology, Beijing, 100081, China; Key Laboratory for Industrial Biocatalysis, Ministry of Education, and Center for Synthetic and Systems Biology, Department of Chemical Engineering, Tsinghua University, Beijing, 100084, China; Center for Synthetic and Systems Biology, Tsinghua University, Beijing, 100084, China; Beijing Key Laboratory of Recombinant Protein Synthetic Biomanufacturing, Beijing, China; State Key Laboratory of Green Biomanufacturing, Beijing, China. Electronic address: lichun@tsinghua.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Metabolic engineering"
+    ],
+    "journal_abbrev": [
+      "Metab Eng"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 02:24",
+    "fetched_at": "2026-11-30 22:46:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43078423",
+      "29685154",
+      "41288355",
+      "27138038",
+      "30453976",
+      "32006629",
+      "27120160",
+      "43044767",
+      "35766512",
+      "26199327",
+      "36602175",
+      "37323580",
+      "31168321",
+      "29729128",
+      "34421973",
+      "30704485",
+      "37833755",
+      "29594254",
+      "42052944",
+      "42037576",
+      "42152995",
+      "42162937",
+      "37584634",
+      "31243078",
+      "41398744",
+      "28179021",
+      "30894433",
+      "30173764",
+      "26546089",
+      "31699116",
+      "30998096",
+      "27250940",
+      "33330425",
+      "38902758",
+      "38748665",
+      "25638686",
+      "28124028",
+      "36061436",
+      "39407321",
+      "40081781",
+      "29278415",
+      "27693320",
+      "43089982",
+      "42595042",
+      "42032156",
+      "30478227",
+      "41639015",
+      "39734219",
+      "29019352",
+      "30255296",
+      "41231539",
+      "35369708",
+      "42730264",
+      "32841560",
+      "32043190",
+      "33195154",
+      "33802586",
+      "28586408",
+      "34888299",
+      "31338122",
+      "30755408",
+      "39475179",
+      "36640150",
+      "33102463",
+      "41742232",
+      "42090820",
+      "42343812",
+      "38326929",
+      "41995320",
+      "42019696",
+      "41982658",
+      "42464282",
+      "39988790",
+      "24478335",
+      "41672315",
+      "42669729",
+      "38387678",
+      "35950852",
+      "31523744",
+      "42818104",
+      "29460422",
+      "42403176",
+      "40379239",
+      "34523974",
+      "41812804",
+      "30217854",
+      "39154293",
+      "41838269",
+      "34667183",
+      "28522803",
+      "25139909",
+      "28928041",
+      "42006856",
+      "31444197",
+      "42980409",
+      "29114020",
+      "27134651",
+      "33520963",
+      "31585858",
+      "35174424"
+    ],
+    "review": [
+      "43078423",
+      "34421973",
+      "33330425",
+      "40081781",
+      "30255296",
+      "41231539",
+      "33195154",
+      "28586408",
+      "38326929",
+      "42403176"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S1096-7176(26)00191-6",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "identity": {
+    "pmid": "43070159",
+    "doi": "10.1093/nar/gkag1258",
+    "title": "Rapid degradation of six class I HDAC complexes reveals a mixture of unique, cooperative, and antagonistic roles."
+  },
+  "content": {
+    "abstract": "The class I histone deacetylases (HDACs) 1, 2, and 3 form seven families of distinct large multiprotein complexes that regulate gene expression via deacetylation of lysines in histone tails. The degree of redundancy and functional overlap between complexes and their acute gene targets remain unknown. We used CRISPR/Cas9 to create six cell lines in which individual HDAC complexes were tagged with FKBP12F36V enabling rapid (<1 h), PROTAC-mediated, degradation. RNA sequencing at 6 h reveals that together, the four major complexes (CoREST, NuRD, NCoR/SMRT, and SIN3A) perturbed >50% of expressed genes. More than 60% of these are regulated by a single complex. ChIP-sequencing revealed that >54% of differentially expressed genes are directly regulated by the associated complex. Of genes regulated by more than one complex, approaching 50% are reciprocally regulated such that HDAC complexes act as antagonistic regulators. Homer analysis strongly suggests that the complexes are reliant on different transcription factors. This is the first study to rapidly degrade individual HDAC complexes, and identify and compare their acute gene targets. Together, these results show HDAC complexes regulate specific gene sets with minimal overlap of gene regulation within the same biological system.",
+    "keywords": [],
+    "mesh_terms": [
+      "Humans",
+      "*Histone Deacetylases/metabolism/genetics",
+      "Histone Deacetylase 1/metabolism/genetics",
+      "Proteolysis",
+      "Gene Expression Regulation",
+      "Sin3 Histone Deacetylase and Corepressor Complex/metabolism/genetics",
+      "Repressor Proteins/metabolism/genetics",
+      "CRISPR-Cas Systems",
+      "Histone Deacetylase 2/metabolism/genetics",
+      "Cell Line",
+      "Nerve Tissue Proteins",
+      "Co-Repressor Proteins"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Turnbull, Robert E",
+        "Gonchar, Oksana",
+        "English, David M",
+        "Wright, Tom A",
+        "Baker, India M",
+        "Sirvydis, Kristupas",
+        "Jukes-Jones, Rebekah",
+        "Lee, Samuel N",
+        "Cowley, Shaun M",
+        "Schwabe, John W R"
+      ],
+      "short_names": [
+        "Turnbull RE",
+        "Gonchar O",
+        "English DM",
+        "Wright TA",
+        "Baker IM",
+        "Sirvydis K",
+        "Jukes-Jones R",
+        "Lee SN",
+        "Cowley SM",
+        "Schwabe JWR"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-2863-4374",
+        "ORCID: 0000-0002-7835-5712",
+        "ORCID: 0009-0009-2168-5567",
+        "ORCID: 0009-0007-3133-8759",
+        "ORCID: 0000-0002-4787-6259",
+        "ORCID: 0000-0002-6337-3504",
+        "ORCID: 0000-0002-3671-8503",
+        "ORCID: 0000-0002-2510-1305",
+        "ORCID: 0000-0003-2865-4383"
+      ],
+      "affiliations": [
+        "Institute for Structural and Chemical Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Institute for Structural and Chemical Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Institute for Structural and Chemical Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Institute for Structural and Chemical Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Institute for Structural and Chemical Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Institute for Structural and Chemical Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+        "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Turnbull, Robert E",
+        "short_name": "Turnbull RE",
+        "identifiers": [
+          "0000-0003-2863-4374"
+        ],
+        "affiliations": [
+          "Institute for Structural and Chemical Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+          "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Gonchar, Oksana",
+        "short_name": "Gonchar O",
+        "identifiers": [
+          "0000-0002-7835-5712"
+        ],
+        "affiliations": [
+          "Institute for Structural and Chemical Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+          "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "English, David M",
+        "short_name": "English DM",
+        "identifiers": [
+          "0009-0009-2168-5567"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Wright, Tom A",
+        "short_name": "Wright TA",
+        "identifiers": [
+          "0009-0007-3133-8759"
+        ],
+        "affiliations": [
+          "Institute for Structural and Chemical Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+          "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Baker, India M",
+        "short_name": "Baker IM",
+        "identifiers": [
+          "0000-0002-4787-6259"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Sirvydis, Kristupas",
+        "short_name": "Sirvydis K",
+        "identifiers": [
+          "0000-0002-6337-3504"
+        ],
+        "affiliations": [
+          "Institute for Structural and Chemical Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+          "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Jukes-Jones, Rebekah",
+        "short_name": "Jukes-Jones R",
+        "identifiers": [
+          "0000-0002-3671-8503"
+        ],
+        "affiliations": [
+          "Institute for Structural and Chemical Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+          "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Lee, Samuel N",
+        "short_name": "Lee SN",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Cowley, Shaun M",
+        "short_name": "Cowley SM",
+        "identifiers": [
+          "0000-0002-2510-1305"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Schwabe, John W R",
+        "short_name": "Schwabe JWR",
+        "identifiers": [
+          "0000-0003-2865-4383"
+        ],
+        "affiliations": [
+          "Institute for Structural and Chemical Biology, University of Leicester, Leicester LE1 7RH, United Kingdom.",
+          "Department of Molecular and Cell Biology, University of Leicester, Leicester LE1 7RH, United Kingdom."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nucleic acids research"
+    ],
+    "journal_abbrev": [
+      "Nucleic Acids Res"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 05:33",
+    "fetched_at": "2026-11-30 22:46:43"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43070159",
+      "40966515",
+      "23612983",
+      "33130996",
+      "40733539",
+      "35994477",
+      "32294434",
+      "31358618",
+      "38971208",
+      "22543816",
+      "12697811",
+      "14993276",
+      "21049000",
+      "32501215",
+      "11171972",
+      "23524580",
+      "20566628",
+      "30209338",
+      "21454521",
+      "29059365",
+      "39435885",
+      "38789411",
+      "12198164",
+      "11784859",
+      "18929655",
+      "9753732",
+      "23873102",
+      "32467258",
+      "23697933",
+      "30552170",
+      "16809761",
+      "37081318",
+      "32201871",
+      "16109738",
+      "42680104",
+      "10611298",
+      "10904264",
+      "12091390",
+      "11509652",
+      "29784889",
+      "18059533",
+      "14722073",
+      "29555846",
+      "21883892",
+      "18789133",
+      "42045174",
+      "15897453",
+      "11914274",
+      "36255617",
+      "18775506",
+      "37818613",
+      "19686092",
+      "28179136",
+      "26704971",
+      "18372343",
+      "11533236",
+      "42455377",
+      "29741645",
+      "17085781",
+      "19457133",
+      "27761828",
+      "25482055",
+      "12724404",
+      "14559996",
+      "15590418",
+      "26993378",
+      "33187090",
+      "11909966",
+      "19139101",
+      "11230151",
+      "25012661",
+      "35803024",
+      "27342975",
+      "27345839",
+      "17079677",
+      "33740234",
+      "15843570",
+      "23835259",
+      "11564889",
+      "24632412",
+      "17450151",
+      "12596910",
+      "15935060",
+      "22865885",
+      "18368381",
+      "33637599",
+      "39704107",
+      "11254656",
+      "11283269",
+      "22728643",
+      "27914010",
+      "27956629",
+      "24189169",
+      "17389244",
+      "26055705",
+      "35973051",
+      "32391601",
+      "9611234",
+      "40998302",
+      "17623094"
+    ],
+    "review": [
+      "43070159",
+      "38971208",
+      "21049000",
+      "18929655",
+      "23697933",
+      "30552170",
+      "10904264",
+      "18775506",
+      "17085781",
+      "25482055",
+      "33187090",
+      "35803024",
+      "12596910",
+      "24189169"
+    ],
+    "pmc": [
+      "13791042"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43070159/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkag1258",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

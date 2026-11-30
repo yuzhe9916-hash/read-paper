@@ -1,0 +1,343 @@
+{
+  "identity": {
+    "pmid": "43092290",
+    "doi": "10.3390/microorganisms14112424",
+    "title": "Antimicrobial Resistance: Evolutionary Implications of Dual Selection by Bacteriophages and Metal-Based Antimicrobials."
+  },
+  "content": {
+    "abstract": "Antimicrobial resistance (AMR) represents a critical global health challenge in the 21st century, with drug-resistant infections accounting for approximately 4.95 million deaths annually; moreover, forecasts suggest a significant increase in this toll by 2050. Traditional approaches to antibiotic development have demonstrated an inability to keep pace with bacterial evolution. Consequently, there has been a resurgence of scientific interest in alternative therapeutic strategies, specifically bacteriophage therapy and metal-based antimicrobials. This narrative review examines the molecular processes that help bacteria evolve resistance to both phages and metals, a topic often studied separately. It encompasses receptor modification, CRISPR-Cas adaptive immunity, abortive infection systems, efflux pump evolution, the rewiring of regulatory networks, and also examines the impact of dual selection on these mechanisms. We investigate the complex, combined evolutionary effects of exposure to phages and metals, both simultaneously and sequentially. This includes mutations that confer resistance to multiple stressors, the co-selection of resistance traits associated with mobile genetic elements, and the transfer of metal resistance genes between bacteria via phages. The outer membrane, metal transport systems, and efflux pumps are key cellular areas where phages and metals create overlapping and interacting selective pressures. Direct experimental evidence for combined phage-metal selection remains scarce, and we therefore distinguish throughout between direct phage-metal evidence, evidence transferred from phage-antibiotic and metal-antibiotic systems, and mechanistic hypotheses that remain to be tested. Understanding these complex evolutionary dynamics is essential for formulating combination therapeutic approaches that reduce the emergence of resistance, improve antimicrobial effectiveness, and address the growing challenge of multidrug-resistant pathogens in both clinical and environmental settings.",
+    "keywords": [
+      "antimicrobial resistance",
+      "bacteriophages",
+      "dual selection",
+      "experimental evolution",
+      "metal-based antimicrobials",
+      "microbial adaptation",
+      "regulatory network rewiring"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ezeanowai, Franklin C",
+        "Ewunkem, Akamu J",
+        "Kiki, Larisa Chila",
+        "Morikwe, Ugonna C",
+        "Ntonifor, Monela",
+        "Graves, Joseph L Jr",
+        "Jeffers-Francis, Liesl K"
+      ],
+      "short_names": [
+        "Ezeanowai FC",
+        "Ewunkem AJ",
+        "Kiki LC",
+        "Morikwe UC",
+        "Ntonifor M",
+        "Graves JL Jr",
+        "Jeffers-Francis LK"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-1824-6204",
+        "ORCID: 0000-0003-3441-9881",
+        "ORCID: 0009-0003-0499-0355",
+        "ORCID: 0000-0003-3574-079X",
+        "ORCID: 0009-0005-6001-3836",
+        "ORCID: 0000-0001-8446-1709",
+        "ORCID: 0000-0001-7725-6336"
+      ],
+      "affiliations": [
+        "Biology Department, North Carolina Agricultural and Technical State University, 1601 E Market Street, Greensboro, NC 27411, USA.",
+        "Department of Biological Sciences, Winston-Salem State University, Winston-Salem, NC 27110, USA.",
+        "Biology Department, North Carolina Agricultural and Technical State University, 1601 E Market Street, Greensboro, NC 27411, USA.",
+        "Biology Department, North Carolina Agricultural and Technical State University, 1601 E Market Street, Greensboro, NC 27411, USA.",
+        "Biology Department, North Carolina Agricultural and Technical State University, 1601 E Market Street, Greensboro, NC 27411, USA.",
+        "Biology Department, North Carolina Agricultural and Technical State University, 1601 E Market Street, Greensboro, NC 27411, USA.",
+        "Biology Department, North Carolina Agricultural and Technical State University, 1601 E Market Street, Greensboro, NC 27411, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ezeanowai, Franklin C",
+        "short_name": "Ezeanowai FC",
+        "identifiers": [
+          "0000-0003-1824-6204"
+        ],
+        "affiliations": [
+          "Biology Department, North Carolina Agricultural and Technical State University, 1601 E Market Street, Greensboro, NC 27411, USA."
+        ]
+      },
+      {
+        "full_name": "Ewunkem, Akamu J",
+        "short_name": "Ewunkem AJ",
+        "identifiers": [
+          "0000-0003-3441-9881"
+        ],
+        "affiliations": [
+          "Department of Biological Sciences, Winston-Salem State University, Winston-Salem, NC 27110, USA."
+        ]
+      },
+      {
+        "full_name": "Kiki, Larisa Chila",
+        "short_name": "Kiki LC",
+        "identifiers": [
+          "0009-0003-0499-0355"
+        ],
+        "affiliations": [
+          "Biology Department, North Carolina Agricultural and Technical State University, 1601 E Market Street, Greensboro, NC 27411, USA."
+        ]
+      },
+      {
+        "full_name": "Morikwe, Ugonna C",
+        "short_name": "Morikwe UC",
+        "identifiers": [
+          "0000-0003-3574-079X"
+        ],
+        "affiliations": [
+          "Biology Department, North Carolina Agricultural and Technical State University, 1601 E Market Street, Greensboro, NC 27411, USA."
+        ]
+      },
+      {
+        "full_name": "Ntonifor, Monela",
+        "short_name": "Ntonifor M",
+        "identifiers": [
+          "0009-0005-6001-3836"
+        ],
+        "affiliations": [
+          "Biology Department, North Carolina Agricultural and Technical State University, 1601 E Market Street, Greensboro, NC 27411, USA."
+        ]
+      },
+      {
+        "full_name": "Graves, Joseph L",
+        "short_name": "Graves JL",
+        "identifiers": [
+          "0000-0001-8446-1709"
+        ],
+        "affiliations": [
+          "Biology Department, North Carolina Agricultural and Technical State University, 1601 E Market Street, Greensboro, NC 27411, USA."
+        ]
+      },
+      {
+        "full_name": "Jeffers-Francis, Liesl K",
+        "short_name": "Jeffers-Francis LK",
+        "identifiers": [
+          "0000-0001-7725-6336"
+        ],
+        "affiliations": [
+          "Biology Department, North Carolina Agricultural and Technical State University, 1601 E Market Street, Greensboro, NC 27411, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Microorganisms"
+    ],
+    "journal_abbrev": [
+      "Microorganisms"
+    ],
+    "pub_date": "2026 Oct 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-30 22:44:47"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43092290",
+      "42475469",
+      "42565999",
+      "43010175",
+      "42599326",
+      "39714187",
+      "42810556",
+      "36506027",
+      "42286276",
+      "30020649",
+      "37191555",
+      "40920032",
+      "42551559",
+      "41724841",
+      "42133510",
+      "35884169",
+      "38695573",
+      "40377313",
+      "34254028",
+      "41834980",
+      "42857538",
+      "42262436",
+      "41009920",
+      "42611076",
+      "40733529",
+      "41026406",
+      "29719870",
+      "37336428",
+      "30834237",
+      "42187217",
+      "42523805",
+      "33085409",
+      "35972246",
+      "39166877",
+      "41518477",
+      "41081916",
+      "42353688",
+      "40637714",
+      "29089428",
+      "40781777",
+      "40872794",
+      "40492711",
+      "42247893",
+      "32883528",
+      "42653108",
+      "38189285",
+      "39452768",
+      "42199538",
+      "42155923",
+      "38453634",
+      "34175926",
+      "42423746",
+      "32938767",
+      "40216324",
+      "35762208",
+      "35311576",
+      "42113096",
+      "39149034",
+      "41688419",
+      "42473042",
+      "39299261",
+      "27225966",
+      "40810601",
+      "42554845",
+      "42038316",
+      "42245503",
+      "41822327",
+      "42662132",
+      "42370701",
+      "42283824",
+      "42953984",
+      "38688912",
+      "38284691",
+      "42319502",
+      "30905282",
+      "40149106",
+      "40733588",
+      "32483454",
+      "32424102",
+      "42849638",
+      "42353751",
+      "40565518",
+      "38513871",
+      "40424684",
+      "39932309",
+      "37907487",
+      "42486205",
+      "40754411",
+      "42977332",
+      "40757460",
+      "42952981",
+      "37791751",
+      "42214374",
+      "40143178",
+      "41910255",
+      "40094895",
+      "37049674",
+      "32681784",
+      "40686849",
+      "41754927"
+    ],
+    "review": [
+      "43092290",
+      "42565999",
+      "43010175",
+      "42599326",
+      "42810556",
+      "36506027",
+      "42286276",
+      "40920032",
+      "42551559",
+      "41724841",
+      "35884169",
+      "41834980",
+      "42857538",
+      "42262436",
+      "42611076",
+      "40733529",
+      "41026406",
+      "37336428",
+      "30834237",
+      "42187217",
+      "41518477",
+      "41081916",
+      "42353688",
+      "40781777",
+      "40872794",
+      "42247893",
+      "32883528",
+      "42653108",
+      "39452768",
+      "42199538",
+      "42423746",
+      "40216324",
+      "42113096",
+      "39149034",
+      "41688419",
+      "42554845",
+      "42038316",
+      "42245503",
+      "41822327",
+      "42283824",
+      "42953984",
+      "38284691",
+      "42319502",
+      "40149106",
+      "40733588",
+      "42849638",
+      "42353751",
+      "40565518",
+      "38513871",
+      "40424684",
+      "37907487",
+      "40754411",
+      "42977332",
+      "40757460",
+      "42952981",
+      "40143178",
+      "40094895",
+      "37049674",
+      "32681784",
+      "40686849"
+    ],
+    "pmc": [
+      "13806010"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=microorganisms14112424",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43092290/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

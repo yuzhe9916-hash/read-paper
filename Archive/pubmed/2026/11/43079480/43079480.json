@@ -1,0 +1,380 @@
+{
+  "identity": {
+    "pmid": "43079480",
+    "doi": "10.1186/s12964-026-03324-x",
+    "title": "DNA methylation-dependent CDX1 enrichment at PVT1 exon 9 associated promoter drives overexpression of PVT1 exon 9 in aggressive prostate cancer."
+  },
+  "content": {
+    "abstract": "Plasmacytoma variant translocation 1 (PVT1), a non-protein coding gene, is overexpressed in aggressive prostate cancer (PCa). Overexpression of PVT1 exon 9 has been demonstrated to induce malignant transformation of prostate epithelial cells and the development of aggressive PCa in vivo. However, the factors regulating overexpression and consequent oncogenicity of PVT1 exon 9 remain unclear. Here, we report the identification and functional characterization of a previously unrecognized internal regulatory element, the PVT1 exon 9 associated promoter (PEAP). We also demonstrate that its activity is governed by the caudal homeobox transcription factor CDX1 and local DNA methylation dynamics. While enzymatic methyl-sequence (EM-seq) profiling of PCa tissues and matched adjacent normal tissues revealed hypomethylation at PEAP in tumors, TFBind-based transcription factor motif prediction analysis revealed a discrete high-affinity CDX1 binding motif within PEAP. Using luciferase reporter assays, siRNA knockdown, CUT&RUN, CRISPR-based perturbation, isoform-specific droplet digital and quantitative PCR, we validated that the CDX1 motif within PEAP is functionally required for PEAP-driven induction of the oncogenic PVT1 exon 9 transcript. Moreover, CDX1 expression was significantly higher in aggressive PCa tissues compared to matched adjacent normal tissues in correlation with increased CDX1 occupancy at PEAP. Also, we uncovered enrichment of CDX1 at PEAP in PVT1 exon 9 overexpressing PCa cell lines, and increased CDX1 expression across PCa models overexpressing PVT1 exon 9. Targeting the predicted CDX1 binding motif within PEAP with a custom-designed antisense oligonucleotide disrupted CDX1 occupancy at PEAP, significantly inhibited expression of PVT1 exon 9, PCa cell proliferation and migration. Together, these results define a novel CDX1-PEAP signaling axis in which promoter methylation modulates CDX1 access to an internal regulatory element at PVT1, driving oncogenic PVT1 exon 9 overexpression. This work uncovers a novel regulatory mechanism in aggressive PCa and highlights the CDX1-PEAP axis as a potentially targetable node for therapeutic intervention in PVT1 exon 9 overexpressing aggressive PCa.",
+    "keywords": [
+      "PVT1",
+      "Aggressive prostate cancer",
+      "Alternative promoter",
+      "CDX1",
+      "DNA methylation",
+      "Long non-coding RNA"
+    ],
+    "mesh_terms": [
+      "Male",
+      "Humans",
+      "*Promoter Regions, Genetic/genetics",
+      "*Prostatic Neoplasms/genetics/pathology",
+      "*Exons/genetics",
+      "*DNA Methylation/genetics",
+      "*RNA, Long Noncoding/genetics",
+      "Cell Line, Tumor",
+      "Gene Expression Regulation, Neoplastic",
+      "*Homeodomain Proteins/metabolism",
+      "Base Sequence"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Udekwu, Chinedum C",
+        "Bonacci, Rachel E",
+        "Adams, Seidu",
+        "Nurazizah, Siti K",
+        "Finnegan, Colin",
+        "Ennin, Keziah Y G",
+        "Abolarinwa, Abimbola A",
+        "Nwanji, Ifeanyichukwu D",
+        "Alabi, Taiwo O",
+        "Anunobi, Charles C",
+        "Omisanjo, Olufunmilade A",
+        "Sboner, Andrea",
+        "Ogunbiyi, John O",
+        "Olapade-Olaopa, E Oluwabunmi",
+        "Ogunwobi, Olorunseun O"
+      ],
+      "short_names": [
+        "Udekwu CC",
+        "Bonacci RE",
+        "Adams S",
+        "Nurazizah SK",
+        "Finnegan C",
+        "Ennin KYG",
+        "Abolarinwa AA",
+        "Nwanji ID",
+        "Alabi TO",
+        "Anunobi CC",
+        "Omisanjo OA",
+        "Sboner A",
+        "Ogunbiyi JO",
+        "Olapade-Olaopa EO",
+        "Ogunwobi OO"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0459-1739",
+        "ORCID: 0000-0003-3388-2137"
+      ],
+      "affiliations": [
+        "Department of Biochemistry and Molecular Biology, Michigan State University, Biochemistry Building, 603 Wilson Road, Room 212A, East Lansing, MI, 48824, USA.",
+        "Department of Biochemistry and Molecular Biology, Michigan State University, Biochemistry Building, 603 Wilson Road, Room 212A, East Lansing, MI, 48824, USA.",
+        "Department of Biochemistry and Molecular Biology, Michigan State University, Biochemistry Building, 603 Wilson Road, Room 212A, East Lansing, MI, 48824, USA.",
+        "Department of Biochemistry and Molecular Biology, Michigan State University, Biochemistry Building, 603 Wilson Road, Room 212A, East Lansing, MI, 48824, USA.",
+        "Department of Biochemistry and Molecular Biology, Michigan State University, Biochemistry Building, 603 Wilson Road, Room 212A, East Lansing, MI, 48824, USA.",
+        "Department of Biochemistry and Molecular Biology, Michigan State University, Biochemistry Building, 603 Wilson Road, Room 212A, East Lansing, MI, 48824, USA.",
+        "Urology Division, Department of Surgery, Lagos State University, Lagos, Nigeria.",
+        "Department of Pathology, University of Ibadan, Ibadan, Nigeria.",
+        "Grandville Medical Center, Surulere, Lagos, Nigeria.",
+        "Department of Pathology, College of Medicine, University of Lagos, Lagos, Nigeria.",
+        "Urology Division, Department of Surgery, Lagos State University, Lagos, Nigeria.",
+        "Englander Institute for Precision Medicine, Weill Cornell Medicine, New York, NY, USA.",
+        "Department of Pathology, University of Ibadan, Ibadan, Nigeria.",
+        "Department of Surgery, University of Ibadan, Ibadan, Nigeria.",
+        "Department of Biochemistry and Molecular Biology, Michigan State University, Biochemistry Building, 603 Wilson Road, Room 212A, East Lansing, MI, 48824, USA. ogunwob1@msu.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Udekwu, Chinedum C",
+        "short_name": "Udekwu CC",
+        "identifiers": [
+          "0000-0002-0459-1739"
+        ],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biology, Michigan State University, Biochemistry Building, 603 Wilson Road, Room 212A, East Lansing, MI, 48824, USA."
+        ]
+      },
+      {
+        "full_name": "Bonacci, Rachel E",
+        "short_name": "Bonacci RE",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biology, Michigan State University, Biochemistry Building, 603 Wilson Road, Room 212A, East Lansing, MI, 48824, USA."
+        ]
+      },
+      {
+        "full_name": "Adams, Seidu",
+        "short_name": "Adams S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biology, Michigan State University, Biochemistry Building, 603 Wilson Road, Room 212A, East Lansing, MI, 48824, USA."
+        ]
+      },
+      {
+        "full_name": "Nurazizah, Siti K",
+        "short_name": "Nurazizah SK",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biology, Michigan State University, Biochemistry Building, 603 Wilson Road, Room 212A, East Lansing, MI, 48824, USA."
+        ]
+      },
+      {
+        "full_name": "Finnegan, Colin",
+        "short_name": "Finnegan C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biology, Michigan State University, Biochemistry Building, 603 Wilson Road, Room 212A, East Lansing, MI, 48824, USA."
+        ]
+      },
+      {
+        "full_name": "Ennin, Keziah Y G",
+        "short_name": "Ennin KYG",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biology, Michigan State University, Biochemistry Building, 603 Wilson Road, Room 212A, East Lansing, MI, 48824, USA."
+        ]
+      },
+      {
+        "full_name": "Abolarinwa, Abimbola A",
+        "short_name": "Abolarinwa AA",
+        "identifiers": [],
+        "affiliations": [
+          "Urology Division, Department of Surgery, Lagos State University, Lagos, Nigeria."
+        ]
+      },
+      {
+        "full_name": "Nwanji, Ifeanyichukwu D",
+        "short_name": "Nwanji ID",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, University of Ibadan, Ibadan, Nigeria."
+        ]
+      },
+      {
+        "full_name": "Alabi, Taiwo O",
+        "short_name": "Alabi TO",
+        "identifiers": [],
+        "affiliations": [
+          "Grandville Medical Center, Surulere, Lagos, Nigeria."
+        ]
+      },
+      {
+        "full_name": "Anunobi, Charles C",
+        "short_name": "Anunobi CC",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, College of Medicine, University of Lagos, Lagos, Nigeria."
+        ]
+      },
+      {
+        "full_name": "Omisanjo, Olufunmilade A",
+        "short_name": "Omisanjo OA",
+        "identifiers": [],
+        "affiliations": [
+          "Urology Division, Department of Surgery, Lagos State University, Lagos, Nigeria."
+        ]
+      },
+      {
+        "full_name": "Sboner, Andrea",
+        "short_name": "Sboner A",
+        "identifiers": [],
+        "affiliations": [
+          "Englander Institute for Precision Medicine, Weill Cornell Medicine, New York, NY, USA."
+        ]
+      },
+      {
+        "full_name": "Ogunbiyi, John O",
+        "short_name": "Ogunbiyi JO",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, University of Ibadan, Ibadan, Nigeria."
+        ]
+      },
+      {
+        "full_name": "Olapade-Olaopa, E Oluwabunmi",
+        "short_name": "Olapade-Olaopa EO",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Surgery, University of Ibadan, Ibadan, Nigeria."
+        ]
+      },
+      {
+        "full_name": "Ogunwobi, Olorunseun O",
+        "short_name": "Ogunwobi OO",
+        "identifiers": [
+          "0000-0003-3388-2137"
+        ],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biology, Michigan State University, Biochemistry Building, 603 Wilson Road, Room 212A, East Lansing, MI, 48824, USA. ogunwob1@msu.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Cell communication and signaling : CCS"
+    ],
+    "journal_abbrev": [
+      "Cell Commun Signal"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 05:33",
+    "fetched_at": "2026-11-30 22:45:26"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43079480",
+      "40024473",
+      "31766781",
+      "26703666",
+      "36484368",
+      "32358016",
+      "37930852",
+      "28498363",
+      "25813864",
+      "27794184",
+      "42884065",
+      "31957871",
+      "34418232",
+      "41792045",
+      "22749770",
+      "29141691",
+      "31541465",
+      "31253147",
+      "30917865",
+      "32764963",
+      "32202906",
+      "15709168",
+      "33430890",
+      "16786000",
+      "29452232",
+      "29415999",
+      "19164898",
+      "26908628",
+      "23618814",
+      "32729021",
+      "42770631",
+      "41955005",
+      "30825877",
+      "31881124",
+      "21669002",
+      "29050519",
+      "33188158",
+      "28381186",
+      "25864488",
+      "24664224",
+      "39354571",
+      "32945498",
+      "34934057",
+      "29803929",
+      "30033362",
+      "34439818",
+      "29884766",
+      "21571867",
+      "15817459",
+      "15378566",
+      "16149059",
+      "41518478",
+      "23012352",
+      "17164146",
+      "34185427",
+      "31107971",
+      "25775580",
+      "42358832",
+      "37900138",
+      "40275296",
+      "31433071",
+      "30832754",
+      "25211630",
+      "20929579",
+      "29957467",
+      "14704280",
+      "42947190",
+      "15215241",
+      "32146726",
+      "39941009",
+      "27036119",
+      "25200485",
+      "42001081",
+      "42376599",
+      "12124393",
+      "38837682",
+      "29239100",
+      "17016690",
+      "34643247",
+      "28713997",
+      "28039468",
+      "40505346",
+      "21803613",
+      "38818922",
+      "34859258",
+      "39786309",
+      "28212533",
+      "31900844",
+      "20583133",
+      "30317572",
+      "22194994",
+      "42185511",
+      "35109849",
+      "41086957",
+      "35904175",
+      "32441301",
+      "15161636",
+      "31608997",
+      "27659015",
+      "33741908"
+    ],
+    "review": [
+      "43079480"
+    ],
+    "pmc": [
+      "13798445"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://biosignaling.biomedcentral.com/articles/10.1186/s12964-026-03324-x",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/prostatecancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Prostate Cancer"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43079480/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-LBX1-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

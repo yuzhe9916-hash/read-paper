@@ -1,0 +1,381 @@
+{
+  "identity": {
+    "pmid": "43098972",
+    "doi": "10.1002/ctm2.70777",
+    "title": "Prognostic sialoglycan signature in gastric cancer highlights CEACAM5 as a candidate biomarker of tumour aggressiveness."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Aberrant sialoglycosylation is a hallmark of gastric cancer (GC) and has been implicated in tumour progression, immune evasion and metastasis. Among the most clinically relevant sialoglycans are sialyl-Tn (sTn) and sialyl-Lewis a (sLeA), yet their prognostic value, molecular context and functional protein carriers remain incompletely understood. METHODS: Here, we analysed sTn and sLeA expression in over 200 clinically annotated GC cases, including primary tumours and matched metastases using immunohistochemistry, proximity ligation assays and lectin-enrichment glycoproteomics. RESULTS: Both antigens were frequently co-expressed within tumour areas and maintained in metastatic lesions. While glycan alone was not an independent predictor of outcome, their combined overexpression defined a clinically aggressive subgroup with significantly reduced survival. Importantly, the dual sTn/sLeA signature provided complementary prognostic stratification within established The Cancer Genome Atlas molecular subtypes. This effect was particularly evident among microsatellite-instable tumours. Glycoproteomic enrichment, spatial proximity assays and CEACAM5 immunoprecipitation prioritised CEACAM5 as a tumour-associated candidate carrier, with strongest support for CEACAM5-associated immature O-glycosylation consistent with sTn. CEACAM5 expression correlated with advanced disease and poor survival, remaining an independent prognostic factor in multivariate analysis. Functional studies in CRISPR-engineered GC cells supported a contribution of CEACAM5 to invasion in a context of immature O-glycosylation. CONCLUSION: Collectively, these findings define a clinically relevant sialoglycan signature that refines molecular classification and patient risk assessment in GC. Moreover, they nominate CEACAM5-associated sialoglycosylation as a candidate biomarker axis for identifying aggressive GC and guiding future glycoform-directed strategies. HIGHLIGHTS: Dual sTn/sLeA overexpression defines a high-risk gastric cancer subgroup. The sTn/sLeA signature refines prognosis within TCGA molecular subtypes. Integrated glycoproteomic and proximity-based analyses prioritize CEACAM5 as a candidate sialoglycan carrier. CEACAM5 contributes to invasion in an immature O-glycosylation context and independently predicts poor outcome.",
+    "keywords": [
+      "CEACAM5",
+      "cancer glycobiology",
+      "glycoproteomics",
+      "precision medicine",
+      "sialylation"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Stomach Neoplasms/pathology/genetics/diagnosis/metabolism",
+      "*Biomarkers, Tumor/analysis/metabolism",
+      "Prognosis",
+      "GPI-Linked Proteins/analysis/metabolism",
+      "*Carcinoembryonic Antigen",
+      "Female",
+      "Male",
+      "Antigens, Tumor-Associated, Carbohydrate"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ferreira, Dylan",
+        "Marinho-Santos, Beatriz",
+        "Dourado-Goncalves, Martina",
+        "Ferreira, Eduardo",
+        "Fernandes, Elisabete",
+        "Dieguez, Lorena",
+        "Pinto, Roberto",
+        "Cruz, Lisandra",
+        "Afonso, Luis Pedro",
+        "Peixoto, Andreia",
+        "Santos, Lucio Lara",
+        "Ferreira, Jose Alexandre"
+      ],
+      "short_names": [
+        "Ferreira D",
+        "Marinho-Santos B",
+        "Dourado-Goncalves M",
+        "Ferreira E",
+        "Fernandes E",
+        "Dieguez L",
+        "Pinto R",
+        "Cruz L",
+        "Afonso LP",
+        "Peixoto A",
+        "Santos LL",
+        "Ferreira JA"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-9224-0121",
+        "ORCID: 0000-0003-3695-6963",
+        "ORCID: 0009-0001-7167-6249",
+        "ORCID: 0000-0001-9514-0775",
+        "ORCID: 0000-0002-0097-6148"
+      ],
+      "affiliations": [
+        "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+        "School of Medicine and Biomedical Sciences of University Fernando Pessoa, Porto, Portugal.",
+        "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+        "School of Medicine and Biomedical Sciences (ICBAS), University of Porto, Porto, Portugal.",
+        "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+        "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+        "School of Medicine and Biomedical Sciences (ICBAS), University of Porto, Porto, Portugal.",
+        "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+        "International Iberian Nanotechnology Laboratory, Braga, Portugal.",
+        "RUBYnanomed Lda, Braga, Portugal.",
+        "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+        "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+        "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+        "Department of Pathology, Portuguese Oncology Institute of Porto, Porto, Portugal.",
+        "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+        "i3S-Instituto de Investigacao e Inovacao em Saude, Universidade do Porto, Porto, Portugal.",
+        "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+        "School of Medicine and Biomedical Sciences of University Fernando Pessoa, Porto, Portugal.",
+        "School of Medicine and Biomedical Sciences (ICBAS), University of Porto, Porto, Portugal.",
+        "Department of Surgical Oncology, Portuguese Oncology Institute of Porto, Porto, Portugal.",
+        "GlycoMatters Biotech, Espinho, Portugal.",
+        "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+        "School of Medicine and Biomedical Sciences (ICBAS), University of Porto, Porto, Portugal.",
+        "GlycoMatters Biotech, Espinho, Portugal."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ferreira, Dylan",
+        "short_name": "Ferreira D",
+        "identifiers": [
+          "0000-0001-9224-0121"
+        ],
+        "affiliations": [
+          "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+          "School of Medicine and Biomedical Sciences of University Fernando Pessoa, Porto, Portugal."
+        ]
+      },
+      {
+        "full_name": "Marinho-Santos, Beatriz",
+        "short_name": "Marinho-Santos B",
+        "identifiers": [],
+        "affiliations": [
+          "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+          "School of Medicine and Biomedical Sciences (ICBAS), University of Porto, Porto, Portugal."
+        ]
+      },
+      {
+        "full_name": "Dourado-Gonçalves, Martina",
+        "short_name": "Dourado-Gonçalves M",
+        "identifiers": [],
+        "affiliations": [
+          "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal."
+        ]
+      },
+      {
+        "full_name": "Ferreira, Eduardo",
+        "short_name": "Ferreira E",
+        "identifiers": [],
+        "affiliations": [
+          "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+          "School of Medicine and Biomedical Sciences (ICBAS), University of Porto, Porto, Portugal."
+        ]
+      },
+      {
+        "full_name": "Fernandes, Elisabete",
+        "short_name": "Fernandes E",
+        "identifiers": [],
+        "affiliations": [
+          "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal."
+        ]
+      },
+      {
+        "full_name": "Diéguez, Lorena",
+        "short_name": "Diéguez L",
+        "identifiers": [
+          "0000-0003-3695-6963"
+        ],
+        "affiliations": [
+          "International Iberian Nanotechnology Laboratory, Braga, Portugal.",
+          "RUBYnanomed Lda, Braga, Portugal."
+        ]
+      },
+      {
+        "full_name": "Pinto, Roberto",
+        "short_name": "Pinto R",
+        "identifiers": [
+          "0009-0001-7167-6249"
+        ],
+        "affiliations": [
+          "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal."
+        ]
+      },
+      {
+        "full_name": "Cruz, Lisandra",
+        "short_name": "Cruz L",
+        "identifiers": [],
+        "affiliations": [
+          "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal."
+        ]
+      },
+      {
+        "full_name": "Afonso, Luís Pedro",
+        "short_name": "Afonso LP",
+        "identifiers": [],
+        "affiliations": [
+          "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+          "Department of Pathology, Portuguese Oncology Institute of Porto, Porto, Portugal."
+        ]
+      },
+      {
+        "full_name": "Peixoto, Andreia",
+        "short_name": "Peixoto A",
+        "identifiers": [
+          "0000-0001-9514-0775"
+        ],
+        "affiliations": [
+          "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+          "i3S-Instituto de Investigação e Inovação em Saúde, Universidade do Porto, Porto, Portugal."
+        ]
+      },
+      {
+        "full_name": "Santos, Lúcio Lara",
+        "short_name": "Santos LL",
+        "identifiers": [],
+        "affiliations": [
+          "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+          "School of Medicine and Biomedical Sciences of University Fernando Pessoa, Porto, Portugal.",
+          "School of Medicine and Biomedical Sciences (ICBAS), University of Porto, Porto, Portugal.",
+          "Department of Surgical Oncology, Portuguese Oncology Institute of Porto, Porto, Portugal.",
+          "GlycoMatters Biotech, Espinho, Portugal."
+        ]
+      },
+      {
+        "full_name": "Ferreira, José Alexandre",
+        "short_name": "Ferreira JA",
+        "identifiers": [
+          "0000-0002-0097-6148"
+        ],
+        "affiliations": [
+          "Research Center of IPO-Porto (CI-IPOP)/RISE@CI-IPOP (Health Research Network), Portuguese Oncology Institute of Porto (IPO-Porto)/Porto Comprehensive Cancer Center (P.ccc) Raquel Seruca, Porto, Portugal.",
+          "School of Medicine and Biomedical Sciences (ICBAS), University of Porto, Porto, Portugal.",
+          "GlycoMatters Biotech, Espinho, Portugal."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Clinical and translational medicine"
+    ],
+    "journal_abbrev": [
+      "Clin Transl Med"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 23:35",
+    "fetched_at": "2026-11-30 22:44:47"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43098972",
+      "41041068",
+      "41559728",
+      "26374829",
+      "31695778",
+      "41238651",
+      "32816956",
+      "32134186",
+      "28156048",
+      "8286201",
+      "41551463",
+      "9697259",
+      "39181686",
+      "7734303",
+      "21823122",
+      "33562270",
+      "8575847",
+      "36494785",
+      "25042385",
+      "42879962",
+      "36336725",
+      "11735169",
+      "42928163",
+      "28911924",
+      "8635053",
+      "39541080",
+      "41798945",
+      "32754268",
+      "8682587",
+      "30273682",
+      "40229676",
+      "37291405",
+      "32172630",
+      "34687957",
+      "39810215",
+      "30326922",
+      "41540333",
+      "21883895",
+      "24064971",
+      "42332379",
+      "31793656",
+      "30662000",
+      "38480611",
+      "29063636",
+      "42154089",
+      "12725328",
+      "33217815",
+      "42670236",
+      "7532228",
+      "26021314",
+      "41351424",
+      "42856656",
+      "8260233",
+      "42817148",
+      "42983362",
+      "42327341",
+      "29910683",
+      "42805121",
+      "26569621",
+      "40973691",
+      "38221567",
+      "40155834",
+      "27651161",
+      "41102516",
+      "41764605",
+      "41383589",
+      "42107026",
+      "41162582",
+      "42742874",
+      "8123499",
+      "39894411",
+      "32308758",
+      "32252346",
+      "34034702",
+      "26832883",
+      "30217218",
+      "33032635",
+      "23422756",
+      "31221177",
+      "42895230",
+      "39243676",
+      "31015316",
+      "27542232",
+      "26927062",
+      "36479114",
+      "33851708",
+      "37814871",
+      "42920177",
+      "33742127",
+      "36330513",
+      "25743330",
+      "41023807",
+      "42732946",
+      "34603561",
+      "28975890",
+      "42669577",
+      "41152402",
+      "39086142",
+      "40202155",
+      "37679111"
+    ],
+    "review": [
+      "43098972",
+      "42154089",
+      "41383589",
+      "32308758",
+      "42895230"
+    ],
+    "pmc": [
+      "13812199"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/stomachcancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Stomach Cancer"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43098972/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/ctm2.70777",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3321",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

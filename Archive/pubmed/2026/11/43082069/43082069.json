@@ -1,0 +1,283 @@
+{
+  "identity": {
+    "pmid": "43082069",
+    "doi": "10.1021/acs.jafc.6c14420",
+    "title": "Autocatalytic CRISPR/Cas12a-Enabled Fluorescence Polarization for Highly Sensitive Detection of Escherichia coli across Diverse Food Matrices."
+  },
+  "content": {
+    "abstract": "Rapid and sensitive detection of bacterial contamination in complex food matrices is essential for food safety monitoring. Here, we report an autocatalytic CRISPR/Cas12a-enabled fluorescence polarization (FP) assay for Escherichia coli (E. coli) detection. Following recombinase polymerase amplification (RPA), target amplicons activate Cas12a to cleave a switchable dual-loop reporter (SDL-Reporter). Cleavage releases small fluorescent fragments with enhanced rotational diffusion, decreasing FP, while simultaneously liberating functional crRNA that recruits additional Cas12a for recursive Cas12a activation. This dual-functional design couples feedback amplification with rotational diffusion-based FP transduction. The assay achieved a detection limit of 5 CFU/mL, a linear range of 1.8 x 101 to 1.8 x 107 CFU/mL, and high specificity toward E. coli. Evaluation in 11 pretreated food matrices covering fruits, vegetables, meats, and dairy products demonstrated satisfactory analytical accuracy and reproducibility across different food types. These findings support the potential of the proposed strategy for sensitive foodborne bacterial analysis.",
+    "keywords": [
+      "Escherichia coli",
+      "Autocatalytic amplification",
+      "CRISPR/Cas12a",
+      "Fluorescence polarization",
+      "Food matrices",
+      "Food safety"
+    ],
+    "mesh_terms": [
+      "*Fluorescence Polarization/methods",
+      "*Escherichia coli/genetics/isolation & purification",
+      "*Food Contamination/analysis",
+      "*CRISPR-Cas Systems",
+      "Vegetables/microbiology",
+      "Meat/microbiology",
+      "*Bacterial Proteins/genetics/metabolism",
+      "Fruit/microbiology",
+      "Dairy Products/microbiology",
+      "Food Microbiology/methods",
+      "Limit of Detection",
+      "*Endodeoxyribonucleases/genetics",
+      "CRISPR-Associated Proteins"
+    ],
+    "pub_types": [
+      "Evaluation Study",
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhao, Jia",
+        "Shi, Yuting",
+        "Chen, Baoqiang",
+        "Yao, Yuanyuan",
+        "Guo, Longhua",
+        "Deng, Ruijie",
+        "Xu, Jianguo"
+      ],
+      "short_names": [
+        "Zhao J",
+        "Shi Y",
+        "Chen B",
+        "Yao Y",
+        "Guo L",
+        "Deng R",
+        "Xu J"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-0706-0973",
+        "ORCID: 0000-0001-9094-124X",
+        "ORCID: 0000-0002-0187-2623"
+      ],
+      "affiliations": [
+        "Provincial Key Laboratory of Multimodal Perceiving and Intelligent Systems, Jiaxing Key Laboratory of Molecular Recognition and Sensing, College of Biological and Chemical Engineering, Jiaxing University, Jiaxing314001, China.",
+        "College of Biomass Science and Engineering, Sichuan University, Chengdu610065, China.",
+        "Provincial Key Laboratory of Multimodal Perceiving and Intelligent Systems, Jiaxing Key Laboratory of Molecular Recognition and Sensing, College of Biological and Chemical Engineering, Jiaxing University, Jiaxing314001, China.",
+        "Provincial Key Laboratory of Multimodal Perceiving and Intelligent Systems, Jiaxing Key Laboratory of Molecular Recognition and Sensing, College of Biological and Chemical Engineering, Jiaxing University, Jiaxing314001, China.",
+        "Provincial Key Laboratory of Multimodal Perceiving and Intelligent Systems, Jiaxing Key Laboratory of Molecular Recognition and Sensing, College of Biological and Chemical Engineering, Jiaxing University, Jiaxing314001, China.",
+        "College of Biomass Science and Engineering, Sichuan University, Chengdu610065, China.",
+        "Provincial Key Laboratory of Multimodal Perceiving and Intelligent Systems, Jiaxing Key Laboratory of Molecular Recognition and Sensing, College of Biological and Chemical Engineering, Jiaxing University, Jiaxing314001, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhao, Jia",
+        "short_name": "Zhao J",
+        "identifiers": [],
+        "affiliations": [
+          "Provincial Key Laboratory of Multimodal Perceiving and Intelligent Systems, Jiaxing Key Laboratory of Molecular Recognition and Sensing, College of Biological and Chemical Engineering, Jiaxing University, Jiaxing314001, China."
+        ]
+      },
+      {
+        "full_name": "Shi, Yuting",
+        "short_name": "Shi Y",
+        "identifiers": [],
+        "affiliations": [
+          "College of Biomass Science and Engineering, Sichuan University, Chengdu610065, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Baoqiang",
+        "short_name": "Chen B",
+        "identifiers": [],
+        "affiliations": [
+          "Provincial Key Laboratory of Multimodal Perceiving and Intelligent Systems, Jiaxing Key Laboratory of Molecular Recognition and Sensing, College of Biological and Chemical Engineering, Jiaxing University, Jiaxing314001, China."
+        ]
+      },
+      {
+        "full_name": "Yao, Yuanyuan",
+        "short_name": "Yao Y",
+        "identifiers": [],
+        "affiliations": [
+          "Provincial Key Laboratory of Multimodal Perceiving and Intelligent Systems, Jiaxing Key Laboratory of Molecular Recognition and Sensing, College of Biological and Chemical Engineering, Jiaxing University, Jiaxing314001, China."
+        ]
+      },
+      {
+        "full_name": "Guo, Longhua",
+        "short_name": "Guo L",
+        "identifiers": [
+          "0000-0003-0706-0973"
+        ],
+        "affiliations": [
+          "Provincial Key Laboratory of Multimodal Perceiving and Intelligent Systems, Jiaxing Key Laboratory of Molecular Recognition and Sensing, College of Biological and Chemical Engineering, Jiaxing University, Jiaxing314001, China."
+        ]
+      },
+      {
+        "full_name": "Deng, Ruijie",
+        "short_name": "Deng R",
+        "identifiers": [
+          "0000-0001-9094-124X"
+        ],
+        "affiliations": [
+          "College of Biomass Science and Engineering, Sichuan University, Chengdu610065, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Jianguo",
+        "short_name": "Xu J",
+        "identifiers": [
+          "0000-0002-0187-2623"
+        ],
+        "affiliations": [
+          "Provincial Key Laboratory of Multimodal Perceiving and Intelligent Systems, Jiaxing Key Laboratory of Molecular Recognition and Sensing, College of Biological and Chemical Engineering, Jiaxing University, Jiaxing314001, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of agricultural and food chemistry"
+    ],
+    "journal_abbrev": [
+      "J Agric Food Chem"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Evaluation Study",
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 11:32",
+    "fetched_at": "2026-11-30 22:45:26"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43082069",
+      "41773916",
+      "32711280",
+      "38647692",
+      "40938694",
+      "40877023",
+      "36005831",
+      "39791925",
+      "41993032",
+      "39508638",
+      "39987655",
+      "38689239",
+      "38783743",
+      "40151930",
+      "41806413",
+      "41416985",
+      "43010390",
+      "42648078",
+      "41605395",
+      "39254031",
+      "42068385",
+      "42967748",
+      "40544649",
+      "41252908",
+      "41762887",
+      "41054568",
+      "40862592",
+      "41990423",
+      "41264498",
+      "38667187",
+      "38655256",
+      "39513757",
+      "40187291",
+      "41454508",
+      "42913300",
+      "42474386",
+      "41135356",
+      "39244373",
+      "41104129",
+      "40277382",
+      "39806115",
+      "43046380",
+      "42808823",
+      "42838679",
+      "41665608",
+      "40599263",
+      "41794473",
+      "42937587",
+      "42266926",
+      "42148800",
+      "37367024",
+      "39765088",
+      "38994004",
+      "37996158",
+      "41183412",
+      "42967794",
+      "40354126",
+      "40704803",
+      "40338215",
+      "41679990",
+      "32470556",
+      "40261268",
+      "38772660",
+      "40544408",
+      "41590404",
+      "39491486",
+      "42269411",
+      "40354233",
+      "40152782",
+      "42951549",
+      "41313207",
+      "40499384",
+      "42217942",
+      "39957255",
+      "40683724",
+      "42503780",
+      "41576437",
+      "39303955",
+      "41729380",
+      "39740588",
+      "39620398",
+      "41271253",
+      "40286970",
+      "42659818",
+      "38924982",
+      "40135711",
+      "40194458",
+      "38137236",
+      "35065347",
+      "41994283",
+      "41260396",
+      "42607467",
+      "34601182",
+      "43003575",
+      "36214815",
+      "42689566",
+      "42628890",
+      "39937074",
+      "39358950",
+      "41344241"
+    ],
+    "review": [
+      "43082069"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/foodborneillness.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Foodborne Illness"
+      },
+      {
+        "url": "https://pubs.acs.org/jafcau/article-lookup/doi/10.1021/acs.jafc.6c14420",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

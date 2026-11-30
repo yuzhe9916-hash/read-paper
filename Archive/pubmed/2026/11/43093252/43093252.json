@@ -1,0 +1,322 @@
+{
+  "identity": {
+    "pmid": "43093252",
+    "doi": "10.3390/ph19111667",
+    "title": "Integrated Multi-Omics Identifies Valproic Acid as a Candidate for Hemophilia A."
+  },
+  "content": {
+    "abstract": "Background/Objectives: Hemophilia A (HA) is caused by coagulation factor VIII (FVIII) deficiency, but its clinical heterogeneity suggests that biological alterations beyond impaired hemostasis may contribute to disease expression. This study aimed to characterize F8 knockout (F8-KO)-associated molecular changes and identify drug repositioning candidates with therapeutic potential for HA. Methods: An F8-KO human umbilical vein endothelial cell model was generated using CRISPR/Cas9 and profiled by RNA sequencing and data-independent acquisition (DIA) proteomics. Integrated multi-omics, enrichment, and protein-protein interaction analyses informed drug repositioning using Connectivity Map (CMap), EpiMed, and DrugBank. Valproic acid (VPA) was evaluated using cell viability assays, RT-qPCR, transcriptomic profiling, and H3K27ac CUT&Tag. Results: Integrated transcriptomic and proteomic analysis identified 113 shared genes with predominantly concordant changes, and network-based analysis prioritized genes involved in endothelial homeostasis and inflammatory regulation. Drug repositioning identified VPA and irbesartan across three screening sources. VPA increased CD274 mRNA expression, partially reversed F8-KO-associated transcriptional alterations, and remodeled H3K27ac-associated regulatory programs involving vascular homeostasis- and inflammation-related pathways. Conclusions: VPA may modulate F8 deficiency-associated endothelial molecular alterations and represents a drug-repositioning candidate for HA. These findings may offer a new perspective for exploring potential therapeutic strategies beyond conventional correction of the coagulation defect.",
+    "keywords": [
+      "CUT&Tag",
+      "H3K27ac",
+      "drug repositioning",
+      "endothelial cells",
+      "factor VIII",
+      "hemophilia A",
+      "multi-omics",
+      "valproic acid"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Tang, Yujie",
+        "Sun, Xin",
+        "Li, Hongyi",
+        "Liu, Pengcheng",
+        "Sun, Xinwei",
+        "Zhao, Peng",
+        "Zhang, Haojun",
+        "Zhou, Wenqian",
+        "Huang, Zhifan",
+        "Lu, Xuechun"
+      ],
+      "short_names": [
+        "Tang Y",
+        "Sun X",
+        "Li H",
+        "Liu P",
+        "Sun X",
+        "Zhao P",
+        "Zhang H",
+        "Zhou W",
+        "Huang Z",
+        "Lu X"
+      ],
+      "auids": [
+        "ORCID: 0009-0002-2776-8602",
+        "ORCID: 0009-0003-5460-0095",
+        "ORCID: 0009-0001-9742-332X"
+      ],
+      "affiliations": [
+        "School of Management, Shanxi Medical University, Taiyuan 030000, China.",
+        "Medical School of Chinese PLA, Beijing 100853, China.",
+        "Medical School of Chinese PLA, Beijing 100853, China.",
+        "School of Management, Shanxi Medical University, Taiyuan 030000, China.",
+        "School of Management, Shanxi Medical University, Taiyuan 030000, China.",
+        "School of Pharmacy, Nanchang University, Nanchang 330038, China.",
+        "School of Management, Shanxi Medical University, Taiyuan 030000, China.",
+        "Medical School of Chinese PLA, Beijing 100853, China.",
+        "Medical School of Chinese PLA, Beijing 100853, China.",
+        "School of Management, Shanxi Medical University, Taiyuan 030000, China.",
+        "Department of Hematology, The Second Medical Center, Chinese PLA General Hospital, Beijing 100000, China.",
+        "National Clinical Research Center for Geriatric Diseases, Beijing 100000, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Tang, Yujie",
+        "short_name": "Tang Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Management, Shanxi Medical University, Taiyuan 030000, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Xin",
+        "short_name": "Sun X",
+        "identifiers": [],
+        "affiliations": [
+          "Medical School of Chinese PLA, Beijing 100853, China."
+        ]
+      },
+      {
+        "full_name": "Li, Hongyi",
+        "short_name": "Li H",
+        "identifiers": [
+          "0009-0002-2776-8602"
+        ],
+        "affiliations": [
+          "Medical School of Chinese PLA, Beijing 100853, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Pengcheng",
+        "short_name": "Liu P",
+        "identifiers": [],
+        "affiliations": [
+          "School of Management, Shanxi Medical University, Taiyuan 030000, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Xinwei",
+        "short_name": "Sun X",
+        "identifiers": [
+          "0009-0003-5460-0095"
+        ],
+        "affiliations": [
+          "School of Management, Shanxi Medical University, Taiyuan 030000, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Peng",
+        "short_name": "Zhao P",
+        "identifiers": [
+          "0009-0001-9742-332X"
+        ],
+        "affiliations": [
+          "School of Pharmacy, Nanchang University, Nanchang 330038, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Haojun",
+        "short_name": "Zhang H",
+        "identifiers": [],
+        "affiliations": [
+          "School of Management, Shanxi Medical University, Taiyuan 030000, China."
+        ]
+      },
+      {
+        "full_name": "Zhou, Wenqian",
+        "short_name": "Zhou W",
+        "identifiers": [],
+        "affiliations": [
+          "Medical School of Chinese PLA, Beijing 100853, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Zhifan",
+        "short_name": "Huang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Medical School of Chinese PLA, Beijing 100853, China."
+        ]
+      },
+      {
+        "full_name": "Lu, Xuechun",
+        "short_name": "Lu X",
+        "identifiers": [],
+        "affiliations": [
+          "School of Management, Shanxi Medical University, Taiyuan 030000, China.",
+          "Department of Hematology, The Second Medical Center, Chinese PLA General Hospital, Beijing 100000, China.",
+          "National Clinical Research Center for Geriatric Diseases, Beijing 100000, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Pharmaceuticals (Basel, Switzerland)"
+    ],
+    "journal_abbrev": [
+      "Pharmaceuticals (Basel)"
+    ],
+    "pub_date": "2026 Oct 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-30 22:44:47"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43093252",
+      "42486346",
+      "43076194",
+      "31785023",
+      "41895505",
+      "37308845",
+      "41859381",
+      "42565562",
+      "42983267",
+      "41611834",
+      "42588699",
+      "41918119",
+      "42024670",
+      "42516950",
+      "26588198",
+      "41158877",
+      "41318344",
+      "42074514",
+      "41865336",
+      "43063789",
+      "42435052",
+      "42709185",
+      "43065562",
+      "41716413",
+      "41699549",
+      "42223712",
+      "42775259",
+      "42233387",
+      "41591671",
+      "43053156",
+      "41601623",
+      "42294721",
+      "42512067",
+      "42981992",
+      "35217482",
+      "41740333",
+      "42454935",
+      "30266498",
+      "42984500",
+      "41371106",
+      "41971124",
+      "42512014",
+      "40767016",
+      "39233012",
+      "42063773",
+      "42948742",
+      "41699749",
+      "42249421",
+      "42811990",
+      "26176629",
+      "42265520",
+      "42847744",
+      "42688381",
+      "42558886",
+      "41986815",
+      "22100532",
+      "37892181",
+      "32781510",
+      "39275128",
+      "42836580",
+      "42123445",
+      "36428936",
+      "42881441",
+      "42682961",
+      "42846532",
+      "43065417",
+      "40916281",
+      "42631563",
+      "43093432",
+      "41599741",
+      "42947827",
+      "39643238",
+      "42205755",
+      "41901341",
+      "42645756",
+      "39665162",
+      "40085348",
+      "41392291",
+      "37886476",
+      "42326009",
+      "41635814",
+      "42935721",
+      "42843589",
+      "42870859",
+      "42650131",
+      "42620267",
+      "40680984",
+      "42643446",
+      "41514467",
+      "42785137",
+      "42794533",
+      "41688931",
+      "42023244",
+      "40317014",
+      "42791380",
+      "40887856",
+      "42423409",
+      "36968612",
+      "36527108",
+      "42409165"
+    ],
+    "review": [
+      "43093252"
+    ],
+    "pmc": [
+      "13806732"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ph19111667",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43093252/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-KRT+Group+B-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1099",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

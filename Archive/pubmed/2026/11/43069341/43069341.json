@@ -1,0 +1,429 @@
+{
+  "identity": {
+    "pmid": "43069341",
+    "doi": "10.1038/s41467-026-79485-7",
+    "title": "Heparan sulfate sulfatases are essential for the patterning of human stem cell-derived midbrain dopaminergic neurons."
+  },
+  "content": {
+    "abstract": "Midbrain dopaminergic neurons (mDA) are selectively lost in Parkinson's disease, driving sustained efforts to generate bona fide mDA neurons from human-induced pluripotent stem cells (iPSCs) for replacement therapy. While morphogen gradients and transcription factors have been extensively studied, extracellular regulators remain largely overlooked. Here, we identify the heparan sulfate-modifying enzymes SULF1 and SULF2 as essential for establishing mDA neuron identity in vitro. Using CRISPR/Cas9-engineered iPSCs, we show that loss of SULF1/2 increases 6-O-sulfated heparan sulfate species and disrupts patterning both at the anteroposterior and dorsoventral axes in human iPSC-derived mDA cultures. Double-knockout cells thus fail to acquire ventral midbrain fates and instead adopt hindbrain, spinal cord and neural crest-like identities as revealed by single-nucleus RNA sequencing. Mechanistically, we partially explain the changed patterning to aberrant FGF signaling and demonstrate that FGF inhibition redirects cells toward midbrain fates, however without restoring ventral identity. These findings establish a critical role for SULF1/2 in mDA neuron in vitro differentiation and uncover a previously unrecognized layer of extracellular control over neural patterning.",
+    "keywords": [],
+    "mesh_terms": [
+      "Humans",
+      "*Mesencephalon/cytology/metabolism",
+      "*Dopaminergic Neurons/cytology/metabolism",
+      "*Sulfotransferases/metabolism/genetics",
+      "Cell Differentiation",
+      "*Induced Pluripotent Stem Cells/cytology/metabolism",
+      "Heparan Sulfate/metabolism",
+      "Body Patterning/genetics",
+      "*Sulfatases/metabolism/genetics",
+      "CRISPR-Cas Systems",
+      "Fibroblast Growth Factors/metabolism",
+      "Neurodevelopment"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Tremolanti, Chiara",
+        "Abaurre, Carmen",
+        "Chien, Yu-Chun",
+        "Gamon, Luke F",
+        "Mitchell, Conor William",
+        "Gout, Evelyne",
+        "Agirre, Eneritz",
+        "Lyu, Guochang",
+        "Karlsson, Richard",
+        "Davies, Michael J",
+        "Castelo-Branco, Goncalo",
+        "Vives, Romain R",
+        "Salto, Carmen",
+        "Marklund, Ulrika",
+        "Miller, Rebecca L",
+        "Turnbull, Jeremy E",
+        "Arenas, Ernest"
+      ],
+      "short_names": [
+        "Tremolanti C",
+        "Abaurre C",
+        "Chien YC",
+        "Gamon LF",
+        "Mitchell CW",
+        "Gout E",
+        "Agirre E",
+        "Lyu G",
+        "Karlsson R",
+        "Davies MJ",
+        "Castelo-Branco G",
+        "Vives RR",
+        "Salto C",
+        "Marklund U",
+        "Miller RL",
+        "Turnbull JE",
+        "Arenas E"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-3113-7099",
+        "ORCID: 0000-0002-7800-2829",
+        "ORCID: 0000-0002-2485-2932",
+        "ORCID: 0000-0001-7894-8035",
+        "ORCID: 0000-0002-5424-6474",
+        "ORCID: 0000-0002-5012-0305",
+        "ORCID: 0000-0003-0448-6135",
+        "ORCID: 0000-0002-5196-6919",
+        "ORCID: 0000-0003-2247-9393",
+        "ORCID: 0000-0003-4295-5449",
+        "ORCID: 0000-0003-1426-1271",
+        "ORCID: 0000-0001-8574-1948",
+        "ORCID: 0000-0002-1791-754X",
+        "ORCID: 0000-0003-0197-6577"
+      ],
+      "affiliations": [
+        "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden. chiara.tremolanti@ki.se.",
+        "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden.",
+        "Copenhagen Center for Glycocalyx Research, Department of Cellular and Molecular Medicine, Faculty of Health Sciences, University of Copenhagen, Copenhagen, Denmark.",
+        "Department of Biomedical Sciences, Panum Institute, University of Copenhagen, Copenhagen, Denmark.",
+        "Department of Clinical Sciences Malmo, Lund University, Clinical Research Centre, Malmo, Sweden.",
+        "Copenhagen Center for Glycocalyx Research, Department of Cellular and Molecular Medicine, Faculty of Health Sciences, University of Copenhagen, Copenhagen, Denmark.",
+        "Univ. Grenoble Alpes, CNRS, CEA, IBS, Grenoble, France.",
+        "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden.",
+        "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden.",
+        "Copenhagen Center for Glycocalyx Research, Department of Cellular and Molecular Medicine, Faculty of Health Sciences, University of Copenhagen, Copenhagen, Denmark.",
+        "Department of Biomedical Sciences, Panum Institute, University of Copenhagen, Copenhagen, Denmark.",
+        "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden.",
+        "Univ. Grenoble Alpes, CNRS, CEA, IBS, Grenoble, France.",
+        "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden.",
+        "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden. ulrika.marklund@ki.se.",
+        "Copenhagen Center for Glycocalyx Research, Department of Cellular and Molecular Medicine, Faculty of Health Sciences, University of Copenhagen, Copenhagen, Denmark.",
+        "Copenhagen Center for Glycocalyx Research, Department of Cellular and Molecular Medicine, Faculty of Health Sciences, University of Copenhagen, Copenhagen, Denmark. turnbull@sund.ku.dk.",
+        "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Tremolanti, Chiara",
+        "short_name": "Tremolanti C",
+        "identifiers": [
+          "0000-0002-3113-7099"
+        ],
+        "affiliations": [
+          "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden. chiara.tremolanti@ki.se."
+        ]
+      },
+      {
+        "full_name": "Abaurre, Carmen",
+        "short_name": "Abaurre C",
+        "identifiers": [
+          "0000-0002-7800-2829"
+        ],
+        "affiliations": [
+          "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Chien, Yu-Chun",
+        "short_name": "Chien YC",
+        "identifiers": [
+          "0000-0002-2485-2932"
+        ],
+        "affiliations": [
+          "Copenhagen Center for Glycocalyx Research, Department of Cellular and Molecular Medicine, Faculty of Health Sciences, University of Copenhagen, Copenhagen, Denmark."
+        ]
+      },
+      {
+        "full_name": "Gamon, Luke F",
+        "short_name": "Gamon LF",
+        "identifiers": [
+          "0000-0001-7894-8035"
+        ],
+        "affiliations": [
+          "Department of Biomedical Sciences, Panum Institute, University of Copenhagen, Copenhagen, Denmark.",
+          "Department of Clinical Sciences Malmö, Lund University, Clinical Research Centre, Malmö, Sweden."
+        ]
+      },
+      {
+        "full_name": "Mitchell, Conor William",
+        "short_name": "Mitchell CW",
+        "identifiers": [],
+        "affiliations": [
+          "Copenhagen Center for Glycocalyx Research, Department of Cellular and Molecular Medicine, Faculty of Health Sciences, University of Copenhagen, Copenhagen, Denmark."
+        ]
+      },
+      {
+        "full_name": "Gout, Evelyne",
+        "short_name": "Gout E",
+        "identifiers": [
+          "0000-0002-5424-6474"
+        ],
+        "affiliations": [
+          "Univ. Grenoble Alpes, CNRS, CEA, IBS, Grenoble, France."
+        ]
+      },
+      {
+        "full_name": "Agirre, Eneritz",
+        "short_name": "Agirre E",
+        "identifiers": [
+          "0000-0002-5012-0305"
+        ],
+        "affiliations": [
+          "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Lyu, Guochang",
+        "short_name": "Lyu G",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Karlsson, Richard",
+        "short_name": "Karlsson R",
+        "identifiers": [
+          "0000-0003-0448-6135"
+        ],
+        "affiliations": [
+          "Copenhagen Center for Glycocalyx Research, Department of Cellular and Molecular Medicine, Faculty of Health Sciences, University of Copenhagen, Copenhagen, Denmark."
+        ]
+      },
+      {
+        "full_name": "Davies, Michael J",
+        "short_name": "Davies MJ",
+        "identifiers": [
+          "0000-0002-5196-6919"
+        ],
+        "affiliations": [
+          "Department of Biomedical Sciences, Panum Institute, University of Copenhagen, Copenhagen, Denmark."
+        ]
+      },
+      {
+        "full_name": "Castelo-Branco, Gonçalo",
+        "short_name": "Castelo-Branco G",
+        "identifiers": [
+          "0000-0003-2247-9393"
+        ],
+        "affiliations": [
+          "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Vivès, Romain R",
+        "short_name": "Vivès RR",
+        "identifiers": [
+          "0000-0003-4295-5449"
+        ],
+        "affiliations": [
+          "Univ. Grenoble Alpes, CNRS, CEA, IBS, Grenoble, France."
+        ]
+      },
+      {
+        "full_name": "Saltó, Carmen",
+        "short_name": "Saltó C",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Marklund, Ulrika",
+        "short_name": "Marklund U",
+        "identifiers": [
+          "0000-0003-1426-1271"
+        ],
+        "affiliations": [
+          "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden. ulrika.marklund@ki.se."
+        ]
+      },
+      {
+        "full_name": "Miller, Rebecca L",
+        "short_name": "Miller RL",
+        "identifiers": [
+          "0000-0001-8574-1948"
+        ],
+        "affiliations": [
+          "Copenhagen Center for Glycocalyx Research, Department of Cellular and Molecular Medicine, Faculty of Health Sciences, University of Copenhagen, Copenhagen, Denmark."
+        ]
+      },
+      {
+        "full_name": "Turnbull, Jeremy E",
+        "short_name": "Turnbull JE",
+        "identifiers": [
+          "0000-0002-1791-754X"
+        ],
+        "affiliations": [
+          "Copenhagen Center for Glycocalyx Research, Department of Cellular and Molecular Medicine, Faculty of Health Sciences, University of Copenhagen, Copenhagen, Denmark. turnbull@sund.ku.dk."
+        ]
+      },
+      {
+        "full_name": "Arenas, Ernest",
+        "short_name": "Arenas E",
+        "identifiers": [
+          "0000-0003-0197-6577"
+        ],
+        "affiliations": [
+          "Laboratory of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature communications"
+    ],
+    "journal_abbrev": [
+      "Nat Commun"
+    ],
+    "pub_date": "2026 Nov 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 05:33",
+    "fetched_at": "2026-11-30 22:46:43"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43069341",
+      "21880784",
+      "21877920",
+      "41194288",
+      "38759646",
+      "23583585",
+      "29321139",
+      "28490013",
+      "30387318",
+      "28552229",
+      "18687675",
+      "42138078",
+      "39383604",
+      "42371392",
+      "26015536",
+      "40071608",
+      "43050158",
+      "38132179",
+      "26842779",
+      "32570916",
+      "31048719",
+      "26764203",
+      "32286126",
+      "27739432",
+      "26448642",
+      "23339195",
+      "23666606",
+      "37366076",
+      "39460716",
+      "23136428",
+      "30656624",
+      "39485283",
+      "32367481",
+      "24287202",
+      "24672756",
+      "22889265",
+      "21822892",
+      "22298771",
+      "43050154",
+      "26424886",
+      "28635509",
+      "22278924",
+      "41486756",
+      "36400027",
+      "38920646",
+      "30656625",
+      "20643830",
+      "43062233",
+      "41151578",
+      "17920055",
+      "33445654",
+      "35700056",
+      "17720696",
+      "20855470",
+      "23950901",
+      "28092083",
+      "26164566",
+      "34052305",
+      "28091566",
+      "24465672",
+      "40346597",
+      "40220093",
+      "24636737",
+      "32825046",
+      "27343168",
+      "33959917",
+      "40604323",
+      "24904172",
+      "38269602",
+      "22622410",
+      "33545081",
+      "18503048",
+      "35053384",
+      "34678205",
+      "27666790",
+      "30656623",
+      "25565353",
+      "28552226",
+      "23352789",
+      "28579395",
+      "40029817",
+      "27716510",
+      "37215566",
+      "42639658",
+      "29512105",
+      "30146491",
+      "31731178",
+      "18213582",
+      "27641647",
+      "42791543",
+      "23933658",
+      "18826576",
+      "28297587",
+      "35334218",
+      "32831313",
+      "28831020",
+      "30227600",
+      "22351753",
+      "26218671",
+      "33528918"
+    ],
+    "review": [
+      "43069341",
+      "26015536",
+      "32570916",
+      "24287202",
+      "40604323",
+      "38269602",
+      "22622410",
+      "25565353",
+      "28552226",
+      "42791543"
+    ],
+    "pmc": [
+      "13789838"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41467-026-79485-7",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43069341/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

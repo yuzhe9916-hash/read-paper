@@ -1,0 +1,409 @@
+{
+  "identity": {
+    "pmid": "43077125",
+    "doi": "10.1007/s00262-026-04536-3",
+    "title": "Expanded NK and fratricide-resistant CD70 CAR-NK cells are potent against patient-derived glioblastoma cells in vitro and in vivo."
+  },
+  "content": {
+    "abstract": "Glioblastoma multiforme (GBM) is a highly aggressive brain tumor characterized by pervasive tumor recurrence and very poor patient survival. While alphabeta T cell-based chimeric antigen receptor (CAR) immunotherapies show efficacy in hematologic malignancies, manufacturing delays and potential fatal immune overactivation have prompted the exploration of alternative cell sources, including natural killer (NK) cells. NK cells represent an emerging cell source due to their potent antigen-independent intrinsic cytotoxicity, self-regulating inhibitory mechanisms, and low risk of graft-versus-host disease. In this study, we expanded peripheral blood NK cells using K562 feeder cells expressing membrane-bound IL-21 (K562-mb-IL-21) to produce highly activated and metabolically robust cells targeting both cell lines and patient-derived GBM tumor cells. Furthermore, our in vitro results demonstrate the broad targeting potential of our expanded NK cells, as they exhibit cytotoxicity against a cell line and patient-derived sample of another aggressive brain tumor, medulloblastoma (MB). To enhance tumor-directed cytotoxicity, we utilized CRISPR/Cas9 and adeno-associated virus-based gene delivery to generate stable anti-CD70 CAR-NK cells. CD70 is a promising target due to its minimal expression in healthy tissues and overexpression in recurrent GBM. However, NK cells gain CD70 surface expression upon expansion, causing anti-CD70 CAR-NK cell fratricide. Subsequently, knocking out the CD70 gene enabled large-scale expansion of anti-CD70 CAR-NK cells that were functional against both in vitro and in vivo GBM models.",
+    "keywords": [
+      "AAV",
+      "Anti-CD70 CAR-NK",
+      "CRISPR/Cas9",
+      "Glioblastoma multiforme",
+      "Medulloblastoma",
+      "NK cells"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Killer Cells, Natural/immunology",
+      "*Glioblastoma/immunology/therapy/pathology",
+      "Animals",
+      "*Receptors, Chimeric Antigen/immunology",
+      "*Immunotherapy, Adoptive/methods",
+      "*CD27 Ligand/immunology/genetics/metabolism",
+      "Mice",
+      "*Brain Neoplasms/immunology/therapy/pathology",
+      "Xenograft Model Antitumor Assays",
+      "K562 Cells",
+      "Cytotoxicity, Immunologic",
+      "Cell Line, Tumor"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Mehboob, Misaal",
+        "Ratsep, Matthew",
+        "Moinuddin, Adnan",
+        "Portillo, Ana",
+        "Vahedi, Fatemeh",
+        "Sookhaklari, Mohammadamin",
+        "Troy, Ella C",
+        "Sezgin, Yasemin",
+        "Shaikh, Vaseem",
+        "Maich, William",
+        "Venugopal, Chitra",
+        "Kararoudi, Meisam Naeimi",
+        "Lee, Dean A",
+        "Singh, Sheila K",
+        "Ashkar, Ali A"
+      ],
+      "short_names": [
+        "Mehboob M",
+        "Ratsep M",
+        "Moinuddin A",
+        "Portillo A",
+        "Vahedi F",
+        "Sookhaklari M",
+        "Troy EC",
+        "Sezgin Y",
+        "Shaikh V",
+        "Maich W",
+        "Venugopal C",
+        "Kararoudi MN",
+        "Lee DA",
+        "Singh SK",
+        "Ashkar AA"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-1139-1468"
+      ],
+      "affiliations": [
+        "McMaster Immunology Research Centre, McMaster University, 1280 Main Street West, MDCL 4015, Hamilton, ON, L8S 4K1, Canada.",
+        "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada.",
+        "McMaster Immunology Research Centre, McMaster University, 1280 Main Street West, MDCL 4015, Hamilton, ON, L8S 4K1, Canada.",
+        "McMaster Immunology Research Centre, McMaster University, 1280 Main Street West, MDCL 4015, Hamilton, ON, L8S 4K1, Canada.",
+        "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada.",
+        "McMaster Immunology Research Centre, McMaster University, 1280 Main Street West, MDCL 4015, Hamilton, ON, L8S 4K1, Canada.",
+        "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada.",
+        "McMaster Immunology Research Centre, McMaster University, 1280 Main Street West, MDCL 4015, Hamilton, ON, L8S 4K1, Canada.",
+        "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada.",
+        "McMaster Immunology Research Centre, McMaster University, 1280 Main Street West, MDCL 4015, Hamilton, ON, L8S 4K1, Canada.",
+        "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada.",
+        "Centre for Childhood Cancer and Blood Diseases, Abigail Wexner Research Institute at Nationwide Children's Hospital, Columbus, OH, USA.",
+        "Medical Scientist Training Program, The Ohio State University College of Medicine, Columbus, OH, USA.",
+        "Centre for Childhood Cancer and Blood Diseases, Abigail Wexner Research Institute at Nationwide Children's Hospital, Columbus, OH, USA.",
+        "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada.",
+        "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada.",
+        "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada.",
+        "Centre for Childhood Cancer and Blood Diseases, Abigail Wexner Research Institute at Nationwide Children's Hospital, Columbus, OH, USA.",
+        "Department of Pediatrics, The Ohio State University, Columbus, OH, USA.",
+        "Cellular Therapy and Cancer Immunotherapy, Nationwide Children's Hospital, Columbus, OH, USA.",
+        "Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA.",
+        "Cellular Therapy and Cancer Immunotherapy, Nationwide Children's Hospital, Columbus, OH, USA.",
+        "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada.",
+        "McMaster Immunology Research Centre, McMaster University, 1280 Main Street West, MDCL 4015, Hamilton, ON, L8S 4K1, Canada. ashkara@mcmaster.ca.",
+        "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada. ashkara@mcmaster.ca."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Mehboob, Misaal",
+        "short_name": "Mehboob M",
+        "identifiers": [],
+        "affiliations": [
+          "McMaster Immunology Research Centre, McMaster University, 1280 Main Street West, MDCL 4015, Hamilton, ON, L8S 4K1, Canada.",
+          "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada."
+        ]
+      },
+      {
+        "full_name": "Rätsep, Matthew",
+        "short_name": "Rätsep M",
+        "identifiers": [],
+        "affiliations": [
+          "McMaster Immunology Research Centre, McMaster University, 1280 Main Street West, MDCL 4015, Hamilton, ON, L8S 4K1, Canada."
+        ]
+      },
+      {
+        "full_name": "Moinuddin, Adnan",
+        "short_name": "Moinuddin A",
+        "identifiers": [],
+        "affiliations": [
+          "McMaster Immunology Research Centre, McMaster University, 1280 Main Street West, MDCL 4015, Hamilton, ON, L8S 4K1, Canada.",
+          "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada."
+        ]
+      },
+      {
+        "full_name": "Portillo, Ana",
+        "short_name": "Portillo A",
+        "identifiers": [],
+        "affiliations": [
+          "McMaster Immunology Research Centre, McMaster University, 1280 Main Street West, MDCL 4015, Hamilton, ON, L8S 4K1, Canada.",
+          "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada."
+        ]
+      },
+      {
+        "full_name": "Vahedi, Fatemeh",
+        "short_name": "Vahedi F",
+        "identifiers": [],
+        "affiliations": [
+          "McMaster Immunology Research Centre, McMaster University, 1280 Main Street West, MDCL 4015, Hamilton, ON, L8S 4K1, Canada.",
+          "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada."
+        ]
+      },
+      {
+        "full_name": "Sookhaklari, Mohammadamin",
+        "short_name": "Sookhaklari M",
+        "identifiers": [],
+        "affiliations": [
+          "McMaster Immunology Research Centre, McMaster University, 1280 Main Street West, MDCL 4015, Hamilton, ON, L8S 4K1, Canada.",
+          "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada."
+        ]
+      },
+      {
+        "full_name": "Troy, Ella C",
+        "short_name": "Troy EC",
+        "identifiers": [],
+        "affiliations": [
+          "Centre for Childhood Cancer and Blood Diseases, Abigail Wexner Research Institute at Nationwide Children's Hospital, Columbus, OH, USA.",
+          "Medical Scientist Training Program, The Ohio State University College of Medicine, Columbus, OH, USA."
+        ]
+      },
+      {
+        "full_name": "Sezgin, Yasemin",
+        "short_name": "Sezgin Y",
+        "identifiers": [],
+        "affiliations": [
+          "Centre for Childhood Cancer and Blood Diseases, Abigail Wexner Research Institute at Nationwide Children's Hospital, Columbus, OH, USA."
+        ]
+      },
+      {
+        "full_name": "Shaikh, Vaseem",
+        "short_name": "Shaikh V",
+        "identifiers": [],
+        "affiliations": [
+          "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada."
+        ]
+      },
+      {
+        "full_name": "Maich, William",
+        "short_name": "Maich W",
+        "identifiers": [],
+        "affiliations": [
+          "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada."
+        ]
+      },
+      {
+        "full_name": "Venugopal, Chitra",
+        "short_name": "Venugopal C",
+        "identifiers": [],
+        "affiliations": [
+          "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada."
+        ]
+      },
+      {
+        "full_name": "Kararoudi, Meisam Naeimi",
+        "short_name": "Kararoudi MN",
+        "identifiers": [],
+        "affiliations": [
+          "Centre for Childhood Cancer and Blood Diseases, Abigail Wexner Research Institute at Nationwide Children's Hospital, Columbus, OH, USA.",
+          "Department of Pediatrics, The Ohio State University, Columbus, OH, USA.",
+          "Cellular Therapy and Cancer Immunotherapy, Nationwide Children's Hospital, Columbus, OH, USA.",
+          "Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA."
+        ]
+      },
+      {
+        "full_name": "Lee, Dean A",
+        "short_name": "Lee DA",
+        "identifiers": [],
+        "affiliations": [
+          "Cellular Therapy and Cancer Immunotherapy, Nationwide Children's Hospital, Columbus, OH, USA."
+        ]
+      },
+      {
+        "full_name": "Singh, Sheila K",
+        "short_name": "Singh SK",
+        "identifiers": [],
+        "affiliations": [
+          "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada."
+        ]
+      },
+      {
+        "full_name": "Ashkar, Ali A",
+        "short_name": "Ashkar AA",
+        "identifiers": [
+          "0000-0003-1139-1468"
+        ],
+        "affiliations": [
+          "McMaster Immunology Research Centre, McMaster University, 1280 Main Street West, MDCL 4015, Hamilton, ON, L8S 4K1, Canada. ashkara@mcmaster.ca.",
+          "Centre for Discovery in Cancer Research, McMaster University, Hamilton, ON, Canada. ashkara@mcmaster.ca."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Cancer immunology, immunotherapy : CII"
+    ],
+    "journal_abbrev": [
+      "Cancer Immunol Immunother"
+    ],
+    "pub_date": "2026 Aug 31",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 17:33",
+    "fetched_at": "2026-11-30 22:46:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43077125",
+      "39367952",
+      "40474210",
+      "42659934",
+      "40592738",
+      "41144785",
+      "40720084",
+      "42894313",
+      "40390054",
+      "41188009",
+      "38331849",
+      "38508081",
+      "40946163",
+      "39793572",
+      "41832583",
+      "40519930",
+      "35017149",
+      "26640245",
+      "43004422",
+      "42729463",
+      "34896980",
+      "37762486",
+      "39285441",
+      "28651374",
+      "40921629",
+      "38564778",
+      "40996786",
+      "38874582",
+      "40047938",
+      "40885188",
+      "32685008",
+      "40821779",
+      "42718816",
+      "29103912",
+      "40873341",
+      "42811988",
+      "39571145",
+      "39240078",
+      "38982561",
+      "42398968",
+      "39952598",
+      "28810809",
+      "39763064",
+      "31798595",
+      "42157284",
+      "41888396",
+      "42378857",
+      "39538038",
+      "38702509",
+      "40707132",
+      "42301527",
+      "39269445",
+      "41280875",
+      "40200253",
+      "34006525",
+      "42434963",
+      "41496551",
+      "40259400",
+      "41344992",
+      "39664387",
+      "35249119",
+      "40518621",
+      "42031691",
+      "42236120",
+      "39095594",
+      "35294525",
+      "39111832",
+      "26155832",
+      "42680202",
+      "42485767",
+      "33717142",
+      "39877353",
+      "38637886",
+      "42204417",
+      "41516373",
+      "39856752",
+      "36845088",
+      "39915004",
+      "39622583",
+      "40102596",
+      "33741730",
+      "28725044",
+      "39963129",
+      "42139908",
+      "32439799",
+      "41957020",
+      "37335916",
+      "41050660",
+      "38964787",
+      "39562005",
+      "39029925",
+      "40046047",
+      "31466914",
+      "30514403",
+      "41845478",
+      "34145792",
+      "32316275",
+      "41882710",
+      "37055320",
+      "42567034"
+    ],
+    "review": [
+      "43077125",
+      "31798595",
+      "39538038",
+      "34145792"
+    ],
+    "pmc": [
+      "13796778"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/braintumors.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Brain Tumors"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43077125/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://dx.doi.org/10.1007/s00262-026-04536-3",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CD70-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1474",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

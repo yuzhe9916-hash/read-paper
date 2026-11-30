@@ -1,0 +1,290 @@
+{
+  "identity": {
+    "pmid": "43092551",
+    "doi": "10.3390/microorganisms14112687",
+    "title": "Analysis of Protein Kinase Interactions in Leishmania mexicana Using CRISPR-Cas9 and Two-Component miniTurbo Proximity Labelling."
+  },
+  "content": {
+    "abstract": "A Leishmania mexicana cell line stably expressing the Leishmania CRISPR-Cas9 system comprising Cas9 endonuclease and T7 RNA polymerase was generated and further modified to express an FRB-FKBP two-component miniTurbo biotin ligase proximity labelling system. These cell lines allowed for the deletion and tagging of LmxMKKK19, a putative MAP kinase kinase kinase, with monomeric NeonGreen or FRB. LmxMKKK19 null mutant promastigotes exhibited no obvious phenotype and were as infective in mouse infection experiments as the parent cell line. However, LmxMKKK19 add-back mutants caused no to minor footpad lesions, suggesting that improperly controlled LmxMKKK19 expression in amastigotes can affect lesion development. LmxM.33.2090, a putative MAP2K (LmxMKK6), was identified as a putative interaction partner of LmxMKKK19 using in vivo proximity biotinylation. Co-localisation using TagRFP-T-tagged LmxM.33.2090 with LmxMKKK19-mNG, proximity labelling using FRB-tagged LmxM.33.2090, and AlphaFold3 modelling supported the interaction of the two kinases in L. mexicana promastigotes. This system shows promise as a useful means to detect transient protein-protein interactions in Leishmania and will aid in linking protein kinases in signalling networks.",
+    "keywords": [
+      "CRISPR-Cas9",
+      "Leishmania mexicana",
+      "MAP kinase signalling pathway",
+      "biotinylation",
+      "mNeonGeen- and TagRFP-T tagging",
+      "miniTurboID",
+      "rapamycin-inducible FRB/FKBP 2C-proximity labelling"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ata, Anil",
+        "Clyne, Bethany",
+        "Simpson, Mark",
+        "Seifi, Fatemeh",
+        "Allagioti, Despoina",
+        "Breen, Lucie",
+        "Burchmore, Richard",
+        "Wiese, Martin"
+      ],
+      "short_names": [
+        "Ata A",
+        "Clyne B",
+        "Simpson M",
+        "Seifi F",
+        "Allagioti D",
+        "Breen L",
+        "Burchmore R",
+        "Wiese M"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-3477-711X",
+        "ORCID: 0009-0003-0817-3512",
+        "ORCID: 0009-0009-9559-0579",
+        "ORCID: 0000-0003-1663-9004",
+        "ORCID: 0000-0003-4493-0835"
+      ],
+      "affiliations": [
+        "Strathclyde Institute of Pharmacy and Biomedical Sciences, University of Strathclyde, Glasgow G4 0RE, UK.",
+        "Strathclyde Institute of Pharmacy and Biomedical Sciences, University of Strathclyde, Glasgow G4 0RE, UK.",
+        "Strathclyde Institute of Pharmacy and Biomedical Sciences, University of Strathclyde, Glasgow G4 0RE, UK.",
+        "Strathclyde Institute of Pharmacy and Biomedical Sciences, University of Strathclyde, Glasgow G4 0RE, UK.",
+        "Strathclyde Institute of Pharmacy and Biomedical Sciences, University of Strathclyde, Glasgow G4 0RE, UK.",
+        "Strathclyde Institute of Pharmacy and Biomedical Sciences, University of Strathclyde, Glasgow G4 0RE, UK.",
+        "School of Infection & Immunity, University of Glasgow, Glasgow G12 8TA, UK.",
+        "Strathclyde Institute of Pharmacy and Biomedical Sciences, University of Strathclyde, Glasgow G4 0RE, UK."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ata, Anıl",
+        "short_name": "Ata A",
+        "identifiers": [
+          "0000-0003-3477-711X"
+        ],
+        "affiliations": [
+          "Strathclyde Institute of Pharmacy and Biomedical Sciences, University of Strathclyde, Glasgow G4 0RE, UK."
+        ]
+      },
+      {
+        "full_name": "Clyne, Bethany",
+        "short_name": "Clyne B",
+        "identifiers": [],
+        "affiliations": [
+          "Strathclyde Institute of Pharmacy and Biomedical Sciences, University of Strathclyde, Glasgow G4 0RE, UK."
+        ]
+      },
+      {
+        "full_name": "Simpson, Mark",
+        "short_name": "Simpson M",
+        "identifiers": [
+          "0009-0003-0817-3512"
+        ],
+        "affiliations": [
+          "Strathclyde Institute of Pharmacy and Biomedical Sciences, University of Strathclyde, Glasgow G4 0RE, UK."
+        ]
+      },
+      {
+        "full_name": "Seifi, Fatemeh",
+        "short_name": "Seifi F",
+        "identifiers": [],
+        "affiliations": [
+          "Strathclyde Institute of Pharmacy and Biomedical Sciences, University of Strathclyde, Glasgow G4 0RE, UK."
+        ]
+      },
+      {
+        "full_name": "Allagioti, Despoina",
+        "short_name": "Allagioti D",
+        "identifiers": [
+          "0009-0009-9559-0579"
+        ],
+        "affiliations": [
+          "Strathclyde Institute of Pharmacy and Biomedical Sciences, University of Strathclyde, Glasgow G4 0RE, UK."
+        ]
+      },
+      {
+        "full_name": "Breen, Lucie",
+        "short_name": "Breen L",
+        "identifiers": [],
+        "affiliations": [
+          "Strathclyde Institute of Pharmacy and Biomedical Sciences, University of Strathclyde, Glasgow G4 0RE, UK."
+        ]
+      },
+      {
+        "full_name": "Burchmore, Richard",
+        "short_name": "Burchmore R",
+        "identifiers": [
+          "0000-0003-1663-9004"
+        ],
+        "affiliations": [
+          "School of Infection & Immunity, University of Glasgow, Glasgow G12 8TA, UK."
+        ]
+      },
+      {
+        "full_name": "Wiese, Martin",
+        "short_name": "Wiese M",
+        "identifiers": [
+          "0000-0003-4493-0835"
+        ],
+        "affiliations": [
+          "Strathclyde Institute of Pharmacy and Biomedical Sciences, University of Strathclyde, Glasgow G4 0RE, UK."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Microorganisms"
+    ],
+    "journal_abbrev": [
+      "Microorganisms"
+    ],
+    "pub_date": "2026 Nov 19",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-30 22:44:47"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43092551",
+      "35228627",
+      "29438445",
+      "15882412",
+      "34858879",
+      "42833553",
+      "39775585",
+      "40131505",
+      "29333442",
+      "16384531",
+      "36437406",
+      "9564044",
+      "31484740",
+      "27311571",
+      "36874584",
+      "31744234",
+      "11770102",
+      "26352010",
+      "30068561",
+      "26199327",
+      "28573017",
+      "28124028",
+      "33166572",
+      "26777406",
+      "34722825",
+      "42283147",
+      "42058176",
+      "39181505",
+      "31455654",
+      "40544728",
+      "33108402",
+      "8459823",
+      "35252020",
+      "15322192",
+      "35154068",
+      "31804757",
+      "21664694",
+      "26991545",
+      "30980304",
+      "41182611",
+      "27716391",
+      "31242261",
+      "25288791",
+      "27220404",
+      "21085614",
+      "19349356",
+      "26399218",
+      "35601102",
+      "20307588",
+      "28742133",
+      "42127156",
+      "37222701",
+      "35159195",
+      "20869991",
+      "31472179",
+      "40488163",
+      "33623024",
+      "32391793",
+      "25156362",
+      "24512642",
+      "16467378",
+      "40049443",
+      "31722993",
+      "7177168",
+      "32221923",
+      "2717219",
+      "33591275",
+      "35472440",
+      "42947871",
+      "37737226",
+      "35138191",
+      "27334583",
+      "7179418",
+      "31909863",
+      "20338198",
+      "18582056",
+      "40790822",
+      "10393812",
+      "2982638",
+      "11087918",
+      "6211617",
+      "2608309",
+      "33276494",
+      "1685870",
+      "33007987",
+      "38127288",
+      "19801421",
+      "29272044",
+      "15338471",
+      "31535972",
+      "40582605",
+      "11241293",
+      "31462973",
+      "35226477",
+      "29476339",
+      "20178803",
+      "36607814",
+      "29805894",
+      "8719878",
+      "17481635"
+    ],
+    "review": [
+      "43092551",
+      "42833553",
+      "35601102",
+      "38127288"
+    ],
+    "pmc": [
+      "13806870"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=microorganisms14112687",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43092551/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

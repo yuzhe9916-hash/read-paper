@@ -1,0 +1,240 @@
+{
+  "identity": {
+    "pmid": "43081974",
+    "doi": "10.1021/acssensors.6c04275",
+    "title": "Volumetric Digital Microsphere Assay Coupling CbAgo-CRISPR/Cas12a and Lens-Free Holography for Salmonella typhimurium Detection."
+  },
+  "content": {
+    "abstract": "Sensitive and precise quantification of foodborne pathogens in complex matrices remains challenging due to inefficient signal conversion, limited volumetric information, and inaccurate counting under dense signal conditions. Here, we develop an integrated digital biosensing platform that combines programmable biochemical amplification, lens-free holographic imaging, and intelligent computational decoding. A CbAgo-CRISPR/Cas12a cascade is employed to convert pathogen DNA signals into discrete microsphere-based digital outputs, while automated lens-free holography preserves three-dimensional spatial information for high-throughput acquisition. A depth-guided Transformer algorithm further enables accurate three-dimensional microsphere localization in dense sensing environments. Using Salmonella typhimurium as a model pathogen, the platform exhibited a linear response from 20 to 107 CFU/mL with a detection limit of 12 CFU/mL. The method showed good selectivity against the tested nontarget bacteria and was further evaluated in spiked chicken, egg, fish, and milk matrices, yielding quantitative results in good agreement with conventional plate counting. These results demonstrate a particle-based volumetric transduction strategy for digital biosensing in complex samples.",
+    "keywords": [
+      "Argonaute",
+      "CRISPR/Cas12a",
+      "Clostridium butyricum",
+      "deep learning",
+      "digital biosensing",
+      "holography"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhan, Chen",
+        "Lu, Peng",
+        "Mao, Xuefei",
+        "Wu, Long",
+        "Chen, Yiping"
+      ],
+      "short_names": [
+        "Zhan C",
+        "Lu P",
+        "Mao X",
+        "Wu L",
+        "Chen Y"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0415-6657",
+        "ORCID: 0000-0003-0212-6419",
+        "ORCID: 0000-0001-9309-2730"
+      ],
+      "affiliations": [
+        "College of Informatics, Huazhong Agricultural University , Wuhan430070, Hubei, China.",
+        "China Tobacco Gene Research Center, Zhengzhou Tobacco Research Institute of CNTC , Zhengzhou450001, Henan, China.",
+        "Institute of Quality Standard and Testing Technology for Agro-products, Chinese Academy of Agricultural Sciences, Key Laboratory of Agro-food Safety and Quality, Ministry of Agriculture and Rural Affairs , Beijing100081, China.",
+        "Baoting Research Institute of Hainan University , Baoting572300, China.",
+        "College of Informatics, Huazhong Agricultural University , Wuhan430070, Hubei, China.",
+        "State Key Laboratory of Marine Food Processing and Safety Control, Dalian Polytechnic University, Dalian116034, Liaoning, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhan, Chen",
+        "short_name": "Zhan C",
+        "identifiers": [],
+        "affiliations": [
+          "College of Informatics, Huazhong Agricultural University , Wuhan430070, Hubei, China."
+        ]
+      },
+      {
+        "full_name": "Lu, Peng",
+        "short_name": "Lu P",
+        "identifiers": [],
+        "affiliations": [
+          "China Tobacco Gene Research Center, Zhengzhou Tobacco Research Institute of CNTC , Zhengzhou450001, Henan, China."
+        ]
+      },
+      {
+        "full_name": "Mao, Xuefei",
+        "short_name": "Mao X",
+        "identifiers": [
+          "0000-0002-0415-6657"
+        ],
+        "affiliations": [
+          "Institute of Quality Standard and Testing Technology for Agro-products, Chinese Academy of Agricultural Sciences, Key Laboratory of Agro-food Safety and Quality, Ministry of Agriculture and Rural Affairs , Beijing100081, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Long",
+        "short_name": "Wu L",
+        "identifiers": [
+          "0000-0003-0212-6419"
+        ],
+        "affiliations": [
+          "Baoting Research Institute of Hainan University , Baoting572300, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Yiping",
+        "short_name": "Chen Y",
+        "identifiers": [
+          "0000-0001-9309-2730"
+        ],
+        "affiliations": [
+          "College of Informatics, Huazhong Agricultural University , Wuhan430070, Hubei, China.",
+          "State Key Laboratory of Marine Food Processing and Safety Control, Dalian Polytechnic University, Dalian116034, Liaoning, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ACS sensors"
+    ],
+    "journal_abbrev": [
+      "ACS Sens"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 11:32",
+    "fetched_at": "2026-11-30 22:45:26"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43081974",
+      "42808823",
+      "38306835",
+      "42258619",
+      "37947312",
+      "41077917",
+      "39575510",
+      "42967794",
+      "42205057",
+      "37996158",
+      "43010390",
+      "42429450",
+      "40865226",
+      "39508638",
+      "42913300",
+      "41955813",
+      "35717841",
+      "40509422",
+      "38134022",
+      "41773916",
+      "40938694",
+      "41990423",
+      "41271253",
+      "38016549",
+      "43038128",
+      "42066605",
+      "37544254",
+      "41794473",
+      "38640680",
+      "36308834",
+      "41757520",
+      "41191401",
+      "39987655",
+      "35609453",
+      "41110137",
+      "42259648",
+      "42576045",
+      "36867551",
+      "40748254",
+      "42269411",
+      "41649358",
+      "35986652",
+      "39888964",
+      "39750018",
+      "39748032",
+      "42878276",
+      "42503780",
+      "41416985",
+      "37851522",
+      "40957828",
+      "41243178",
+      "41167896",
+      "42887957",
+      "36274427",
+      "42937587",
+      "40338215",
+      "39715238",
+      "40540441",
+      "41941439",
+      "38259216",
+      "36005831",
+      "41744691",
+      "39142781",
+      "38128320",
+      "42915910",
+      "41605395",
+      "36512680",
+      "37683439",
+      "42950634",
+      "36372024",
+      "42296867",
+      "40431337",
+      "42858625",
+      "42031193",
+      "40354126",
+      "41435708",
+      "38280789",
+      "41806413",
+      "37421063",
+      "42522597",
+      "36127009",
+      "39192723",
+      "42817868",
+      "33190696",
+      "37658470",
+      "40914019",
+      "42930100",
+      "40921108",
+      "35696867",
+      "42790075",
+      "36496694",
+      "41746183",
+      "42854435",
+      "40143710",
+      "40183844",
+      "42917134",
+      "41257956",
+      "36813454",
+      "40277544",
+      "37523811"
+    ],
+    "review": [
+      "43081974"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/ascefj/article-lookup/doi/10.1021/acssensors.6c04275",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

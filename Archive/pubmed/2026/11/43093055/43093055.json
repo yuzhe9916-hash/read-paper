@@ -1,0 +1,338 @@
+{
+  "identity": {
+    "pmid": "43093055",
+    "doi": "10.3390/pathogens15111150",
+    "title": "Research Progress on Diagnostic Technologies for Major Swine Reproductive Viral Diseases."
+  },
+  "content": {
+    "abstract": "Viral diseases that cause swine reproductive disorders pose severe threats to the global pig industry and result in enormous economic losses worldwide. The high similarity of clinical symptoms, widespread co-infections, and continuous emergence of novel pathogens urgently require rapid and accurate diagnostic strategies to support efficient disease prevention and control. This narrative review summarizes and analyzes the latest advances in diagnostic technologies for major swine reproductive viral pathogens, including Porcine Reproductive and Respiratory Syndrome Virus (PRRSV), Classical Swine Fever Virus (CSFV), Porcine Circovirus (PCV), Pseudorabies Virus (PRV), and Porcine Parvovirus (PPV). We mainly focus on state-of-the-art diagnostic approaches centered on nucleic acid detection and serological identification. In terms of nucleic acid detection, this review elaborates on the technological evolution from conventional Polymerase Chain Reaction (PCR) to real-time quantitative PCR (qPCR) and digital PCR (dPCR), highlighting the critical value of multiplex PCR (mPCR) in differential diagnosis of swine viral diseases. Meanwhile, we summarize widely applicable isothermal amplification techniques, including Loop-Mediated Isothermal Amplification (LAMP) and Recombinase Polymerase Amplification (RPA)/Recombinase-Aided Amplification (RAA), which are highly suitable for point-of-care testing (POCT). Emerging CRISPR-Cas-based diagnostic systems for swine viral detection are also comprehensively discussed. Regarding serological detection, this article systematically reviews diverse Enzyme-Linked Immunosorbent Assay (ELISA) methods and their practical applications in serological antibody monitoring and the Differentiating Infected from Vaccinated Animals (DIVA) strategy. Furthermore, the potential application of Lateral Flow Immunoassay (LFIA) in rapid on-site screening is evaluated. This review aims to provide a comprehensive and up-to-date theoretical reference for the precise prevention and targeted control of swine reproductive viral diseases.",
+    "keywords": [
+      "multiplex detection",
+      "nucleic acid detection",
+      "point-of-care testing",
+      "serological diagnosis",
+      "swine reproductive viral diseases"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "Swine",
+      "*Swine Diseases/diagnosis/virology",
+      "*Virus Diseases/diagnosis/veterinary/virology",
+      "*Molecular Diagnostic Techniques/methods",
+      "Nucleic Acid Amplification Techniques/methods",
+      "Porcine respiratory and reproductive syndrome virus/genetics/isolation & purification",
+      "Rapid Diagnostic Tests"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Hu, Zhiqiang",
+        "Wu, Xianglong",
+        "Yu, Shulin",
+        "He, Huiling",
+        "Guan, Ran",
+        "Yang, Chaoyun",
+        "Chen, Xi",
+        "Huang, Zengwen",
+        "Yan, Guangwen",
+        "Hao, Guiying"
+      ],
+      "short_names": [
+        "Hu Z",
+        "Wu X",
+        "Yu S",
+        "He H",
+        "Guan R",
+        "Yang C",
+        "Chen X",
+        "Huang Z",
+        "Yan G",
+        "Hao G"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-5787-8656",
+        "ORCID: 0000-0001-6190-7958",
+        "ORCID: 0000-0003-3878-910X",
+        "ORCID: 0000-0002-7223-4047"
+      ],
+      "affiliations": [
+        "College of Animal Science, Xichang University, Xichang 615013, China.",
+        "Key Laboratory of Animal Epidemic Disease Detection and Prevention in Panxi District, Xichang University, Xichang 615013, China.",
+        "Liangshan Ecological Breeding Engineering Technology Research Center, Xichang University, Xichang 615013, China.",
+        "Qiandongnan Miao and Dong Autonomous Prefecture Agricultural and Rural Development Center, Kaili 556000, China.",
+        "College of Animal Science, Xichang University, Xichang 615013, China.",
+        "College of Animal Science, Xichang University, Xichang 615013, China.",
+        "College of Animal Science, Xichang University, Xichang 615013, China.",
+        "Key Laboratory of Animal Epidemic Disease Detection and Prevention in Panxi District, Xichang University, Xichang 615013, China.",
+        "College of Animal Science, Xichang University, Xichang 615013, China.",
+        "College of Animal Science, Xichang University, Xichang 615013, China.",
+        "College of Animal Science, Xichang University, Xichang 615013, China.",
+        "College of Animal Science, Xichang University, Xichang 615013, China.",
+        "College of Animal Science, Xichang University, Xichang 615013, China.",
+        "Key Laboratory of Animal Epidemic Disease Detection and Prevention in Panxi District, Xichang University, Xichang 615013, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Hu, Zhiqiang",
+        "short_name": "Hu Z",
+        "identifiers": [],
+        "affiliations": [
+          "College of Animal Science, Xichang University, Xichang 615013, China.",
+          "Key Laboratory of Animal Epidemic Disease Detection and Prevention in Panxi District, Xichang University, Xichang 615013, China.",
+          "Liangshan Ecological Breeding Engineering Technology Research Center, Xichang University, Xichang 615013, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Xianglong",
+        "short_name": "Wu X",
+        "identifiers": [],
+        "affiliations": [
+          "Qiandongnan Miao and Dong Autonomous Prefecture Agricultural and Rural Development Center, Kaili 556000, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Shulin",
+        "short_name": "Yu S",
+        "identifiers": [],
+        "affiliations": [
+          "College of Animal Science, Xichang University, Xichang 615013, China."
+        ]
+      },
+      {
+        "full_name": "He, Huiling",
+        "short_name": "He H",
+        "identifiers": [],
+        "affiliations": [
+          "College of Animal Science, Xichang University, Xichang 615013, China."
+        ]
+      },
+      {
+        "full_name": "Guan, Ran",
+        "short_name": "Guan R",
+        "identifiers": [
+          "0000-0001-5787-8656"
+        ],
+        "affiliations": [
+          "College of Animal Science, Xichang University, Xichang 615013, China.",
+          "Key Laboratory of Animal Epidemic Disease Detection and Prevention in Panxi District, Xichang University, Xichang 615013, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Chaoyun",
+        "short_name": "Yang C",
+        "identifiers": [
+          "0000-0001-6190-7958"
+        ],
+        "affiliations": [
+          "College of Animal Science, Xichang University, Xichang 615013, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Xi",
+        "short_name": "Chen X",
+        "identifiers": [
+          "0000-0003-3878-910X"
+        ],
+        "affiliations": [
+          "College of Animal Science, Xichang University, Xichang 615013, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Zengwen",
+        "short_name": "Huang Z",
+        "identifiers": [
+          "0000-0002-7223-4047"
+        ],
+        "affiliations": [
+          "College of Animal Science, Xichang University, Xichang 615013, China."
+        ]
+      },
+      {
+        "full_name": "Yan, Guangwen",
+        "short_name": "Yan G",
+        "identifiers": [],
+        "affiliations": [
+          "College of Animal Science, Xichang University, Xichang 615013, China."
+        ]
+      },
+      {
+        "full_name": "Hao, Guiying",
+        "short_name": "Hao G",
+        "identifiers": [],
+        "affiliations": [
+          "College of Animal Science, Xichang University, Xichang 615013, China.",
+          "Key Laboratory of Animal Epidemic Disease Detection and Prevention in Panxi District, Xichang University, Xichang 615013, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Pathogens (Basel, Switzerland)"
+    ],
+    "journal_abbrev": [
+      "Pathogens"
+    ],
+    "pub_date": "2026 Nov 3",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-30 22:44:47"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43093055",
+      "39459882",
+      "25102430",
+      "26259690",
+      "36173294",
+      "17975735",
+      "30145179",
+      "41582136",
+      "42033948",
+      "19131259",
+      "28122203",
+      "38653339",
+      "32304349",
+      "42377026",
+      "42107336",
+      "42460575",
+      "33816338",
+      "26706731",
+      "19214728",
+      "26812812",
+      "34854269",
+      "23845855",
+      "34241828",
+      "31541593",
+      "23850717",
+      "31726114",
+      "41745936",
+      "25044282",
+      "32381014",
+      "35812859",
+      "32793160",
+      "25116201",
+      "39817756",
+      "41165357",
+      "27534870",
+      "30947641",
+      "27493138",
+      "22172971",
+      "41925899",
+      "42217635",
+      "40032004",
+      "19931578",
+      "40431732",
+      "41716172",
+      "40284926",
+      "23524252",
+      "38686097",
+      "25241142",
+      "19911264",
+      "40296106",
+      "42001168",
+      "35336998",
+      "21734031",
+      "38668296",
+      "21948286",
+      "36970703",
+      "35042532",
+      "25557628",
+      "40732082",
+      "39773253",
+      "42050530",
+      "40601569",
+      "42892439",
+      "39736028",
+      "18355932",
+      "39182857",
+      "42009546",
+      "20691214",
+      "42758398",
+      "36221092",
+      "39893430",
+      "42944119",
+      "29194985",
+      "29330937",
+      "42753880",
+      "28429132",
+      "41600812",
+      "15288957",
+      "21847756",
+      "28934984",
+      "31443656",
+      "26615807",
+      "35491744",
+      "28690087",
+      "33835201",
+      "41143427",
+      "24300833",
+      "39479279",
+      "42599083",
+      "41212595",
+      "41713039",
+      "40880631",
+      "34997320",
+      "40323293",
+      "30170587",
+      "41875952",
+      "38392016",
+      "38655256",
+      "41813774",
+      "24035936"
+    ],
+    "review": [
+      "43093055",
+      "39459882",
+      "41745936",
+      "41925899",
+      "42217635",
+      "41716172",
+      "36970703",
+      "42892439",
+      "42944119"
+    ],
+    "pmc": [
+      "13806572"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=pathogens15111150",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/viralinfections.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Viral Infections"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43093055/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

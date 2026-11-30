@@ -1,0 +1,196 @@
+{
+  "identity": {
+    "pmid": "43100519",
+    "doi": "10.64898/2026.11.18.767389",
+    "title": "RapidGLM: genome-scale differential expression, CRISPR screen and eQTL analysis."
+  },
+  "content": {
+    "abstract": "Genome-scale differential expression, CRISPR screen and expression QTL analyses fit millions of count regressions and estimate p -values from billions of random draws. RapidGLM, a C++ library, makes both steps fast, with Newton fits specialized to count models and draws made in batches. Its DESeq2, edgeR, SCEPTRE and cis-QTL analyses agree with the reference tools and run 2.5-17.8 times faster on the same cores. On one compute node, a CRISPR screen's 28.0 million tests took SCEPTRE 11.6 hours and RapidGLM 44 minutes, or 2.8 hours with more accurate small p -values. RapidGLM is MIT-licensed, with C, Python, R and command-line interfaces.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Hung, Ling-Hong",
+        "Yeung, Ka Yee"
+      ],
+      "short_names": [
+        "Hung LH",
+        "Yeung KY"
+      ],
+      "auids": [],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Hung, Ling-Hong",
+        "short_name": "Hung LH",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Yeung, Ka Yee",
+        "short_name": "Yeung KY",
+        "identifiers": [],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 11:30",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43100519",
+      "36321557",
+      "27280887",
+      "22492648",
+      "34605806",
+      "34930414",
+      "40551108",
+      "25337456",
+      "25653314",
+      "27956228",
+      "30987590",
+      "43040032",
+      "28189567",
+      "41810371",
+      "38824563",
+      "31849020",
+      "35905712",
+      "40795361",
+      "31998368",
+      "31849005",
+      "42995228",
+      "32441252",
+      "31373614",
+      "35725382",
+      "32000679",
+      "41656803",
+      "42578716",
+      "32790868",
+      "41278773",
+      "32926374",
+      "15781693",
+      "37288323",
+      "27980643",
+      "33036552",
+      "36596724",
+      "21070652",
+      "22253876",
+      "29186329",
+      "29491871",
+      "20950486",
+      "24266924",
+      "38076815",
+      "36541895",
+      "21718468",
+      "23825689",
+      "37254060",
+      "25474530",
+      "42441585",
+      "37503151",
+      "21535883",
+      "34709614",
+      "42817972",
+      "32720149",
+      "25431350",
+      "29976198",
+      "32053108",
+      "29467456",
+      "34158393",
+      "42079139",
+      "22865126",
+      "38426351",
+      "34277363",
+      "34015824",
+      "31028652",
+      "35183100",
+      "28505156",
+      "42999589",
+      "38773772",
+      "42539206",
+      "28868328",
+      "35337265",
+      "20849587",
+      "41715004",
+      "34097369",
+      "31744472",
+      "33330918",
+      "18757926",
+      "30612741",
+      "39634274",
+      "31795937",
+      "19112506",
+      "41637157",
+      "30283144",
+      "39565903",
+      "32961112",
+      "31850069",
+      "29554873",
+      "42465367",
+      "17233901",
+      "33847986",
+      "42695107",
+      "38309959",
+      "25246651",
+      "36606898",
+      "27260494",
+      "24860646",
+      "31494246",
+      "38405814",
+      "33936159",
+      "21196521"
+    ],
+    "review": [
+      "43100519",
+      "36321557",
+      "43040032",
+      "31849005",
+      "34097369"
+    ],
+    "pmc": [
+      "13803367"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43100519/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.11.18.767389",
+        "provider": "Cold Spring Harbor Laboratory",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

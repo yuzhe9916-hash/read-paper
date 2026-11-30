@@ -1,0 +1,324 @@
+{
+  "identity": {
+    "pmid": "43106738",
+    "doi": "10.1002/jimd.70278",
+    "title": "ABCD1 Deficiency Impairs Autophagic-Lysosomal Lipid Turnover, Contributing to Cholesteryl Ester Accumulation in X-Linked Adrenoleukodystrophy."
+  },
+  "content": {
+    "abstract": "ABCD1 is a peroxisomal membrane transporter that mediates the import of VLCFA-CoAs into peroxisomes for beta-oxidation, and its deficiency causes X-linked adrenoleukodystrophy (X-ALD; OMIM #300100). In addition to VLCFA accumulation, abnormal cholesteryl ester (CE) accumulation is a prominent feature of X-ALD brain lesions; however, the mechanisms responsible for this lipid storage phenotype remain poorly understood. Using CRISPR/Cas9-mediated ABCD1-knockout HeLa cells, we investigated cellular mechanisms contributing to CE accumulation. ABCD1-deficient HeLa cells displayed increased CE content and lipid droplet (LD) accumulation. In addition, they exhibited impaired autophagic flux and evidence of lysosomal dysfunction, together with a modest increase in SOAT1-dependent cholesterol esterification. These findings suggest that impaired autophagic-lysosomal degradation of LD-associated lipids contributes to CE accumulation in ABCD1 deficiency, providing new insight into the mechanisms underlying lipid storage abnormalities in X-ALD.",
+    "keywords": [
+      "ABCD1",
+      "VLCFA",
+      "X-linked adrenoleukodystrophy",
+      "cholesteryl ester",
+      "lipid droplets",
+      "lipophagy"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Cholesterol Esters/metabolism",
+      "*Adrenoleukodystrophy/metabolism/genetics",
+      "*Autophagy/genetics",
+      "*Lysosomes/metabolism",
+      "*ATP Binding Cassette Transporter, Subfamily D, Member 1/genetics/deficiency/metabolism",
+      "HeLa Cells",
+      "*Lipid Metabolism",
+      "Lipid Droplets/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Morita, Masashi",
+        "Ueda, Junna",
+        "Sato, Mei",
+        "Asakura, Reina",
+        "Yamada, Yoshitaro",
+        "Miyazawa, Miyu",
+        "Tomita, Isamu",
+        "Watanabe, Shiro",
+        "Kuniishi, Mari Hikosaka",
+        "So, Takanori"
+      ],
+      "short_names": [
+        "Morita M",
+        "Ueda J",
+        "Sato M",
+        "Asakura R",
+        "Yamada Y",
+        "Miyazawa M",
+        "Tomita I",
+        "Watanabe S",
+        "Kuniishi MH",
+        "So T"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-2333-2190",
+        "ORCID: 0000-0003-4435-6992",
+        "ORCID: 0000-0003-3004-8526"
+      ],
+      "affiliations": [
+        "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan.",
+        "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan.",
+        "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan.",
+        "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan.",
+        "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan.",
+        "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan.",
+        "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan.",
+        "Department of Technical Assistance, Research Promotion Organization, University of Toyama, Toyama, Japan.",
+        "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan.",
+        "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Morita, Masashi",
+        "short_name": "Morita M",
+        "identifiers": [
+          "0000-0003-2333-2190"
+        ],
+        "affiliations": [
+          "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan."
+        ]
+      },
+      {
+        "full_name": "Ueda, Junna",
+        "short_name": "Ueda J",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan."
+        ]
+      },
+      {
+        "full_name": "Sato, Mei",
+        "short_name": "Sato M",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan."
+        ]
+      },
+      {
+        "full_name": "Asakura, Reina",
+        "short_name": "Asakura R",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan."
+        ]
+      },
+      {
+        "full_name": "Yamada, Yoshitaro",
+        "short_name": "Yamada Y",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan."
+        ]
+      },
+      {
+        "full_name": "Miyazawa, Miyu",
+        "short_name": "Miyazawa M",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan."
+        ]
+      },
+      {
+        "full_name": "Tomita, Isamu",
+        "short_name": "Tomita I",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan."
+        ]
+      },
+      {
+        "full_name": "Watanabe, Shiro",
+        "short_name": "Watanabe S",
+        "identifiers": [
+          "0000-0003-4435-6992"
+        ],
+        "affiliations": [
+          "Department of Technical Assistance, Research Promotion Organization, University of Toyama, Toyama, Japan."
+        ]
+      },
+      {
+        "full_name": "Kuniishi, Mari Hikosaka",
+        "short_name": "Kuniishi MH",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan."
+        ]
+      },
+      {
+        "full_name": "So, Takanori",
+        "short_name": "So T",
+        "identifiers": [
+          "0000-0003-3004-8526"
+        ],
+        "affiliations": [
+          "Laboratory of Molecular Cell Biology, Graduate School of Medicine and Pharmaceutical Sciences, University of Toyama, Toyama, Japan."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of inherited metabolic disease"
+    ],
+    "journal_abbrev": [
+      "J Inherit Metab Dis"
+    ],
+    "pub_date": "2027 Jan",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/29 08:18",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43106738",
+      "37759733",
+      "42469918",
+      "23671276",
+      "25255441",
+      "30769094",
+      "24363066",
+      "42098404",
+      "42245638",
+      "29469952",
+      "25583114",
+      "37331971",
+      "23318275",
+      "32075856",
+      "12374760",
+      "40428412",
+      "25393703",
+      "30544401",
+      "36207570",
+      "22521832",
+      "36971991",
+      "11992258",
+      "12509471",
+      "39704488",
+      "21891797",
+      "41041882",
+      "33690217",
+      "41177236",
+      "35681537",
+      "11592822",
+      "15772093",
+      "12719378",
+      "20626744",
+      "32017990",
+      "17532287",
+      "23604518",
+      "34560537",
+      "34946879",
+      "17603264",
+      "35510808",
+      "25592337",
+      "36983033",
+      "42310927",
+      "34716609",
+      "32207279",
+      "32359032",
+      "27779191",
+      "26849413",
+      "35013584",
+      "16213491",
+      "18723473",
+      "35764327",
+      "33332637",
+      "11063720",
+      "41376284",
+      "33057430",
+      "22447153",
+      "39386423",
+      "38146202",
+      "20626745",
+      "22483867",
+      "20166112",
+      "21039332",
+      "22493507",
+      "27425035",
+      "36528616",
+      "40770403",
+      "17828604",
+      "26454440",
+      "11739809",
+      "38640304",
+      "15800013",
+      "29860501",
+      "22280810",
+      "42036046",
+      "38034003",
+      "42603216",
+      "14759639",
+      "18757502",
+      "21209459",
+      "31665121",
+      "17092750",
+      "31074578",
+      "31777199",
+      "41094371",
+      "9418970",
+      "28911205",
+      "40004040",
+      "28919002",
+      "18344354",
+      "21453200",
+      "35790794",
+      "31184821",
+      "34069712",
+      "36328509",
+      "26686776",
+      "10196381",
+      "17202797",
+      "12048192",
+      "41373793"
+    ],
+    "review": [
+      "43106738",
+      "42469918",
+      "40428412",
+      "20626744",
+      "17532287",
+      "34560537",
+      "17603264",
+      "34716609",
+      "20626745",
+      "22483867",
+      "21039332",
+      "38034003",
+      "17092750",
+      "41094371",
+      "17202797"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/jimd.70278",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-FOXC2-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

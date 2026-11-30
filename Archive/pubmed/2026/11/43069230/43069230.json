@@ -1,0 +1,311 @@
+{
+  "identity": {
+    "pmid": "43069230",
+    "doi": "10.1038/s41597-026-08050-0",
+    "title": "Transcriptomic Profiles of Human Pluripotent Stem Cell Lines Harboring Circadian Clock Gene Mutations."
+  },
+  "content": {
+    "abstract": "Circadian rhythms are driven by transcriptional-translational feedback loops (TTFLs) involving core regulators such as CLOCK, BMAL1, and REV-ERBs (NR1D1 and NR1D2), which mediate rhythmic transcription through E-box- and RRE-dependent mechanisms. Although pluripotent embryonic stem cells (ESCs) express core clock components, they do not exhibit functional circadian oscillations, suggesting additional circadian-independent roles for these factors. Here, we present CRISPR/Cas9-engineered human ESC lines carrying targeted truncations in CLOCK, BMAL1, NR1D1, and/or NR1D2, together with their transcriptomic datasets. The mutant lines showed genotype-specific transcriptomic alterations while largely preserving expression of pluripotency-associated genes. These resources provide a platform for investigating non-canonical functions of circadian clock components in human pluripotent cells and for future studies of circadian gene networks in differentiated human cell types and organoid systems.",
+    "keywords": [],
+    "mesh_terms": [
+      "Humans",
+      "*Circadian Clocks/genetics",
+      "*Transcriptome",
+      "*Pluripotent Stem Cells",
+      "*Mutation",
+      "CLOCK Proteins/genetics",
+      "Cell Line",
+      "CRISPR-Cas Systems"
+    ],
+    "pub_types": [
+      "Dataset",
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Park, Eunjeong",
+        "Lee, Yeonhee",
+        "Cho, Hana",
+        "Kim, Namhee",
+        "Yoon, Da Eun",
+        "Kim, Hyun Jung",
+        "Geum, Dongho",
+        "Chung, Sooyoung",
+        "Son, Gi Hoon"
+      ],
+      "short_names": [
+        "Park E",
+        "Lee Y",
+        "Cho H",
+        "Kim N",
+        "Yoon DE",
+        "Kim HJ",
+        "Geum D",
+        "Chung S",
+        "Son GH"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Biomedical Sciences, College of Medicine, Korea University, Seoul, 02841, Republic of Korea.",
+        "Department of Legal Medicine, College of Medicine, Korea University, Seoul, 02841, Republic of Korea.",
+        "Department of Biomedical Sciences, College of Medicine, Korea University, Seoul, 02841, Republic of Korea.",
+        "Department of Anatomy, College of Medicine, Korea University, Seoul, 02841, Republic of Korea.",
+        "Department of Biomedical Sciences, College of Medicine, Korea University, Seoul, 02841, Republic of Korea.",
+        "Department of Legal Medicine, College of Medicine, Korea University, Seoul, 02841, Republic of Korea.",
+        "Department of Biomedical Sciences, College of Medicine, Korea University, Seoul, 02841, Republic of Korea.",
+        "Research Institute for Veterinary Science, College of Veterinary Medicine, Seoul National University, Seoul, 08826, Republic of Korea.",
+        "Department of Biomedical Sciences, College of Medicine, Korea University, Seoul, 02841, Republic of Korea.",
+        "Department of Anatomy, College of Medicine, Korea University, Seoul, 02841, Republic of Korea.",
+        "Department of Biomedical Sciences, College of Medicine, Korea University, Seoul, 02841, Republic of Korea.",
+        "Department of Brain and Cognitive Sciences, Scranton College, Ewha Womans University, Seoul, 03760, Republic of Korea.",
+        "Department of Biomedical Sciences, College of Medicine, Korea University, Seoul, 02841, Republic of Korea. songh@korea.ac.kr.",
+        "Department of Legal Medicine, College of Medicine, Korea University, Seoul, 02841, Republic of Korea. songh@korea.ac.kr."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Park, Eunjeong",
+        "short_name": "Park E",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Medicine, Korea University, Seoul, 02841, Republic of Korea.",
+          "Department of Legal Medicine, College of Medicine, Korea University, Seoul, 02841, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Lee, Yeonhee",
+        "short_name": "Lee Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Medicine, Korea University, Seoul, 02841, Republic of Korea.",
+          "Department of Anatomy, College of Medicine, Korea University, Seoul, 02841, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Cho, Hana",
+        "short_name": "Cho H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Medicine, Korea University, Seoul, 02841, Republic of Korea.",
+          "Department of Legal Medicine, College of Medicine, Korea University, Seoul, 02841, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Kim, Namhee",
+        "short_name": "Kim N",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Medicine, Korea University, Seoul, 02841, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Yoon, Da Eun",
+        "short_name": "Yoon DE",
+        "identifiers": [],
+        "affiliations": [
+          "Research Institute for Veterinary Science, College of Veterinary Medicine, Seoul National University, Seoul, 08826, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Kim, Hyun Jung",
+        "short_name": "Kim HJ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Medicine, Korea University, Seoul, 02841, Republic of Korea.",
+          "Department of Anatomy, College of Medicine, Korea University, Seoul, 02841, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Geum, Dongho",
+        "short_name": "Geum D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Medicine, Korea University, Seoul, 02841, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Chung, Sooyoung",
+        "short_name": "Chung S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Brain and Cognitive Sciences, Scranton College, Ewha Womans University, Seoul, 03760, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Son, Gi Hoon",
+        "short_name": "Son GH",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Medicine, Korea University, Seoul, 02841, Republic of Korea. songh@korea.ac.kr.",
+          "Department of Legal Medicine, College of Medicine, Korea University, Seoul, 02841, Republic of Korea. songh@korea.ac.kr."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Scientific data"
+    ],
+    "journal_abbrev": [
+      "Sci Data"
+    ],
+    "pub_date": "2026 Aug 6",
+    "pub_year": "2026",
+    "pub_types": [
+      "Dataset",
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 05:33",
+    "fetched_at": "2026-11-30 22:46:43"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43069230",
+      "27664156",
+      "32241200",
+      "40214471",
+      "31585206",
+      "32284355",
+      "35240497",
+      "35999195",
+      "31455674",
+      "26511603",
+      "26394143",
+      "26037310",
+      "28827343",
+      "23155474",
+      "31308426",
+      "37421441",
+      "34534703",
+      "26961881",
+      "38805270",
+      "31368392",
+      "25238854",
+      "24327317",
+      "40854106",
+      "36376366",
+      "25007071",
+      "25512305",
+      "33452134",
+      "38255844",
+      "38189848",
+      "26692477",
+      "18454201",
+      "41313716",
+      "28536247",
+      "38396740",
+      "40726316",
+      "38183795",
+      "34341001",
+      "39753096",
+      "22960268",
+      "34807912",
+      "25228643",
+      "23189207",
+      "36190119",
+      "36126370",
+      "30803307",
+      "40526442",
+      "37551686",
+      "36415204",
+      "27022680",
+      "32352975",
+      "23131081",
+      "29300726",
+      "29305918",
+      "24674978",
+      "22627494",
+      "41108717",
+      "29258993",
+      "26980725",
+      "31560728",
+      "40500965",
+      "26439128",
+      "22961668",
+      "21364973",
+      "27171500",
+      "41866513",
+      "27489346",
+      "26527095",
+      "22031781",
+      "20345751",
+      "29894471",
+      "39515644",
+      "20930143",
+      "41186576",
+      "40931039",
+      "35894384",
+      "41854797",
+      "34162762",
+      "41116204",
+      "32830431",
+      "27081298",
+      "34234015",
+      "34332958",
+      "38871615",
+      "26243628",
+      "35579906",
+      "23580255",
+      "36284122",
+      "12897057",
+      "35478603",
+      "39370744",
+      "34301769",
+      "30811401",
+      "42293739",
+      "42554224",
+      "28254568",
+      "28250106",
+      "31773385",
+      "35188462",
+      "35806003",
+      "36748191"
+    ],
+    "review": [
+      "43069230",
+      "40854106",
+      "25512305",
+      "41313716",
+      "38396740",
+      "34341001",
+      "39753096",
+      "36126370",
+      "36415204",
+      "29305918",
+      "41108717",
+      "29258993",
+      "40500965",
+      "41866513",
+      "41854797",
+      "41116204",
+      "38871615"
+    ],
+    "pmc": [
+      "13789890"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41597-026-08050-0",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43069230/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

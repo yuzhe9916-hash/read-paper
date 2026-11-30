@@ -1,0 +1,692 @@
+{
+  "identity": {
+    "pmid": "43100512",
+    "doi": "10.64898/2026.11.15.766341",
+    "title": "Brain disorder mechanisms and therapeutic targets identified from developmental, cell-specific gene regulation."
+  },
+  "content": {
+    "abstract": "Genetic variation influences brain physiology and disease across cell types and development. We integrated whole-genome sequencing, bulk RNA sequencing, and single-nucleus multiome profiling from 231 human dorsolateral prefrontal cortex donors spanning six postconceptional weeks to 92 years. Across 24 brain-related traits, neurodevelopmental and psychiatric genetic risk was enriched in neuronal transcriptomic and chromatin profiles, whereas neurodegenerative risk was enriched in microglia. Thousands of expression, chromatin accessibility, and splicing quantitative trait loci revealed developmental and cell-type-specific regulatory effects. Colocalization linked multiple sclerosis risk to AHI1 expression in prenatal neurons and problematic alcohol use to GPX1 expression in postnatal glia. Leveraging dynamic cis-regulatory elements, we identified therapeutic candidates for haploinsufficient neurodevelopmental disorders, including a SOX5 enhancer whose CRISPR activation increased transcript and protein abundance. Together, these findings establish a publicly accessible genomic resource for resolving the developmental and cellular contexts of genetic risk and identifying therapeutic targets in the human brain. HIGHLIGHTS: Biology : Chromatin and expression analyses reveal cell-type and developmental dynamics of brain disorder genes and variants. Atlas : Cell-type-resolved QTLs reveal dynamic genetic regulation during brain development. Mechanisms : Prenatal neuronal eQTLs implicate AHI1 in multiple sclerosis mechanisms. Therapy : CRISPR activation of an enhancer increases SOX5 mRNA and protein expression. Resource : BrainVar website enables interactive exploration of genetic regulation during brain development.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Rohani, Narjes",
+        "Kovner, Rothem",
+        "Liu, Yuting",
+        "Garcia-Guerra, Antonio",
+        "Markati, Theodora",
+        "Kim, Soo-Whee",
+        "Kim, Yujin",
+        "Xu, Qi",
+        "Wigdor, Emilie M",
+        "Weiss, Jakob",
+        "Lalli, Joseph L",
+        "Dong, Shan",
+        "Nadkarni, Anandita",
+        "Wang, Xuran",
+        "Klei, Lambertus",
+        "Pochareddy, Sirisha",
+        "Speckhard-Pasque, Daniel",
+        "Dema, Chimmi",
+        "Canosa, Sandra",
+        "Cho, Hyesun",
+        "Deveau-French, Ashley",
+        "Gordon, Gracie",
+        "Griffiths, Michael",
+        "Jaisingh, Karan",
+        "Kachko, Joy",
+        "Kathail, Pooja",
+        "Li, Mingli",
+        "Liang, Dan",
+        "Ljungdahl, Alicia",
+        "Ma, Shaojie",
+        "Makkar, Ruhani",
+        "Page, Nicholas F",
+        "Sliby, Alexa-Nicole",
+        "Zhang, Menglei",
+        "Zhao, Xuefang",
+        "Adle-Biassette, Homa",
+        "Ye, Chun Jimmie",
+        "Brand, Harrison",
+        "Talkowski, Michael E",
+        "De Jager, Philip L",
+        "Werling, Donna M",
+        "Girgenti, Matthew J",
+        "Rinaldi, Carlo",
+        "Devlin, Bernie",
+        "Roeder, Kathryn",
+        "Sestan, Nenad",
+        "Sanders, Stephan J"
+      ],
+      "short_names": [
+        "Rohani N",
+        "Kovner R",
+        "Liu Y",
+        "Garcia-Guerra A",
+        "Markati T",
+        "Kim SW",
+        "Kim Y",
+        "Xu Q",
+        "Wigdor EM",
+        "Weiss J",
+        "Lalli JL",
+        "Dong S",
+        "Nadkarni A",
+        "Wang X",
+        "Klei L",
+        "Pochareddy S",
+        "Speckhard-Pasque D",
+        "Dema C",
+        "Canosa S",
+        "Cho H",
+        "Deveau-French A",
+        "Gordon G",
+        "Griffiths M",
+        "Jaisingh K",
+        "Kachko J",
+        "Kathail P",
+        "Li M",
+        "Liang D",
+        "Ljungdahl A",
+        "Ma S",
+        "Makkar R",
+        "Page NF",
+        "Sliby AN",
+        "Zhang M",
+        "Zhao X",
+        "Adle-Biassette H",
+        "Ye CJ",
+        "Brand H",
+        "Talkowski ME",
+        "De Jager PL",
+        "Werling DM",
+        "Girgenti MJ",
+        "Rinaldi C",
+        "Devlin B",
+        "Roeder K",
+        "Sestan N",
+        "Sanders SJ"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-4441-9359",
+        "ORCID: 0000-0002-3874-8888",
+        "ORCID: 0000-0001-8380-2882",
+        "ORCID: 0000-0003-1350-3558",
+        "ORCID: 0000-0003-0115-264X",
+        "ORCID: 0009-0001-8033-9201",
+        "ORCID: 0009-0009-6338-1895",
+        "ORCID: 0000-0003-1127-6523",
+        "ORCID: 0000-0002-2370-0128",
+        "ORCID: 0000-0002-3879-0568",
+        "ORCID: 0000-0003-4703-0461",
+        "ORCID: 0000-0001-9130-0225",
+        "ORCID: 0009-0002-1490-584X",
+        "ORCID: 0000-0002-6755-0520",
+        "ORCID: 0000-0003-4524-4968",
+        "ORCID: 0000-0002-9505-8090",
+        "ORCID: 0009-0006-0222-0180",
+        "ORCID: 0009-0003-0470-6473",
+        "ORCID: 0000-0003-1254-768X",
+        "ORCID: 0009-0006-2655-8602",
+        "ORCID: 0000-0003-4321-9187",
+        "ORCID: 0009-0009-6843-1150",
+        "ORCID: 0009-0001-8704-0093",
+        "ORCID: 0009-0000-8209-3826",
+        "ORCID: 0000-0001-8860-0753",
+        "ORCID: 0000-0001-7407-3139",
+        "ORCID: 0000-0002-3742-7003",
+        "ORCID: 0000-0002-8782-3047",
+        "ORCID: 0000-0001-7173-5408",
+        "ORCID: 0009-0004-2288-6815",
+        "ORCID: 0009-0007-0418-7377",
+        "ORCID: 0000-0003-4036-9577",
+        "ORCID: 0000-0001-9446-8306",
+        "ORCID: 0000-0001-6560-3783",
+        "ORCID: 0000-0003-2889-0992",
+        "ORCID: 0000-0002-8057-2505",
+        "ORCID: 0000-0001-7731-0873",
+        "ORCID: 0000-0003-1647-326X",
+        "ORCID: 0000-0002-8307-6638",
+        "ORCID: 0000-0003-2524-4290",
+        "ORCID: 0000-0002-8869-6254",
+        "ORCID: 0000-0003-0966-9619",
+        "ORCID: 0000-0001-9112-5148"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Rohani, Narjes",
+        "short_name": "Rohani N",
+        "identifiers": [
+          "0000-0003-4441-9359"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Kovner, Rothem",
+        "short_name": "Kovner R",
+        "identifiers": [
+          "0000-0002-3874-8888"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Liu, Yuting",
+        "short_name": "Liu Y",
+        "identifiers": [
+          "0000-0001-8380-2882"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Garcia-Guerra, Antonio",
+        "short_name": "Garcia-Guerra A",
+        "identifiers": [
+          "0000-0003-1350-3558"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Markati, Theodora",
+        "short_name": "Markati T",
+        "identifiers": [
+          "0000-0003-0115-264X"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Kim, Soo-Whee",
+        "short_name": "Kim SW",
+        "identifiers": [
+          "0009-0001-8033-9201"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Kim, Yujin",
+        "short_name": "Kim Y",
+        "identifiers": [
+          "0009-0009-6338-1895"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Xu, Qi",
+        "short_name": "Xu Q",
+        "identifiers": [
+          "0000-0003-1127-6523"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Wigdor, Emilie M",
+        "short_name": "Wigdor EM",
+        "identifiers": [
+          "0000-0002-2370-0128"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Weiss, Jakob",
+        "short_name": "Weiss J",
+        "identifiers": [
+          "0000-0002-3879-0568"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Lalli, Joseph L",
+        "short_name": "Lalli JL",
+        "identifiers": [
+          "0000-0003-4703-0461"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Dong, Shan",
+        "short_name": "Dong S",
+        "identifiers": [
+          "0000-0001-9130-0225"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Nadkarni, Anandita",
+        "short_name": "Nadkarni A",
+        "identifiers": [
+          "0009-0002-1490-584X"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Wang, Xuran",
+        "short_name": "Wang X",
+        "identifiers": [
+          "0000-0002-6755-0520"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Klei, Lambertus",
+        "short_name": "Klei L",
+        "identifiers": [
+          "0000-0003-4524-4968"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Pochareddy, Sirisha",
+        "short_name": "Pochareddy S",
+        "identifiers": [
+          "0000-0002-9505-8090"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Speckhard-Pasque, Daniel",
+        "short_name": "Speckhard-Pasque D",
+        "identifiers": [
+          "0009-0006-0222-0180"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Dema, Chimmi",
+        "short_name": "Dema C",
+        "identifiers": [
+          "0009-0003-0470-6473"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Canosa, Sandra",
+        "short_name": "Canosa S",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Cho, Hyesun",
+        "short_name": "Cho H",
+        "identifiers": [
+          "0000-0003-1254-768X"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Deveau-French, Ashley",
+        "short_name": "Deveau-French A",
+        "identifiers": [
+          "0009-0006-2655-8602"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Gordon, Gracie",
+        "short_name": "Gordon G",
+        "identifiers": [
+          "0000-0003-4321-9187"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Griffiths, Michael",
+        "short_name": "Griffiths M",
+        "identifiers": [
+          "0009-0009-6843-1150"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Jaisingh, Karan",
+        "short_name": "Jaisingh K",
+        "identifiers": [
+          "0009-0001-8704-0093"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Kachko, Joy",
+        "short_name": "Kachko J",
+        "identifiers": [
+          "0009-0000-8209-3826"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Kathail, Pooja",
+        "short_name": "Kathail P",
+        "identifiers": [
+          "0000-0001-8860-0753"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Li, Mingli",
+        "short_name": "Li M",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Liang, Dan",
+        "short_name": "Liang D",
+        "identifiers": [
+          "0000-0001-7407-3139"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Ljungdahl, Alicia",
+        "short_name": "Ljungdahl A",
+        "identifiers": [
+          "0000-0002-3742-7003"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Ma, Shaojie",
+        "short_name": "Ma S",
+        "identifiers": [
+          "0000-0002-8782-3047"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Makkar, Ruhani",
+        "short_name": "Makkar R",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Page, Nicholas F",
+        "short_name": "Page NF",
+        "identifiers": [
+          "0000-0001-7173-5408"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Sliby, Alexa-Nicole",
+        "short_name": "Sliby AN",
+        "identifiers": [
+          "0009-0004-2288-6815"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Zhang, Menglei",
+        "short_name": "Zhang M",
+        "identifiers": [
+          "0009-0007-0418-7377"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Zhao, Xuefang",
+        "short_name": "Zhao X",
+        "identifiers": [
+          "0000-0003-4036-9577"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Adle-Biassette, Homa",
+        "short_name": "Adle-Biassette H",
+        "identifiers": [
+          "0000-0001-9446-8306"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Ye, Chun Jimmie",
+        "short_name": "Ye CJ",
+        "identifiers": [
+          "0000-0001-6560-3783"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Brand, Harrison",
+        "short_name": "Brand H",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Talkowski, Michael E",
+        "short_name": "Talkowski ME",
+        "identifiers": [
+          "0000-0003-2889-0992"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "De Jager, Philip L",
+        "short_name": "De Jager PL",
+        "identifiers": [
+          "0000-0002-8057-2505"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Werling, Donna M",
+        "short_name": "Werling DM",
+        "identifiers": [
+          "0000-0001-7731-0873"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Girgenti, Matthew J",
+        "short_name": "Girgenti MJ",
+        "identifiers": [
+          "0000-0003-1647-326X"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Rinaldi, Carlo",
+        "short_name": "Rinaldi C",
+        "identifiers": [
+          "0000-0002-8307-6638"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Devlin, Bernie",
+        "short_name": "Devlin B",
+        "identifiers": [
+          "0000-0003-2524-4290"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Roeder, Kathryn",
+        "short_name": "Roeder K",
+        "identifiers": [
+          "0000-0002-8869-6254"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Sestan, Nenad",
+        "short_name": "Sestan N",
+        "identifiers": [
+          "0000-0003-0966-9619"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Sanders, Stephan J",
+        "short_name": "Sanders SJ",
+        "identifiers": [
+          "0000-0001-9112-5148"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 11:30",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43100512",
+      "42475469",
+      "36993726",
+      "32268104",
+      "41338218",
+      "42281968",
+      "42481940",
+      "40621632",
+      "42951970",
+      "42128045",
+      "42778721",
+      "38012720",
+      "39079538",
+      "37254169",
+      "36424644",
+      "39711543",
+      "42778697",
+      "34017130",
+      "40653482",
+      "41345547",
+      "41862973",
+      "34462306",
+      "38948854",
+      "42630054",
+      "39363111",
+      "35915177",
+      "42816628",
+      "32103259",
+      "34416157",
+      "42793001",
+      "28193859",
+      "40093234",
+      "39168091",
+      "40202986",
+      "37491937",
+      "40162239",
+      "33545232",
+      "41889906",
+      "41394650",
+      "40311809",
+      "39026810",
+      "39830273",
+      "36945630",
+      "38826276",
+      "38643019",
+      "42816601",
+      "42817952",
+      "39606421",
+      "42343218",
+      "33032641",
+      "41650936",
+      "33926512",
+      "32600345",
+      "42938298",
+      "36121513",
+      "41857317",
+      "35685361",
+      "37090548",
+      "39962241",
+      "41915226",
+      "41699549",
+      "42135303",
+      "24127591",
+      "40826382",
+      "24973796",
+      "37037607",
+      "42734902",
+      "42210302",
+      "34293285",
+      "41611629",
+      "39005386",
+      "38824563",
+      "42778699",
+      "34086851",
+      "35637184",
+      "38909833",
+      "42780032",
+      "30691483",
+      "39149227",
+      "38358392",
+      "41361473",
+      "36823318",
+      "29945882",
+      "38781378",
+      "34172755",
+      "40469813",
+      "38991381",
+      "37824647",
+      "41193844",
+      "32792264",
+      "42951906",
+      "42365225",
+      "39814021",
+      "42134986",
+      "41896987",
+      "41937210",
+      "30419947",
+      "41554730",
+      "42951975",
+      "33988505"
+    ],
+    "review": [
+      "43100512",
+      "41862973",
+      "41857317",
+      "32792264"
+    ],
+    "pmc": [
+      "13803550"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43100512/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3983",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.11.15.766341",
+        "provider": "Cold Spring Harbor Laboratory",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

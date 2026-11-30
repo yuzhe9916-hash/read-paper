@@ -1,0 +1,358 @@
+{
+  "identity": {
+    "pmid": "43076892",
+    "doi": "10.1083/jcb.202604135",
+    "title": "Induced ubiquitination drives ER protein degradation through a VCP-dependent pathway."
+  },
+  "content": {
+    "abstract": "Heterobifunctional proteolysis-targeting chimeras (PROTACs) enable degradation of disease-relevant proteins but have largely been limited to cytosolic targets. Using reporter cell lines and the dTAG system to recruit cytosolic E3 ligases, we found that luminal substrates are resistant to degradation, whereas ER membrane proteins are efficiently degraded across multiple topologies. CRISPR screens confirmed dependence on cullin-RING ligases but did not identify canonical ER-associated degradation (ERAD) components, except the AAA ATPase VCP. Combined loss of DERL1/2/3 and depletion of HRD1 did not impair degradation, further supporting independence from canonical ERAD machinery. Mechanistic studies showed that ubiquitination is required for VCP binding and that removal of ubiquitin chains releases VCP, suggesting direct extraction of ubiquitinated substrates. An atorvastatin-cereblon PROTAC induced VCP-dependent degradation of HMGCR, preventing its compensatory accumulation during statin treatment. Together, these findings support a model in which ubiquitination by a cytosolic E3 ligase is sufficient to engage VCP and drive extraction, potentially bypassing canonical ERAD machinery.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Valosin Containing Protein/metabolism/genetics",
+      "*Ubiquitination",
+      "Humans",
+      "*Endoplasmic Reticulum-Associated Degradation",
+      "*Endoplasmic Reticulum/metabolism",
+      "Proteolysis",
+      "Proteolysis Targeting Chimera",
+      "Ubiquitin-Protein Ligases/metabolism/genetics",
+      "HEK293 Cells",
+      "Degrons"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Tomlinson, Sydney J",
+        "Johnson, Sean L",
+        "Kroskrity, Anna H",
+        "Hu, Yun",
+        "Deol, Kirandeep K",
+        "Zhang, Cynthia Y",
+        "Harris, Cynthia A",
+        "Nomura, Daniel K",
+        "Olzmann, James A"
+      ],
+      "short_names": [
+        "Tomlinson SJ",
+        "Johnson SL",
+        "Kroskrity AH",
+        "Hu Y",
+        "Deol KK",
+        "Zhang CY",
+        "Harris CA",
+        "Nomura DK",
+        "Olzmann JA"
+      ],
+      "auids": [
+        "ORCID: 0009-0004-5304-7125",
+        "ORCID: 0000-0002-7149-6563",
+        "ORCID: 0009-0006-2426-7094",
+        "ORCID: 0000-0002-0385-3362",
+        "ORCID: 0000-0001-6499-8592",
+        "ORCID: 0009-0001-4005-1457",
+        "ORCID: 0000-0002-2530-5519",
+        "ORCID: 0000-0003-1614-8360",
+        "ORCID: 0000-0001-7751-8316"
+      ],
+      "affiliations": [
+        "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Department of Metabolic Biology and Nutrition, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Novartis-Berkeley Translational Chemical Biology Institute , Berkeley, CA, USA.",
+        "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Department of Metabolic Biology and Nutrition, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Novartis-Berkeley Translational Chemical Biology Institute , Berkeley, CA, USA.",
+        "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Department of Metabolic Biology and Nutrition, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Novartis-Berkeley Translational Chemical Biology Institute , Berkeley, CA, USA.",
+        "Department of Chemistry, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Department of Metabolic Biology and Nutrition, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Novartis-Berkeley Translational Chemical Biology Institute , Berkeley, CA, USA.",
+        "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Department of Metabolic Biology and Nutrition, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Novartis-Berkeley Translational Chemical Biology Institute , Berkeley, CA, USA.",
+        "Department of Chemistry, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Department of Metabolic Biology and Nutrition, University of California, Berkeley, Berkeley, CA, USA. ROR: https://ror.org/01an7q238",
+        "Novartis-Berkeley Translational Chemical Biology Institute , Berkeley, CA, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Tomlinson, Sydney J",
+        "short_name": "Tomlinson SJ",
+        "identifiers": [
+          "0009-0004-5304-7125"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA.",
+          "Department of Metabolic Biology and Nutrition, University of California, Berkeley, Berkeley, CA, USA.",
+          "Novartis-Berkeley Translational Chemical Biology Institute , Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Johnson, Sean L",
+        "short_name": "Johnson SL",
+        "identifiers": [
+          "0000-0002-7149-6563"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA.",
+          "Department of Metabolic Biology and Nutrition, University of California, Berkeley, Berkeley, CA, USA.",
+          "Novartis-Berkeley Translational Chemical Biology Institute , Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Kroskrity, Anna H",
+        "short_name": "Kroskrity AH",
+        "identifiers": [
+          "0009-0006-2426-7094"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA.",
+          "Department of Metabolic Biology and Nutrition, University of California, Berkeley, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Hu, Yun",
+        "short_name": "Hu Y",
+        "identifiers": [
+          "0000-0002-0385-3362"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA.",
+          "Novartis-Berkeley Translational Chemical Biology Institute , Berkeley, CA, USA.",
+          "Department of Chemistry, University of California, Berkeley, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Deol, Kirandeep K",
+        "short_name": "Deol KK",
+        "identifiers": [
+          "0000-0001-6499-8592"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA.",
+          "Department of Metabolic Biology and Nutrition, University of California, Berkeley, Berkeley, CA, USA.",
+          "Novartis-Berkeley Translational Chemical Biology Institute , Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Zhang, Cynthia Y",
+        "short_name": "Zhang CY",
+        "identifiers": [
+          "0009-0001-4005-1457"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA.",
+          "Department of Metabolic Biology and Nutrition, University of California, Berkeley, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Harris, Cynthia A",
+        "short_name": "Harris CA",
+        "identifiers": [
+          "0000-0002-2530-5519"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Nomura, Daniel K",
+        "short_name": "Nomura DK",
+        "identifiers": [
+          "0000-0003-1614-8360"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA.",
+          "Novartis-Berkeley Translational Chemical Biology Institute , Berkeley, CA, USA.",
+          "Department of Chemistry, University of California, Berkeley, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Olzmann, James A",
+        "short_name": "Olzmann JA",
+        "identifiers": [
+          "0000-0001-7751-8316"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA.",
+          "Department of Metabolic Biology and Nutrition, University of California, Berkeley, Berkeley, CA, USA.",
+          "Novartis-Berkeley Translational Chemical Biology Institute , Berkeley, CA, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The Journal of cell biology"
+    ],
+    "journal_abbrev": [
+      "J Cell Biol"
+    ],
+    "pub_date": "2027 Jan 4",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 11:32",
+    "fetched_at": "2026-11-30 22:46:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43076892",
+      "41383756",
+      "15331598",
+      "31471528",
+      "23988329",
+      "32731622",
+      "39368714",
+      "24860107",
+      "27827840",
+      "31300519",
+      "22590560",
+      "26210183",
+      "26424800",
+      "27226596",
+      "29685906",
+      "26945068",
+      "41751936",
+      "33137101",
+      "37980570",
+      "27321670",
+      "17872946",
+      "28077573",
+      "39864384",
+      "35940909",
+      "24366871",
+      "27252059",
+      "33669844",
+      "23929775",
+      "26055716",
+      "41329737",
+      "25030448",
+      "32645369",
+      "21199683",
+      "28159894",
+      "27172186",
+      "31477623",
+      "24129571",
+      "36682496",
+      "24019521",
+      "27068744",
+      "25215493",
+      "15252059",
+      "29514927",
+      "30389664",
+      "22912882",
+      "32588820",
+      "31006653",
+      "31411939",
+      "31723032",
+      "32057541",
+      "29351849",
+      "25078082",
+      "31748412",
+      "33980593",
+      "27170191",
+      "16914519",
+      "27743014",
+      "39531282",
+      "23867461",
+      "24068323",
+      "21507957",
+      "34406391",
+      "32738194",
+      "21454652",
+      "29719269",
+      "23536702",
+      "21576364",
+      "38682256",
+      "28827405",
+      "18793143",
+      "41861782",
+      "16179953",
+      "29378775",
+      "30543180",
+      "18798739",
+      "38351109",
+      "33243462",
+      "23653356",
+      "28411238",
+      "19175675",
+      "28315680",
+      "41656087",
+      "29932218",
+      "38731820",
+      "28552883",
+      "37795761",
+      "38762759",
+      "42307246",
+      "25078903",
+      "27320797",
+      "27099313",
+      "26504085",
+      "17314412",
+      "20819951",
+      "16987818",
+      "40593878",
+      "19275885",
+      "35041076",
+      "17937819",
+      "23363603"
+    ],
+    "review": [
+      "43076892",
+      "32731622",
+      "26210183",
+      "41751936",
+      "35940909",
+      "27252059",
+      "33669844",
+      "28159894",
+      "32057541",
+      "27743014",
+      "29719269"
+    ],
+    "pmc": [
+      "13795278"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43076892/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-295",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://rupress.org/JCB/article-lookup/doi/10.1083/jcb.202604135",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

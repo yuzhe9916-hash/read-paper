@@ -1,0 +1,287 @@
+{
+  "identity": {
+    "pmid": "43070155",
+    "doi": "10.1093/nar/gkag1287",
+    "title": "Reprogramming mRNA localization by targeted RNA-protein interference reveals roles in oncogenesis."
+  },
+  "content": {
+    "abstract": "RNA binding proteins (RBPs) associate with RNAs in intricate ribonucleoprotein complexes and regulate various aspects of RNA life cycle and, by extension, cell functions. Despite their significance, elucidating the functional contributions of specific RNA-RBP binding events, particularly in long-term phenotypic assays, remains challenging. Here, we harness the specificity of CRISPR/dCas13 to interfere with specific RNA-RBP interactions. We apply this methodology to GA-rich mRNA localization elements which recruit the RNA-binding protein CNBP and serve as platforms for the assembly of mRNA trafficking complexes. We show that dCas13/gRNA binds to target transcripts in a highly specific manner and interferes with CNBP recruitment leading to altered target mRNA localization and cell motility, consistent with the function of the targeted mRNAs. We describe optimizations and considerations for the stable implementation of this system. We further use it to show that interfering with the localization of the GA-containing NET1 mRNA reduces cancer cell invasiveness and metastatic lung colonization. These data reveal a potential role for mRNA localization in oncogenic progression and illustrate how this CRISPR-based system can be used for long-term functional investigations of RNA-RBP interactions in vivo.",
+    "keywords": [],
+    "mesh_terms": [
+      "*RNA-Binding Proteins/metabolism/genetics",
+      "*RNA, Messenger/metabolism/genetics",
+      "Humans",
+      "*Carcinogenesis/genetics",
+      "*RNA Interference",
+      "CRISPR-Cas Systems",
+      "Animals",
+      "Cell Line, Tumor",
+      "Cell Movement/genetics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Mason, Devon E",
+        "Bandyopadhyay, Diptankar",
+        "Jiwnani, Neal",
+        "Meyer, Brigitte",
+        "Jimenez, Irving Garcia",
+        "Iglesias-Bartolome, Ramiro",
+        "Mili, Stavroula"
+      ],
+      "short_names": [
+        "Mason DE",
+        "Bandyopadhyay D",
+        "Jiwnani N",
+        "Meyer B",
+        "Jimenez IG",
+        "Iglesias-Bartolome R",
+        "Mili S"
+      ],
+      "auids": [
+        "ORCID: 0009-0001-3626-7909",
+        "ORCID: 0000-0002-9161-8660"
+      ],
+      "affiliations": [
+        "Laboratory of Cellular and Molecular Biology, Center for Cancer Research, National Cancer Institute, NIH, Bethesda, MD 20892, United States.",
+        "Laboratory of Cellular and Molecular Biology, Center for Cancer Research, National Cancer Institute, NIH, Bethesda, MD 20892, United States.",
+        "Laboratory of Cellular and Molecular Biology, Center for Cancer Research, National Cancer Institute, NIH, Bethesda, MD 20892, United States.",
+        "Laboratory of Cellular and Molecular Biology, Center for Cancer Research, National Cancer Institute, NIH, Bethesda, MD 20892, United States.",
+        "Laboratory of Cellular and Molecular Biology, Center for Cancer Research, National Cancer Institute, NIH, Bethesda, MD 20892, United States.",
+        "Laboratory of Cellular and Molecular Biology, Center for Cancer Research, National Cancer Institute, NIH, Bethesda, MD 20892, United States.",
+        "Laboratory of Cellular and Molecular Biology, Center for Cancer Research, National Cancer Institute, NIH, Bethesda, MD 20892, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Mason, Devon E",
+        "short_name": "Mason DE",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Cellular and Molecular Biology, Center for Cancer Research, National Cancer Institute, NIH, Bethesda, MD 20892, United States."
+        ]
+      },
+      {
+        "full_name": "Bandyopadhyay, Diptankar",
+        "short_name": "Bandyopadhyay D",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Cellular and Molecular Biology, Center for Cancer Research, National Cancer Institute, NIH, Bethesda, MD 20892, United States."
+        ]
+      },
+      {
+        "full_name": "Jiwnani, Neal",
+        "short_name": "Jiwnani N",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Cellular and Molecular Biology, Center for Cancer Research, National Cancer Institute, NIH, Bethesda, MD 20892, United States."
+        ]
+      },
+      {
+        "full_name": "Meyer, Brigitte",
+        "short_name": "Meyer B",
+        "identifiers": [
+          "0009-0001-3626-7909"
+        ],
+        "affiliations": [
+          "Laboratory of Cellular and Molecular Biology, Center for Cancer Research, National Cancer Institute, NIH, Bethesda, MD 20892, United States."
+        ]
+      },
+      {
+        "full_name": "Jimenez, Irving Garcia",
+        "short_name": "Jimenez IG",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Cellular and Molecular Biology, Center for Cancer Research, National Cancer Institute, NIH, Bethesda, MD 20892, United States."
+        ]
+      },
+      {
+        "full_name": "Iglesias-Bartolome, Ramiro",
+        "short_name": "Iglesias-Bartolome R",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Cellular and Molecular Biology, Center for Cancer Research, National Cancer Institute, NIH, Bethesda, MD 20892, United States."
+        ]
+      },
+      {
+        "full_name": "Mili, Stavroula",
+        "short_name": "Mili S",
+        "identifiers": [
+          "0000-0002-9161-8660"
+        ],
+        "affiliations": [
+          "Laboratory of Cellular and Molecular Biology, Center for Cancer Research, National Cancer Institute, NIH, Bethesda, MD 20892, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nucleic acids research"
+    ],
+    "journal_abbrev": [
+      "Nucleic Acids Res"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 05:33",
+    "fetched_at": "2026-11-30 22:46:43"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43070155",
+      "41846980",
+      "39982819",
+      "39612045",
+      "42947477",
+      "30659066",
+      "37542342",
+      "32728246",
+      "34270616",
+      "21526221",
+      "17620417",
+      "41411621",
+      "37963240",
+      "34767864",
+      "29548303",
+      "39883578",
+      "24682961",
+      "31365778",
+      "36867563",
+      "25043050",
+      "38270449",
+      "37708031",
+      "27256382",
+      "19063746",
+      "33287884",
+      "39080743",
+      "40629330",
+      "21459850",
+      "39251607",
+      "40448098",
+      "40770919",
+      "27352301",
+      "12604635",
+      "41787560",
+      "34133714",
+      "20217123",
+      "12051831",
+      "41916609",
+      "38499809",
+      "20805360",
+      "36067310",
+      "42980758",
+      "41263459",
+      "32471860",
+      "39303721",
+      "27852308",
+      "40847540",
+      "41728952",
+      "26522719",
+      "26965253",
+      "26605378",
+      "32154189",
+      "31522610",
+      "14976220",
+      "31551365",
+      "35194031",
+      "41158057",
+      "17268469",
+      "43079561",
+      "34633481",
+      "26107901",
+      "34980910",
+      "24884756",
+      "38956277",
+      "41310105",
+      "20843363",
+      "32111743",
+      "17682065",
+      "40681503",
+      "40897646",
+      "40613240",
+      "28161363",
+      "28655776",
+      "34591015",
+      "8139563",
+      "42061735",
+      "41618233",
+      "28710009",
+      "30378060",
+      "30698743",
+      "34417738",
+      "14673085",
+      "23478261",
+      "25908858",
+      "30190374",
+      "36859340",
+      "20418358",
+      "31494246",
+      "32807991",
+      "41653923",
+      "25669982",
+      "16109718",
+      "42555824",
+      "34884825",
+      "35124196",
+      "29476152",
+      "35248729",
+      "23636942",
+      "33288960",
+      "42258538"
+    ],
+    "review": [
+      "43070155",
+      "34767864",
+      "27352301",
+      "42980758",
+      "40847540",
+      "26605378",
+      "41158057",
+      "34633481",
+      "26107901",
+      "38956277",
+      "30378060",
+      "35124196"
+    ],
+    "pmc": [
+      "13791079"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43070155/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-480",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkag1287",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

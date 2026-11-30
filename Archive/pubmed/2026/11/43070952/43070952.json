@@ -1,0 +1,275 @@
+{
+  "identity": {
+    "pmid": "43070952",
+    "doi": "10.1021/acs.jcim.6c02365",
+    "title": "PriMPT: Prior-Informed Multiscale Paired-Token Representation Learning for CRISPR/Cas9 Off-Target Cleavage Activity Prediction."
+  },
+  "content": {
+    "abstract": "Accurate prediction of CRISPR/Cas9 off-target cleavage activity requires molecular representations that explicitly capture the interaction compatibility between guide RNA and target DNA. This study presents PriMPT, a prior-informed multiscale paired-token representation learning framework that redesigns guide-target tokenization using 1-, 2-, and 3-gram paired tokens and injects mechanism-informed pair-prior descriptors into the corresponding embeddings through scale-specific gated injection, thereby incorporating RNA-DNA interaction information before contextual modeling and facilitating interaction-aware learning of guide-target compatibility. Across guide-disjoint cross-validation on six public data sets and a cross-data set external test, PriMPT achieved the numerically highest mean area under the precision-recall curve (AUPRC) among the evaluated models in each of the seven scenarios, with ablation studies identifying input-level pair-prior injection as the most consistent contributor and Integrated Gradients analysis yielding attribution patterns consistent with established aspects of Cas9 target recognition. These results suggest that PriMPT captures mechanism-relevant sequence-pair patterns and offers a mechanism-informed representation learning strategy for CRISPR/Cas9 off-target risk assessment.",
+    "keywords": [],
+    "mesh_terms": [
+      "*CRISPR-Cas Systems",
+      "Representation Machine Learning",
+      "RNA, Guide, CRISPR-Cas Systems/metabolism/genetics",
+      "DNA/metabolism/genetics",
+      "*DNA Cleavage",
+      "Prediction Algorithms"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Fu, Jiashun",
+        "Deng, Ruijie",
+        "Jiang, Xiue",
+        "Cai, Wensheng",
+        "Fu, Haohao",
+        "Shao, Xueguang"
+      ],
+      "short_names": [
+        "Fu J",
+        "Deng R",
+        "Jiang X",
+        "Cai W",
+        "Fu H",
+        "Shao X"
+      ],
+      "auids": [
+        "ORCID: 0009-0001-8967-4970",
+        "ORCID: 0000-0001-9094-124X",
+        "ORCID: 0000-0002-0194-1553",
+        "ORCID: 0000-0002-6457-7058",
+        "ORCID: 0000-0003-0908-0046",
+        "ORCID: 0000-0001-5027-4382"
+      ],
+      "affiliations": [
+        "Research Center for Analytical Sciences, Tianjin Key Laboratory of Biosensing and Molecular Recognition, College of Chemistry, Nankai University, Tianjin300071, China.",
+        "College of Biomass Science and Engineering, Healthy Food Evaluation Research Center, Sichuan University, Chengdu610065, China.",
+        "Research Center for Analytical Sciences, Tianjin Key Laboratory of Biosensing and Molecular Recognition, College of Chemistry, Nankai University, Tianjin300071, China.",
+        "Research Center for Analytical Sciences, Tianjin Key Laboratory of Biosensing and Molecular Recognition, College of Chemistry, Nankai University, Tianjin300071, China.",
+        "Haihe Laboratory of Sustainable Chemical Transformations, Tianjin300192, China.",
+        "Research Center for Analytical Sciences, Tianjin Key Laboratory of Biosensing and Molecular Recognition, College of Chemistry, Nankai University, Tianjin300071, China.",
+        "Haihe Laboratory of Sustainable Chemical Transformations, Tianjin300192, China.",
+        "Research Center for Analytical Sciences, Tianjin Key Laboratory of Biosensing and Molecular Recognition, College of Chemistry, Nankai University, Tianjin300071, China.",
+        "Haihe Laboratory of Sustainable Chemical Transformations, Tianjin300192, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Fu, Jiashun",
+        "short_name": "Fu J",
+        "identifiers": [
+          "0009-0001-8967-4970"
+        ],
+        "affiliations": [
+          "Research Center for Analytical Sciences, Tianjin Key Laboratory of Biosensing and Molecular Recognition, College of Chemistry, Nankai University, Tianjin300071, China."
+        ]
+      },
+      {
+        "full_name": "Deng, Ruijie",
+        "short_name": "Deng R",
+        "identifiers": [
+          "0000-0001-9094-124X"
+        ],
+        "affiliations": [
+          "College of Biomass Science and Engineering, Healthy Food Evaluation Research Center, Sichuan University, Chengdu610065, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Xiue",
+        "short_name": "Jiang X",
+        "identifiers": [
+          "0000-0002-0194-1553"
+        ],
+        "affiliations": [
+          "Research Center for Analytical Sciences, Tianjin Key Laboratory of Biosensing and Molecular Recognition, College of Chemistry, Nankai University, Tianjin300071, China."
+        ]
+      },
+      {
+        "full_name": "Cai, Wensheng",
+        "short_name": "Cai W",
+        "identifiers": [
+          "0000-0002-6457-7058"
+        ],
+        "affiliations": [
+          "Research Center for Analytical Sciences, Tianjin Key Laboratory of Biosensing and Molecular Recognition, College of Chemistry, Nankai University, Tianjin300071, China.",
+          "Haihe Laboratory of Sustainable Chemical Transformations, Tianjin300192, China."
+        ]
+      },
+      {
+        "full_name": "Fu, Haohao",
+        "short_name": "Fu H",
+        "identifiers": [
+          "0000-0003-0908-0046"
+        ],
+        "affiliations": [
+          "Research Center for Analytical Sciences, Tianjin Key Laboratory of Biosensing and Molecular Recognition, College of Chemistry, Nankai University, Tianjin300071, China.",
+          "Haihe Laboratory of Sustainable Chemical Transformations, Tianjin300192, China."
+        ]
+      },
+      {
+        "full_name": "Shao, Xueguang",
+        "short_name": "Shao X",
+        "identifiers": [
+          "0000-0001-5027-4382"
+        ],
+        "affiliations": [
+          "Research Center for Analytical Sciences, Tianjin Key Laboratory of Biosensing and Molecular Recognition, College of Chemistry, Nankai University, Tianjin300071, China.",
+          "Haihe Laboratory of Sustainable Chemical Transformations, Tianjin300192, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 11:31",
+    "fetched_at": "2026-11-30 22:46:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43070952",
+      "40401239",
+      "27936513",
+      "42653378",
+      "40600900",
+      "32687187",
+      "31821359",
+      "42705098",
+      "24838573",
+      "40282347",
+      "25247697",
+      "42475469",
+      "32070859",
+      "30916546",
+      "29145633",
+      "34757726",
+      "32926384",
+      "29442507",
+      "38811761",
+      "36009017",
+      "28375731",
+      "42261185",
+      "32926385",
+      "38838358",
+      "39456727",
+      "38199209",
+      "38545983",
+      "27096362",
+      "37080758",
+      "41911152",
+      "42525385",
+      "34478654",
+      "42578365",
+      "39777970",
+      "30423072",
+      "39905452",
+      "42261595",
+      "28808686",
+      "29735714",
+      "41695711",
+      "26524520",
+      "40334424",
+      "33261648",
+      "30367669",
+      "42046128",
+      "29036168",
+      "27371591",
+      "37980345",
+      "40121081",
+      "30423065",
+      "25274302",
+      "32643177",
+      "42366734",
+      "39657754",
+      "30804513",
+      "42800597",
+      "28767689",
+      "28627393",
+      "42841232",
+      "40754777",
+      "38537809",
+      "35726625",
+      "29219081",
+      "29377001",
+      "24956386",
+      "30088313",
+      "35507169",
+      "27210042",
+      "40121070",
+      "26032770",
+      "28273945",
+      "39555799",
+      "31195957",
+      "28643248",
+      "36002571",
+      "34549979",
+      "28602637",
+      "31671185",
+      "40387084",
+      "39566771",
+      "31658261",
+      "40481308",
+      "25378133",
+      "28814300",
+      "34767923",
+      "39409191",
+      "30988204",
+      "27866656",
+      "30018371",
+      "26824432",
+      "36306733",
+      "38047242",
+      "41524770",
+      "29216382",
+      "42247991",
+      "40273916",
+      "35595297",
+      "43056001",
+      "29123204",
+      "32006410"
+    ],
+    "review": [
+      "43070952",
+      "32070859",
+      "28375731",
+      "37080758",
+      "39905452",
+      "42261595",
+      "42046128",
+      "28627393",
+      "27210042",
+      "31671185",
+      "41524770",
+      "32006410"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c02365",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

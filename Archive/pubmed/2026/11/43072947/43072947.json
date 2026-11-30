@@ -1,0 +1,254 @@
+{
+  "identity": {
+    "pmid": "43072947",
+    "doi": "10.1016/j.aca.2026.346528",
+    "title": "GATE-CRISPR: Dual-Terminal crRNA engineering for AND-gated Cas12a sensing."
+  },
+  "content": {
+    "abstract": "Tumor heterogeneity and context-dependent biomarker fluctuations compromise the diagnostic specificity of single-biomarker assays, frequently yielding false-positive readouts. Integrating orthogonal biomarkers from mechanistically distinct classes-exemplified by apurinic/apyrimidinic endonuclease 1 (APE1) activity and microRNA-21 (miR-21)-via an AND-gated strategy offers a stringent route to resolve such ambiguity. However, conventional logic gates rely on multicomponent DNA circuits that introduce operational complexity, sluggish kinetics, and background leakage. Although CRISPR-Cas12a natively consolidates target recognition and catalytic amplification within a single ribonucleoprotein entity, prevailing CRISPR logic designs still offload computation to upstream DNA cascades, relegating the nuclease to a passive downstream amplifier. Here, we report GATE-CRISPR (G-quadruplex-locked AND Terminal-split Engineered CRISPR-Cas12a), an autonomous, circuit-free platform that directly encodes dual-input logic into a single crRNA scaffold via coordinated dual-terminal engineering. The crRNA 5' terminus is sterically caged by an abasic-site-bearing G-quadruplex lock, while its 3' terminus is configured as a split-reconstitution module. APE1-mediated cleavage removes the 5' steric blockade to permit Cas12a loading, and miR-21 promotes functional guide reconstruction through hybridization with the ssDNA-21 activator; only their concurrent presence reconstitutes an active ribonucleoprotein complex, triggering stringent AND-gated trans-cleavage with minimal leakage from either input alone. With the complementary input supplied, GATE-CRISPR achieves sensitive quantification of APE1 across 0.0005-1 U/mL (LOD: 0.0002 U/mL) and miR-21 across 500 pM-100 nM (LOD: 86 pM); furthermore, operating autonomously as an endogenous AND gate, it reliably differentiates breast cancer cells (MCF-7) from normal cells (MCF-10A) in complex biological matrices. This work establishes dual-terminal crRNA engineering as a generalizable paradigm for autonomous, circuit-free CRISPR nanodevices in high-fidelity diagnostics.",
+    "keywords": [
+      "APE1",
+      "CRISPR-Cas12a",
+      "Cancer diagnosis",
+      "G-quadruplex",
+      "Logic gate",
+      "miR-21"
+    ],
+    "mesh_terms": [
+      "*CRISPR-Cas Systems/genetics",
+      "*MicroRNAs/analysis/genetics",
+      "Humans",
+      "*CRISPR-Associated Proteins/genetics/metabolism",
+      "G-Quadruplexes",
+      "DNA-(Apurinic or Apyrimidinic Site) Lyase/metabolism/analysis",
+      "Biosensing Techniques/methods",
+      "*Bacterial Proteins/genetics/metabolism",
+      "*Endodeoxyribonucleases/genetics/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Fang, Zhezhi",
+        "Liu, Heqiwen",
+        "Hu, Ruifen",
+        "Wang, Limin",
+        "Chen, Daqi"
+      ],
+      "short_names": [
+        "Fang Z",
+        "Liu H",
+        "Hu R",
+        "Wang L",
+        "Chen D"
+      ],
+      "auids": [],
+      "affiliations": [
+        "School of Mechanical and Electrical Engineering, Guangzhou University, Guangzhou, Guangdong, China.",
+        "School of Mechanical and Electrical Engineering, Guangzhou University, Guangzhou, Guangdong, China.",
+        "State Key Laboratory of Industrial Control Technology, Institute of Cyber Systems and Control, College of Control Science and Engineering, Zhejiang University, Hangzhou, China.",
+        "School of Mechanical and Electrical Engineering, Guangzhou University, Guangzhou, Guangdong, China. Electronic address: lm_wang@gzhu.edu.cn.",
+        "School of Mechanical and Electrical Engineering, Guangzhou University, Guangzhou, Guangdong, China. Electronic address: daqichen@gzhu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Fang, Zhezhi",
+        "short_name": "Fang Z",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mechanical and Electrical Engineering, Guangzhou University, Guangzhou, Guangdong, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Heqiwen",
+        "short_name": "Liu H",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mechanical and Electrical Engineering, Guangzhou University, Guangzhou, Guangdong, China."
+        ]
+      },
+      {
+        "full_name": "Hu, Ruifen",
+        "short_name": "Hu R",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Industrial Control Technology, Institute of Cyber Systems and Control, College of Control Science and Engineering, Zhejiang University, Hangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Limin",
+        "short_name": "Wang L",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mechanical and Electrical Engineering, Guangzhou University, Guangzhou, Guangdong, China. Electronic address: lm_wang@gzhu.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Chen, Daqi",
+        "short_name": "Chen D",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mechanical and Electrical Engineering, Guangzhou University, Guangzhou, Guangdong, China. Electronic address: daqichen@gzhu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Analytica chimica acta"
+    ],
+    "journal_abbrev": [
+      "Anal Chim Acta"
+    ],
+    "pub_date": "2027 Jan 1",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 23:31",
+    "fetched_at": "2026-11-30 22:46:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43072947",
+      "40751732",
+      "40157150",
+      "39954412",
+      "40059750",
+      "43074646",
+      "40610153",
+      "42753299",
+      "42833528",
+      "34011151",
+      "42489285",
+      "42546382",
+      "39739998",
+      "41533584",
+      "42628890",
+      "40815833",
+      "43074628",
+      "42138212",
+      "41330674",
+      "42790075",
+      "38849560",
+      "42424186",
+      "42543449",
+      "41628563",
+      "42858625",
+      "39718242",
+      "39516870",
+      "40199100",
+      "40745870",
+      "42659818",
+      "41638184",
+      "41913088",
+      "41747377",
+      "41558405",
+      "39197313",
+      "41261856",
+      "40354613",
+      "40122420",
+      "40160100",
+      "39315702",
+      "40814131",
+      "42152766",
+      "41144601",
+      "41793179",
+      "38860917",
+      "36318504",
+      "41576437",
+      "42669262",
+      "39467440",
+      "37531567",
+      "41389042",
+      "39831307",
+      "39183441",
+      "40441113",
+      "39982896",
+      "42571623",
+      "42838679",
+      "41614690",
+      "40930528",
+      "40262340",
+      "43046438",
+      "41506042",
+      "43074644",
+      "38740457",
+      "42263201",
+      "41555514",
+      "42600477",
+      "40689881",
+      "41689002",
+      "41718462",
+      "39721016",
+      "42925592",
+      "39283984",
+      "40825745",
+      "41352908",
+      "40449371",
+      "40613420",
+      "38772660",
+      "43046380",
+      "40877023",
+      "41022494",
+      "39704707",
+      "34928030",
+      "42858626",
+      "42800154",
+      "42144912",
+      "39333528",
+      "32809800",
+      "38822787",
+      "39788669",
+      "40541695",
+      "42213084",
+      "42068913",
+      "40704803",
+      "41261109",
+      "41292075",
+      "39643309",
+      "40886669",
+      "41505087",
+      "42720009"
+    ],
+    "review": [
+      "43072947",
+      "42144912",
+      "40541695"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0003-2670(26)01478-9",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-APEX1-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-23",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

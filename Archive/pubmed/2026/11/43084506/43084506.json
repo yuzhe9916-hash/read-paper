@@ -1,0 +1,291 @@
+{
+  "identity": {
+    "pmid": "43084506",
+    "doi": "10.1371/journal.pone.0363668",
+    "title": "CRISPR-Cas9 editing of myeloid lectins reveals target-dependent transcriptional remodeling in tumor-associated macrophages."
+  },
+  "content": {
+    "abstract": "Tumor-associated macrophages (TAMs) integrate multiple microenvironmental signals, including lectin-mediated recognition of tumor-associated glycans. Although several myeloid lectins have been implicated in tumor-macrophage interactions, their contributions to immunosuppressive TAM phenotypes remain poorly defined. We implemented a CRISPR-Cas9 ribonucleoprotein (RNP) workflow in primary human monocytes to enable comparative loss-of-function interrogation of five potentially immunosuppressive lectins we previously reported. CRISPR-Cas9 RNP delivery conditions were benchmarked in freshly isolated monocytes using CD14 as a technical target, followed by sgRNA editing efficiency screening for CLEC4E, CLEC6A, CD209, SELL, and SIGLEC9 in HeLa S3 cells. Selected guides were applied to primary monocytes before co-culture in a 3D model with BT474 breast cancer cells. Editing was quantified by Sanger-sequencing deconvolution, while co-culture-derived CD45+ macrophages were isolated by fluorescence-activated cell sorting and characterized by bulk RNA sequencing. All five lectins were successfully perturbed, although gene editing efficiency remained target- and donor-dependent. Transcriptomic analysis revealed target-specific reprogramming and recurrent immunometabolic responses. mTORC1 signaling was consistently enriched, together with the remodeling of cholesterol homeostasis, fatty acid metabolism, and oxidative phosphorylation. CLEC6A deletion achieved attenuation of hypoxia-, angiogenesis-, and TNF/NF-kappaB-associated programs. CD209 and SIGLEC9 deletion similarly reduced hypoxia- and angiogenesis-associated signatures while promoting lipid and oxidative metabolism. CLEC4E perturbation induced broad remodeling of lipid and oxidative metabolism and stress-response, despite comparatively limited editing efficiency. Comparative lectin perturbation thus identified CLEC6A as the strongest candidate for further mechanistic investigation, while CLEC4E showed broad transcriptional remodeling despite lower editing efficiency, supporting its prioritization for improved genetic interrogation. Responses to CD209 and SIGLEC9 targeting further support tumor glycan-myeloid signaling as a regulator of TAM state. Overall, lectin perturbation redirected TAM transcriptional states through distinct immunometabolic programs rather than a uniform pro-inflammatory polarization, highlighting lectin-dependent immunometabolic regulation as a promising axis for further investigation.",
+    "keywords": [],
+    "mesh_terms": [
+      "Humans",
+      "*CRISPR-Cas Systems",
+      "*Lectins/genetics/metabolism",
+      "*Gene Editing/methods",
+      "*Tumor-Associated Macrophages/metabolism",
+      "Cell Line, Tumor",
+      "HeLa Cells",
+      "Transcription, Genetic",
+      "Sialic Acid Binding Immunoglobulin-like Lectins/genetics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Trindade, Goncalo",
+        "Pinto, Miguel",
+        "Domenici, Giacomo",
+        "Escandell, Jose",
+        "Brito, Catarina"
+      ],
+      "short_names": [
+        "Trindade G",
+        "Pinto M",
+        "Domenici G",
+        "Escandell J",
+        "Brito C"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-6958-9584",
+        "ORCID: 0009-0003-3699-8394",
+        "ORCID: 0000-0002-3947-5930",
+        "ORCID: 0000-0003-4857-9413",
+        "ORCID: 0000-0002-8926-279X"
+      ],
+      "affiliations": [
+        "iBET, Instituto de Biologia Experimental e Tecnologica, Oeiras, Portugal.",
+        "Instituto de Tecnologia Quimica e Biologica Antonio Xavier, Universidade NOVA de Lisboa, Oeiras, Portugal.",
+        "iBET, Instituto de Biologia Experimental e Tecnologica, Oeiras, Portugal.",
+        "Instituto de Tecnologia Quimica e Biologica Antonio Xavier, Universidade NOVA de Lisboa, Oeiras, Portugal.",
+        "iBET, Instituto de Biologia Experimental e Tecnologica, Oeiras, Portugal.",
+        "Instituto de Tecnologia Quimica e Biologica Antonio Xavier, Universidade NOVA de Lisboa, Oeiras, Portugal.",
+        "iBET, Instituto de Biologia Experimental e Tecnologica, Oeiras, Portugal.",
+        "Instituto de Tecnologia Quimica e Biologica Antonio Xavier, Universidade NOVA de Lisboa, Oeiras, Portugal.",
+        "iBET, Instituto de Biologia Experimental e Tecnologica, Oeiras, Portugal.",
+        "Instituto de Tecnologia Quimica e Biologica Antonio Xavier, Universidade NOVA de Lisboa, Oeiras, Portugal."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Trindade, Gonçalo",
+        "short_name": "Trindade G",
+        "identifiers": [
+          "0000-0002-6958-9584"
+        ],
+        "affiliations": [
+          "iBET, Instituto de Biologia Experimental e Tecnológica, Oeiras, Portugal.",
+          "Instituto de Tecnologia Química e Biológica António Xavier, Universidade NOVA de Lisboa, Oeiras, Portugal."
+        ]
+      },
+      {
+        "full_name": "Pinto, Miguel",
+        "short_name": "Pinto M",
+        "identifiers": [
+          "0009-0003-3699-8394"
+        ],
+        "affiliations": [
+          "iBET, Instituto de Biologia Experimental e Tecnológica, Oeiras, Portugal.",
+          "Instituto de Tecnologia Química e Biológica António Xavier, Universidade NOVA de Lisboa, Oeiras, Portugal."
+        ]
+      },
+      {
+        "full_name": "Domenici, Giacomo",
+        "short_name": "Domenici G",
+        "identifiers": [
+          "0000-0002-3947-5930"
+        ],
+        "affiliations": [
+          "iBET, Instituto de Biologia Experimental e Tecnológica, Oeiras, Portugal.",
+          "Instituto de Tecnologia Química e Biológica António Xavier, Universidade NOVA de Lisboa, Oeiras, Portugal."
+        ]
+      },
+      {
+        "full_name": "Escandell, Jose",
+        "short_name": "Escandell J",
+        "identifiers": [
+          "0000-0003-4857-9413"
+        ],
+        "affiliations": [
+          "iBET, Instituto de Biologia Experimental e Tecnológica, Oeiras, Portugal.",
+          "Instituto de Tecnologia Química e Biológica António Xavier, Universidade NOVA de Lisboa, Oeiras, Portugal."
+        ]
+      },
+      {
+        "full_name": "Brito, Catarina",
+        "short_name": "Brito C",
+        "identifiers": [
+          "0000-0002-8926-279X"
+        ],
+        "affiliations": [
+          "iBET, Instituto de Biologia Experimental e Tecnológica, Oeiras, Portugal.",
+          "Instituto de Tecnologia Química e Biológica António Xavier, Universidade NOVA de Lisboa, Oeiras, Portugal."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PloS one"
+    ],
+    "journal_abbrev": [
+      "PLoS One"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 17:33",
+    "fetched_at": "2026-11-30 22:45:26"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43084506",
+      "40892920",
+      "35165339",
+      "39647515",
+      "42653124",
+      "36688997",
+      "42374253",
+      "35700449",
+      "42774833",
+      "38622403",
+      "39461690",
+      "42695089",
+      "41088887",
+      "42963735",
+      "42542060",
+      "41485979",
+      "40389165",
+      "42886223",
+      "42851938",
+      "38570107",
+      "42286920",
+      "39740539",
+      "39837388",
+      "41035647",
+      "38325664",
+      "43076194",
+      "26747759",
+      "34721373",
+      "42182459",
+      "40707596",
+      "40362595",
+      "37483607",
+      "42214710",
+      "42344907",
+      "38468277",
+      "40412122",
+      "31601489",
+      "42374432",
+      "42033509",
+      "42185899",
+      "33422676",
+      "42907869",
+      "41601657",
+      "28882870",
+      "42723882",
+      "41678668",
+      "32776087",
+      "42900293",
+      "42360472",
+      "39215751",
+      "36563314",
+      "32460957",
+      "30190322",
+      "39748408",
+      "32721120",
+      "36408934",
+      "41017153",
+      "32006416",
+      "39566403",
+      "42825844",
+      "43054268",
+      "42955435",
+      "34743736",
+      "41586841",
+      "42487207",
+      "42614551",
+      "41727473",
+      "31821359",
+      "42297231",
+      "38609947",
+      "42874988",
+      "33391496",
+      "42758452",
+      "41610854",
+      "42111497",
+      "30978509",
+      "42758354",
+      "39816115",
+      "26535798",
+      "42625743",
+      "42861168",
+      "41558601",
+      "32833346",
+      "32961257",
+      "39797397",
+      "41453879",
+      "29771955",
+      "38773978",
+      "41403016",
+      "40095971",
+      "42598100",
+      "42399052",
+      "42926121",
+      "40570715",
+      "42398381",
+      "38402425",
+      "41877594",
+      "36613947",
+      "29019352",
+      "40199407"
+    ],
+    "review": [
+      "43084506",
+      "42774833",
+      "42851938",
+      "42907869",
+      "42723882",
+      "43054268",
+      "41727473",
+      "42297231",
+      "33391496",
+      "42758354",
+      "26535798",
+      "32961257"
+    ],
+    "pmc": [
+      "13806042"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.plos.org/10.1371/journal.pone.0363668",
+        "provider": "Public Library of Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43084506/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CD14-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3589",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

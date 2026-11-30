@@ -1,0 +1,434 @@
+{
+  "identity": {
+    "pmid": "43107851",
+    "doi": "10.1002/cpt.70587",
+    "title": "Determination of ABC Transporter Specificity Applying a Human CRISPR/Cas9-derived Knockout Model."
+  },
+  "content": {
+    "abstract": "ATP-binding cassette (ABC) efflux transporters play a crucial role in the disposition of endogenous compounds and drugs, regulating their transport across biological tissue barriers. Comprehensive knowledge of transport properties is therefore essential for drug approval. Conventional transport assays frequently rely on pharmacological transport inhibitors, whose limited selectivity and overlapping substrate spectra may complicate the interpretation of transport activities. Genetically modified transporter knockout models may provide complementary insights into transporter-specific contributions within the cellular environment that retains the expression of other endogenous transporters. Applying CRISPR/Cas9 genome editing, we established and characterized a specific homozygous knockout platform of the ABC transporters ABCB1/P-gp, ABCG2/BCRP, ABCC1/MRP1, and ABCC2/MRP2 including single and double knockouts in human Caco-2 cells. We evaluated its applicability to investigate bidirectional transporter-specific transepithelial drug transport in comparison to pharmacological inhibition. Functional transport studies were performed for rosuvastatin, loperamide, and doxorubicin, confirming known transporter-substrate interactions and providing additional insights into the contribution of individual transporters to the transport of the respective drug. Interestingly, increased ABCC2 expression was observed in ABCB1/ABCG2 double knockout cells using genome-wide gene expression analysis, highlighting potential compensatory deregulation in transporter expression after target gene deletion. Despite these changes, the CRISPR/Cas9-based ABC transporter knockout cell lines provided complementary mechanistic information that may not be obtained by pharmacological inhibition alone. These findings support the use of the established model as a complementary tool for investigating transporter-mediated drug transport in the context of cellular endogenous transporter expression.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kasten, Anne",
+        "Loeffler-Kapezov, Johanna Theresa",
+        "Neef, Sylvia K",
+        "Gorantla, Sivahari Prasad",
+        "Metten, Hanna",
+        "Puris, Elena",
+        "Gynther, Mikko",
+        "Kulartz, Jonas",
+        "Bruckmueller, Henrike",
+        "Waetzig, Vicki",
+        "Bulin, Claudia",
+        "Vater, Inga",
+        "Spielmann, Malte",
+        "Hofmann, Ute",
+        "von Bubnoff, Nikolas",
+        "Oswald, Stefan",
+        "Schwab, Matthias",
+        "Cascorbi, Ingolf",
+        "Kaehler, Meike"
+      ],
+      "short_names": [
+        "Kasten A",
+        "Loeffler-Kapezov JT",
+        "Neef SK",
+        "Gorantla SP",
+        "Metten H",
+        "Puris E",
+        "Gynther M",
+        "Kulartz J",
+        "Bruckmueller H",
+        "Waetzig V",
+        "Bulin C",
+        "Vater I",
+        "Spielmann M",
+        "Hofmann U",
+        "von Bubnoff N",
+        "Oswald S",
+        "Schwab M",
+        "Cascorbi I",
+        "Kaehler M"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5090-0723",
+        "ORCID: 0009-0001-2977-3870",
+        "ORCID: 0000-0002-1769-389X",
+        "ORCID: 0000-0002-8606-7489",
+        "ORCID: 0000-0002-6027-253X",
+        "ORCID: 0000-0001-6690-5281",
+        "ORCID: 0009-0000-6008-4574",
+        "ORCID: 0000-0002-0583-4683",
+        "ORCID: 0000-0003-0823-9027",
+        "ORCID: 0000-0001-9593-8947",
+        "ORCID: 0000-0001-6269-4368",
+        "ORCID: 0000-0002-9984-075X",
+        "ORCID: 0000-0002-2182-9534",
+        "ORCID: 0000-0002-2401-6037"
+      ],
+      "affiliations": [
+        "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany.",
+        "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany.",
+        "Dr. Margarete Fischer-Bosch Institute of Clinical Pharmacology, Stuttgart, Germany.",
+        "Department of Hematology and Oncology, University Hospital Schleswig-Holstein, Campus Lubeck, Lubeck, Germany.",
+        "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany.",
+        "A.I. Virtanen Institute for Molecular Sciences, University of Eastern Finland, Kuopio, Finland.",
+        "School of Pharmacy, University of Eastern Finland, Kuopio, Finland.",
+        "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany.",
+        "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany.",
+        "Department of Pharmacy, UiT The Arctic University of Norway, Tromso, Norway.",
+        "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany.",
+        "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany.",
+        "Institute of Human Genetics, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany.",
+        "Institute of Human Genetics, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany.",
+        "Institute of Human Genetics, University Hospital Schleswig-Holstein, Campus Lubeck, Lubeck, Germany.",
+        "Dr. Margarete Fischer-Bosch Institute of Clinical Pharmacology, Stuttgart, Germany.",
+        "Department of Hematology and Oncology, University Hospital Schleswig-Holstein, Campus Lubeck, Lubeck, Germany.",
+        "Institute of Pharmacology and Toxicology, Rostock University Medical Center, Rostock, Germany.",
+        "Dr. Margarete Fischer-Bosch Institute of Clinical Pharmacology, Stuttgart, Germany.",
+        "Department of Clinical Pharmacology and of Biochemistry and Pharmacy, University Tubingen, Tubingen, Germany.",
+        "Cluster of Excellence iFIT (EXC 2180) \"Image-guided and Functionally Instructed Tumor Therapies\", University Tubingen, Tubingen, Germany.",
+        "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany.",
+        "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kasten, Anne",
+        "short_name": "Kasten A",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany."
+        ]
+      },
+      {
+        "full_name": "Loeffler-Kapezov, Johanna Theresa",
+        "short_name": "Loeffler-Kapezov JT",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany."
+        ]
+      },
+      {
+        "full_name": "Neef, Sylvia K",
+        "short_name": "Neef SK",
+        "identifiers": [
+          "0000-0002-5090-0723"
+        ],
+        "affiliations": [
+          "Dr. Margarete Fischer-Bosch Institute of Clinical Pharmacology, Stuttgart, Germany."
+        ]
+      },
+      {
+        "full_name": "Gorantla, Sivahari Prasad",
+        "short_name": "Gorantla SP",
+        "identifiers": [
+          "0009-0001-2977-3870"
+        ],
+        "affiliations": [
+          "Department of Hematology and Oncology, University Hospital Schleswig-Holstein, Campus Lübeck, Lübeck, Germany."
+        ]
+      },
+      {
+        "full_name": "Metten, Hanna",
+        "short_name": "Metten H",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany."
+        ]
+      },
+      {
+        "full_name": "Puris, Elena",
+        "short_name": "Puris E",
+        "identifiers": [
+          "0000-0002-1769-389X"
+        ],
+        "affiliations": [
+          "A.I. Virtanen Institute for Molecular Sciences, University of Eastern Finland, Kuopio, Finland."
+        ]
+      },
+      {
+        "full_name": "Gynther, Mikko",
+        "short_name": "Gynther M",
+        "identifiers": [
+          "0000-0002-8606-7489"
+        ],
+        "affiliations": [
+          "School of Pharmacy, University of Eastern Finland, Kuopio, Finland."
+        ]
+      },
+      {
+        "full_name": "Kulartz, Jonas",
+        "short_name": "Kulartz J",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany."
+        ]
+      },
+      {
+        "full_name": "Bruckmueller, Henrike",
+        "short_name": "Bruckmueller H",
+        "identifiers": [
+          "0000-0002-6027-253X"
+        ],
+        "affiliations": [
+          "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany.",
+          "Department of Pharmacy, UiT The Arctic University of Norway, Tromsø, Norway."
+        ]
+      },
+      {
+        "full_name": "Waetzig, Vicki",
+        "short_name": "Waetzig V",
+        "identifiers": [
+          "0000-0001-6690-5281"
+        ],
+        "affiliations": [
+          "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany."
+        ]
+      },
+      {
+        "full_name": "Bulin, Claudia",
+        "short_name": "Bulin C",
+        "identifiers": [
+          "0009-0000-6008-4574"
+        ],
+        "affiliations": [
+          "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany."
+        ]
+      },
+      {
+        "full_name": "Vater, Inga",
+        "short_name": "Vater I",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Human Genetics, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany."
+        ]
+      },
+      {
+        "full_name": "Spielmann, Malte",
+        "short_name": "Spielmann M",
+        "identifiers": [
+          "0000-0002-0583-4683"
+        ],
+        "affiliations": [
+          "Institute of Human Genetics, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany.",
+          "Institute of Human Genetics, University Hospital Schleswig-Holstein, Campus Lübeck, Lübeck, Germany."
+        ]
+      },
+      {
+        "full_name": "Hofmann, Ute",
+        "short_name": "Hofmann U",
+        "identifiers": [
+          "0000-0003-0823-9027"
+        ],
+        "affiliations": [
+          "Dr. Margarete Fischer-Bosch Institute of Clinical Pharmacology, Stuttgart, Germany."
+        ]
+      },
+      {
+        "full_name": "von Bubnoff, Nikolas",
+        "short_name": "von Bubnoff N",
+        "identifiers": [
+          "0000-0001-9593-8947"
+        ],
+        "affiliations": [
+          "Department of Hematology and Oncology, University Hospital Schleswig-Holstein, Campus Lübeck, Lübeck, Germany."
+        ]
+      },
+      {
+        "full_name": "Oswald, Stefan",
+        "short_name": "Oswald S",
+        "identifiers": [
+          "0000-0001-6269-4368"
+        ],
+        "affiliations": [
+          "Institute of Pharmacology and Toxicology, Rostock University Medical Center, Rostock, Germany."
+        ]
+      },
+      {
+        "full_name": "Schwab, Matthias",
+        "short_name": "Schwab M",
+        "identifiers": [
+          "0000-0002-9984-075X"
+        ],
+        "affiliations": [
+          "Dr. Margarete Fischer-Bosch Institute of Clinical Pharmacology, Stuttgart, Germany.",
+          "Department of Clinical Pharmacology and of Biochemistry and Pharmacy, University Tübingen, Tübingen, Germany.",
+          "Cluster of Excellence iFIT (EXC 2180) \"Image-guided and Functionally Instructed Tumor Therapies\", University Tübingen, Tübingen, Germany."
+        ]
+      },
+      {
+        "full_name": "Cascorbi, Ingolf",
+        "short_name": "Cascorbi I",
+        "identifiers": [
+          "0000-0002-2182-9534"
+        ],
+        "affiliations": [
+          "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany."
+        ]
+      },
+      {
+        "full_name": "Kaehler, Meike",
+        "short_name": "Kaehler M",
+        "identifiers": [
+          "0000-0002-2401-6037"
+        ],
+        "affiliations": [
+          "Institute of Experimental and Clinical Pharmacology, University Hospital Schleswig-Holstein, Campus Kiel, Kiel, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Clinical pharmacology and therapeutics"
+    ],
+    "journal_abbrev": [
+      "Clin Pharmacol Ther"
+    ],
+    "pub_date": "2026 Nov 29",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/29 23:31",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43107851",
+      "20701289",
+      "41110516",
+      "19165709",
+      "36386127",
+      "25388687",
+      "39403604",
+      "32496785",
+      "26557010",
+      "38981917",
+      "24413260",
+      "26300056",
+      "26969385",
+      "40184769",
+      "24558228",
+      "15845415",
+      "36854510",
+      "29331420",
+      "19421845",
+      "18723475",
+      "16054595",
+      "21112407",
+      "31945490",
+      "24735762",
+      "25986678",
+      "30594677",
+      "28363522",
+      "21309545",
+      "18971320",
+      "16960658",
+      "18457386",
+      "20222053",
+      "26869442",
+      "21393174",
+      "28340578",
+      "39326791",
+      "24196382",
+      "23063411",
+      "38612927",
+      "21143116",
+      "36563915",
+      "31226387",
+      "23633119",
+      "32473861",
+      "42475469",
+      "28450237",
+      "17117613",
+      "22041108",
+      "36252775",
+      "41668804",
+      "29673999",
+      "33007277",
+      "40319556",
+      "21799851",
+      "29402780",
+      "31266750",
+      "25300205",
+      "31237077",
+      "18205550",
+      "38766631",
+      "23673445",
+      "21216355",
+      "15703302",
+      "25418064",
+      "31952518",
+      "25691630",
+      "23261525",
+      "33719007",
+      "34162690",
+      "40501953",
+      "19605531",
+      "16815813",
+      "34896433",
+      "19397308",
+      "23635651",
+      "24865254",
+      "40253817",
+      "28263911",
+      "33730506",
+      "20590635",
+      "17482262",
+      "31472682",
+      "25053619",
+      "34326138",
+      "19429473",
+      "22821599",
+      "26264927",
+      "23688078",
+      "19773380",
+      "29056374",
+      "18272304",
+      "39322411",
+      "20071452",
+      "26682943",
+      "22855735",
+      "30856014",
+      "26961540",
+      "17092765",
+      "12441801",
+      "41303640"
+    ],
+    "review": [
+      "43107851",
+      "15845415",
+      "21143116",
+      "17117613",
+      "33719007",
+      "16815813",
+      "23688078",
+      "30856014",
+      "17092765"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/cpt.70587",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

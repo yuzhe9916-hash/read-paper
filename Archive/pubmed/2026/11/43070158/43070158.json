@@ -1,0 +1,314 @@
+{
+  "identity": {
+    "pmid": "43070158",
+    "doi": "10.1093/nar/gkag1263",
+    "title": "Translons upstream of protein-coding regions rather than their products are crucial for proliferation of human cells of distinct origin."
+  },
+  "content": {
+    "abstract": "Upstream open reading frames (uORFs) are a widespread class of translated regions (translons) occurring in 5' leaders of messenger RNAs. They serve critical roles in post-transcriptional regulation and some are known to encode small proteins and peptideins. Yet it is not known which of these modes of function is more critical for human cells. We conducted a CRISPR-Cas9 mutagenesis screening targeting 969 translated human uORFs across three cell lines of distinct origin. Disruption of 155 uORFs impaired cell proliferation, although these effects were highly cell-type specific, with only six shared across all cell lines. Neither evolutionary conservation, comparative protein-coding potential, nor population mutational constraint distinguished uORF hits. Instead, high-throughput analysis of CRISPR-induced mutations combined with reporter assays demonstrated that proliferation phenotypes arise from altered cis-regulation of coding sequence (CDS) translation. In particular, uORFs located within short 5' leaders were disproportionately sensitive to indels, which frequently changed the uORF-CDS configuration, resulting in altered gene expression. We further identified naturally occurring human variants that are predicted to perturb these uORFs-CDS configurations, potentially contributing to disease phenotypes. Together, these findings identify uORF translation as a pervasive layer of gene-expression control. This study demonstrates that for most uORFs, it is their native translation rather than the activity of their products that is critical for the proliferation of human cells. It also provides a systematic resource for investigating uORF functions.",
+    "keywords": [],
+    "mesh_terms": [
+      "Humans",
+      "*Cell Proliferation/genetics",
+      "*Open Reading Frames",
+      "*Protein Biosynthesis",
+      "Cell Line",
+      "5' Untranslated Regions",
+      "CRISPR-Cas Systems",
+      "Mutagenesis",
+      "RNA, Messenger/genetics/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Shepelev, Nikita M",
+        "Razumova, Elizaveta A",
+        "Lavrov, Aleksandr I",
+        "Kiniry, Stephen J",
+        "Makariuk, Aleksandr M",
+        "Bibisheva, Renata D",
+        "Dontsova, Olga A",
+        "Baranov, Pavel V",
+        "Rubtsova, Maria P"
+      ],
+      "short_names": [
+        "Shepelev NM",
+        "Razumova EA",
+        "Lavrov AI",
+        "Kiniry SJ",
+        "Makariuk AM",
+        "Bibisheva RD",
+        "Dontsova OA",
+        "Baranov PV",
+        "Rubtsova MP"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5033-360X",
+        "ORCID: 0000-0002-4808-5416"
+      ],
+      "affiliations": [
+        "Chemistry Department, Lomonosov Moscow State University, Moscow 119991, Russia.",
+        "Shemyakin-Ovchinnikov Institute of Bioorganic Chemistry, Russian Academy of Sciences, Moscow 117997, Russia.",
+        "Chemistry Department, Lomonosov Moscow State University, Moscow 119991, Russia.",
+        "A. N. Belozersky Institute of Physico-Chemical Biology, Lomonosov Moscow State University, Moscow 119991, Russia.",
+        "Chemistry Department, Lomonosov Moscow State University, Moscow 119991, Russia.",
+        "A. N. Belozersky Institute of Physico-Chemical Biology, Lomonosov Moscow State University, Moscow 119991, Russia.",
+        "School of Biochemistry and Cell Biology, University College Cork, Cork T12 K8AF, Ireland.",
+        "Biology Department, Lomonosov Moscow State University, Moscow 119991, Russia.",
+        "Department of Bioengineering and Bioinformatics, Lomonosov Moscow State University, Moscow 119991, Russia.",
+        "Chemistry Department, Lomonosov Moscow State University, Moscow 119991, Russia.",
+        "Shemyakin-Ovchinnikov Institute of Bioorganic Chemistry, Russian Academy of Sciences, Moscow 117997, Russia.",
+        "Biology Department, Lomonosov Moscow State University, Moscow 119991, Russia.",
+        "Center for Molecular and Cellular Biology, Skolkovo Institute of Science and Technology, Moscow 121205, Russia.",
+        "School of Biochemistry and Cell Biology, University College Cork, Cork T12 K8AF, Ireland.",
+        "Chemistry Department, Lomonosov Moscow State University, Moscow 119991, Russia.",
+        "Shemyakin-Ovchinnikov Institute of Bioorganic Chemistry, Russian Academy of Sciences, Moscow 117997, Russia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Shepelev, Nikita M",
+        "short_name": "Shepelev NM",
+        "identifiers": [
+          "0000-0002-5033-360X"
+        ],
+        "affiliations": [
+          "Chemistry Department, Lomonosov Moscow State University, Moscow 119991, Russia.",
+          "Shemyakin-Ovchinnikov Institute of Bioorganic Chemistry, Russian Academy of Sciences, Moscow 117997, Russia."
+        ]
+      },
+      {
+        "full_name": "Razumova, Elizaveta A",
+        "short_name": "Razumova EA",
+        "identifiers": [],
+        "affiliations": [
+          "Chemistry Department, Lomonosov Moscow State University, Moscow 119991, Russia.",
+          "A. N. Belozersky Institute of Physico-Chemical Biology, Lomonosov Moscow State University, Moscow 119991, Russia."
+        ]
+      },
+      {
+        "full_name": "Lavrov, Aleksandr I",
+        "short_name": "Lavrov AI",
+        "identifiers": [],
+        "affiliations": [
+          "Chemistry Department, Lomonosov Moscow State University, Moscow 119991, Russia.",
+          "A. N. Belozersky Institute of Physico-Chemical Biology, Lomonosov Moscow State University, Moscow 119991, Russia."
+        ]
+      },
+      {
+        "full_name": "Kiniry, Stephen J",
+        "short_name": "Kiniry SJ",
+        "identifiers": [],
+        "affiliations": [
+          "School of Biochemistry and Cell Biology, University College Cork, Cork T12 K8AF, Ireland."
+        ]
+      },
+      {
+        "full_name": "Makariuk, Aleksandr M",
+        "short_name": "Makariuk AM",
+        "identifiers": [],
+        "affiliations": [
+          "Biology Department, Lomonosov Moscow State University, Moscow 119991, Russia."
+        ]
+      },
+      {
+        "full_name": "Bibisheva, Renata D",
+        "short_name": "Bibisheva RD",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Bioinformatics, Lomonosov Moscow State University, Moscow 119991, Russia."
+        ]
+      },
+      {
+        "full_name": "Dontsova, Olga A",
+        "short_name": "Dontsova OA",
+        "identifiers": [],
+        "affiliations": [
+          "Chemistry Department, Lomonosov Moscow State University, Moscow 119991, Russia.",
+          "Shemyakin-Ovchinnikov Institute of Bioorganic Chemistry, Russian Academy of Sciences, Moscow 117997, Russia.",
+          "Biology Department, Lomonosov Moscow State University, Moscow 119991, Russia.",
+          "Center for Molecular and Cellular Biology, Skolkovo Institute of Science and Technology, Moscow 121205, Russia."
+        ]
+      },
+      {
+        "full_name": "Baranov, Pavel V",
+        "short_name": "Baranov PV",
+        "identifiers": [],
+        "affiliations": [
+          "School of Biochemistry and Cell Biology, University College Cork, Cork T12 K8AF, Ireland."
+        ]
+      },
+      {
+        "full_name": "Rubtsova, Maria P",
+        "short_name": "Rubtsova MP",
+        "identifiers": [
+          "0000-0002-4808-5416"
+        ],
+        "affiliations": [
+          "Chemistry Department, Lomonosov Moscow State University, Moscow 119991, Russia.",
+          "Shemyakin-Ovchinnikov Institute of Bioorganic Chemistry, Russian Academy of Sciences, Moscow 117997, Russia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nucleic acids research"
+    ],
+    "journal_abbrev": [
+      "Nucleic Acids Res"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 05:33",
+    "fetched_at": "2026-11-30 22:46:43"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43070158",
+      "36440758",
+      "31109297",
+      "31392980",
+      "23671934",
+      "23564882",
+      "39486574",
+      "39757590",
+      "35349347",
+      "17494029",
+      "31513641",
+      "28366877",
+      "27216465",
+      "12730202",
+      "30117421",
+      "31392347",
+      "33750777",
+      "41881026",
+      "37227054",
+      "19131336",
+      "15777708",
+      "40478227",
+      "20179149",
+      "36044152",
+      "19890061",
+      "25800702",
+      "15607532",
+      "29254944",
+      "32818479",
+      "20726009",
+      "36315596",
+      "26701783",
+      "19372376",
+      "31915386",
+      "28639196",
+      "30591072",
+      "34694618",
+      "17065236",
+      "11180405",
+      "24995549",
+      "25621764",
+      "26096937",
+      "24268158",
+      "16598037",
+      "30092050",
+      "43028068",
+      "41383011",
+      "31342439",
+      "36169317",
+      "42611988",
+      "16012843",
+      "26823435",
+      "37682868",
+      "25716736",
+      "29402903",
+      "32461616",
+      "29109288",
+      "26896445",
+      "12867997",
+      "28637336",
+      "23555276",
+      "36878710",
+      "33992089",
+      "35239002",
+      "34076576",
+      "41885210",
+      "23950723",
+      "38472668",
+      "22618534",
+      "23843950",
+      "35501454",
+      "33597535",
+      "27467758",
+      "42087789",
+      "16176926",
+      "30483885",
+      "38580077",
+      "36651276",
+      "41499213",
+      "11707416",
+      "25666510",
+      "29446201",
+      "29684192",
+      "31810458",
+      "34620513",
+      "23382684",
+      "17317662",
+      "10357825",
+      "37789015",
+      "40866359",
+      "35171472",
+      "10892745",
+      "22237150",
+      "25618853",
+      "26896443",
+      "38000373",
+      "30518750",
+      "32450933",
+      "42679952",
+      "10757781"
+    ],
+    "review": [
+      "43070158",
+      "39757590",
+      "32818479",
+      "20726009",
+      "28639196",
+      "24995549",
+      "24268158",
+      "43028068",
+      "31342439",
+      "23950723"
+    ],
+    "pmc": [
+      "13791084"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43070158/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkag1263",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

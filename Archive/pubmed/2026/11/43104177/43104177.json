@@ -1,0 +1,304 @@
+{
+  "identity": {
+    "pmid": "43104177",
+    "doi": "10.1007/s00604-026-08564-9",
+    "title": "Cas12a-assisted signal-off electrochemical aptasensor with dual-ligand Ni-HHTP/THBQ conductive MOF and Pd-functionalized MXene for ultrasensitive aflatoxin B1 detection."
+  },
+  "content": {
+    "abstract": "A novel electrochemical aptasensor is reported integrating a dual-ligand conductive metal-organic framework (Ni-HHTP/THBQ) as the signal carrier with a 2-picolinic acid-functionalized MXene (Pd@2-PA-Ti(3)C(2)T(x)) as the electrode substrate, coupled with a ExoIII-assisted CRISPR-Cas12a strategy, for ultrasensitive aflatoxin (AFB1) detection. The Ni-HHTP/THBQ framework was constructed via a host-guest dual-ligand co-assembly strategy, in which the structural ligand HHTP provides a continuous pi-conjugated charge transport network while the redox-active guest ligand THBQ tunes the Ni(II)/Ni(III) valence equilibrium to maximise electrocatalytic oxidation of the methylene blue (MB) signal reporter. In parallel, 2-PA bridges palladium nanoparticles onto Ti(3)C(2)T(x) nanosheets, alleviating MXene restacking and providing stable Pd-S anchoring sites for thiol-modified hairpin probes. In the presence of AFB1, aptamer-target binding generates ExoIII-assisted trigger DNA that activates Cas12a to cleave the hairpin probe and suppress the MB current signal (\"signal-off\" mode). Under optimised conditions, the aptasensor exhibited a wide linear range spanning six orders of magnitude from 1 fg/mL to 1 microg/mL, with a limit of detection of 0.85 fg/mL (S/N = 3), and a sensitivity of 3.17 microA per decade. The sensor demonstrated good selectivity against structurally related mycotoxins and satisfactory operational stability. Applied to spiked corn samples, recoveries of 91.50-109.0% (RSD </= 7.71%) were achieved. The total assay duration was approximately 7.7 h, which is suitable for laboratory analysis. Future work will focus on shortening the assay time and integrating portable detection devices.",
+    "keywords": [
+      "Aflatoxin B1",
+      "CRISPR-Cas12a",
+      "Conductive metal-organic framework",
+      "Electrochemical aptasensor",
+      "Food safety",
+      "MXene",
+      "Signal amplification"
+    ],
+    "mesh_terms": [
+      "*Aflatoxin B1/analysis/chemistry",
+      "*Electrochemical Techniques/methods",
+      "*Aptamers, Nucleotide/chemistry",
+      "*Biosensing Techniques/methods",
+      "Palladium/chemistry",
+      "Limit of Detection",
+      "*Metal-Organic Frameworks/chemistry",
+      "Ligands",
+      "Nickel/chemistry",
+      "CRISPR-Cas Systems",
+      "Electrodes",
+      "Nitrites",
+      "Transition Elements"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Yu, Hua",
+        "Thitikornpong, Worathat",
+        "Xu, Guangyao",
+        "Ma, Tao",
+        "Wang, Yifei",
+        "Wang, Juanjuan",
+        "Li, Yong",
+        "Jin, Yanxian",
+        "Yu, Binbin"
+      ],
+      "short_names": [
+        "Yu H",
+        "Thitikornpong W",
+        "Xu G",
+        "Ma T",
+        "Wang Y",
+        "Wang J",
+        "Li Y",
+        "Jin Y",
+        "Yu B"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-1174-6000"
+      ],
+      "affiliations": [
+        "Taizhou Municipal Hospital (Taizhou University Affiliated Municipal Hospital), Taizhou University, 318000, Zhejiang Province, Taizhou, China.",
+        "School of Pharmaceutical and Chemical Engineering, Taizhou University, 318000, Zhejiang Province, Taizhou, China.",
+        "Department of Food and Pharmaceutical Chemistry, Faculty of Pharmaceutical Sciences, Chulalongkorn University, 10330, Bangkok, Thailand.",
+        "Center of Excellence in Natural Products for Ageing and Chronic Diseases, Chulalongkorn University, 10330, Bangkok, Thailand.",
+        "School of Pharmaceutical and Chemical Engineering, Taizhou University, 318000, Zhejiang Province, Taizhou, China.",
+        "School of Pharmaceutical and Chemical Engineering, Taizhou University, 318000, Zhejiang Province, Taizhou, China.",
+        "School of Pharmaceutical and Chemical Engineering, Taizhou University, 318000, Zhejiang Province, Taizhou, China.",
+        "Taizhou Municipal Hospital (Taizhou University Affiliated Municipal Hospital), Taizhou University, 318000, Zhejiang Province, Taizhou, China.",
+        "Taizhou Municipal Hospital (Taizhou University Affiliated Municipal Hospital), Taizhou University, 318000, Zhejiang Province, Taizhou, China. liyong0625@163.com.",
+        "School of Pharmaceutical and Chemical Engineering, Taizhou University, 318000, Zhejiang Province, Taizhou, China. snowflakej@163.com.",
+        "Taizhou Municipal Hospital (Taizhou University Affiliated Municipal Hospital), Taizhou University, 318000, Zhejiang Province, Taizhou, China. yubb@tzc.edu.cn.",
+        "School of Pharmaceutical and Chemical Engineering, Taizhou University, 318000, Zhejiang Province, Taizhou, China. yubb@tzc.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Yu, Hua",
+        "short_name": "Yu H",
+        "identifiers": [],
+        "affiliations": [
+          "Taizhou Municipal Hospital (Taizhou University Affiliated Municipal Hospital), Taizhou University, 318000, Zhejiang Province, Taizhou, China.",
+          "School of Pharmaceutical and Chemical Engineering, Taizhou University, 318000, Zhejiang Province, Taizhou, China."
+        ]
+      },
+      {
+        "full_name": "Thitikornpong, Worathat",
+        "short_name": "Thitikornpong W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Food and Pharmaceutical Chemistry, Faculty of Pharmaceutical Sciences, Chulalongkorn University, 10330, Bangkok, Thailand.",
+          "Center of Excellence in Natural Products for Ageing and Chronic Diseases, Chulalongkorn University, 10330, Bangkok, Thailand."
+        ]
+      },
+      {
+        "full_name": "Xu, Guangyao",
+        "short_name": "Xu G",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmaceutical and Chemical Engineering, Taizhou University, 318000, Zhejiang Province, Taizhou, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Tao",
+        "short_name": "Ma T",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmaceutical and Chemical Engineering, Taizhou University, 318000, Zhejiang Province, Taizhou, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Yifei",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmaceutical and Chemical Engineering, Taizhou University, 318000, Zhejiang Province, Taizhou, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Juanjuan",
+        "short_name": "Wang J",
+        "identifiers": [],
+        "affiliations": [
+          "Taizhou Municipal Hospital (Taizhou University Affiliated Municipal Hospital), Taizhou University, 318000, Zhejiang Province, Taizhou, China."
+        ]
+      },
+      {
+        "full_name": "Li, Yong",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": [
+          "Taizhou Municipal Hospital (Taizhou University Affiliated Municipal Hospital), Taizhou University, 318000, Zhejiang Province, Taizhou, China. liyong0625@163.com."
+        ]
+      },
+      {
+        "full_name": "Jin, Yanxian",
+        "short_name": "Jin Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmaceutical and Chemical Engineering, Taizhou University, 318000, Zhejiang Province, Taizhou, China. snowflakej@163.com."
+        ]
+      },
+      {
+        "full_name": "Yu, Binbin",
+        "short_name": "Yu B",
+        "identifiers": [
+          "0009-0003-1174-6000"
+        ],
+        "affiliations": [
+          "Taizhou Municipal Hospital (Taizhou University Affiliated Municipal Hospital), Taizhou University, 318000, Zhejiang Province, Taizhou, China. yubb@tzc.edu.cn.",
+          "School of Pharmaceutical and Chemical Engineering, Taizhou University, 318000, Zhejiang Province, Taizhou, China. yubb@tzc.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Mikrochimica acta"
+    ],
+    "journal_abbrev": [
+      "Mikrochim Acta"
+    ],
+    "pub_date": "2026 Nov 27",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/28 05:38",
+    "fetched_at": "2026-11-30 22:44:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43104177",
+      "39832848",
+      "41825380",
+      "41290490",
+      "41802073",
+      "30612659",
+      "40988331",
+      "34345968",
+      "35028689",
+      "35691789",
+      "39182978",
+      "39151347",
+      "42629049",
+      "36484245",
+      "41701371",
+      "39018978",
+      "41187356",
+      "40903128",
+      "42515233",
+      "38906010",
+      "26896792",
+      "31939286",
+      "31901843",
+      "36414074",
+      "31494505",
+      "37934460",
+      "42275718",
+      "41636718",
+      "39182973",
+      "37751371",
+      "41109141",
+      "42508243",
+      "30684855",
+      "39264373",
+      "40239514",
+      "42409502",
+      "42394280",
+      "41308217",
+      "34038999",
+      "38522188",
+      "30954925",
+      "30472833",
+      "39893922",
+      "41073000",
+      "40779874",
+      "33799027",
+      "41935011",
+      "41895234",
+      "28319905",
+      "41643425",
+      "41997681",
+      "40743400",
+      "39870027",
+      "33262061",
+      "39919856",
+      "24549114",
+      "41540559",
+      "38386848",
+      "42464934",
+      "40639144",
+      "39491486",
+      "41261109",
+      "38218151",
+      "36129574",
+      "42468175",
+      "28554047",
+      "36068066",
+      "40138878",
+      "42391661",
+      "35193015",
+      "31202349",
+      "40707684",
+      "38527228",
+      "38908138",
+      "32810704",
+      "41605509",
+      "39874794",
+      "39824412",
+      "29156406",
+      "29153950",
+      "42689567",
+      "37527574",
+      "36081307",
+      "39066938",
+      "42702435",
+      "37459787",
+      "39536617",
+      "35809452",
+      "38462344",
+      "34668997",
+      "37977777",
+      "39116728",
+      "42914884",
+      "40749504",
+      "41808259",
+      "36073318",
+      "38156660",
+      "36729205",
+      "33034309",
+      "32777723"
+    ],
+    "review": [
+      "43104177"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-GSTP1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-651",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
